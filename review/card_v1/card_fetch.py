@@ -10,7 +10,7 @@ import os, sys, csv, json, getpass, time
 import requests
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-RAW = os.path.join(ROOT, 'data_card', 'raw')
+RAW = os.path.join(ROOT, 'data', 'card_raw')
 DS = ['CARD-Germany-Batch1', 'CARD-Germany-Batch2', 'CARD-Germany-Batch3', 'CARD-Italy']
 API = 'https://huggingface.co/api/datasets/CARD-Data/%s/tree/main/%s'
 RES = 'https://huggingface.co/datasets/CARD-Data/%s/resolve/main/%s'

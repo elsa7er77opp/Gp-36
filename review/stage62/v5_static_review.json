@@ -1,0 +1,148 @@
+{
+ "status": "CALCULATED, CadQuery not available; not CAD-kernel verified, not FEA",
+ "interface": {
+  "rail_tip_width_mm": 18.928,
+  "flank_gap_horizontal_at_root_mm": 0.3,
+  "flank_gap_horizontal_at_rail_tip_mm": 0.135,
+  "flank_gap_normal_at_root_mm": 0.26,
+  "flank_gap_normal_at_rail_tip_mm": 0.117,
+  "intended_clearance_per_flank_mm": 0.3,
+  "guide_outer_wall_y_mm": 55.0,
+  "m6_slot_y_range_mm": [
+   38.4,
+   56.4
+  ],
+  "m6_slot_breaks_outer_wall_by_mm": 1.4,
+  "head_pocket_y_range_mm": [
+   35.4,
+   59.4
+  ],
+  "head_pocket_breaks_outer_wall_by_mm": 4.4,
+  "groove_edge_y_at_top_mm": 36.3,
+  "groove_edge_y_at_pocket_floor_mm": 38.499,
+  "groove_edge_y_at_bottom_mm": 39.764,
+  "head_pocket_overlaps_groove_at_pocket_floor_mm": 3.099,
+  "m6_slot_overlaps_groove_at_bottom_mm": 1.364,
+  "bolt_x_mm": [
+   -36.0,
+   86.0
+  ],
+  "lock_x_mm": -35.0,
+  "lock_z_mm": -3.0,
+  "lock_hole_clearance_to_m6_slot_in_x_mm": -4.0,
+  "lock_hole_clearance_to_head_pocket_in_x_mm": -7.2,
+  "lock_hole_inside_pocket_depth": true
+ },
+ "tower": {
+  "fore_aft": {
+   "critical_z_mm": 0.5,
+   "I_at_critical_mm4": 114624.0,
+   "sweep": [
+    {
+     "g": 1,
+     "sigma_max_MPa": 0.041,
+     "safety_factor": 783.2,
+     "slope_at_camera_deg": 0.003
+    },
+    {
+     "g": 2,
+     "sigma_max_MPa": 0.083,
+     "safety_factor": 391.6,
+     "slope_at_camera_deg": 0.006
+    },
+    {
+     "g": 3,
+     "sigma_max_MPa": 0.124,
+     "safety_factor": 261.1,
+     "slope_at_camera_deg": 0.009
+    },
+    {
+     "g": 5,
+     "sigma_max_MPa": 0.207,
+     "safety_factor": 156.6,
+     "slope_at_camera_deg": 0.015
+    }
+   ]
+  },
+  "lateral": {
+   "critical_z_mm": 0.5,
+   "I_at_critical_mm4": 253609.0,
+   "sweep": [
+    {
+     "g": 1,
+     "sigma_max_MPa": 0.016,
+     "safety_factor": 2080.0,
+     "slope_at_camera_deg": 0.0012
+    },
+    {
+     "g": 2,
+     "sigma_max_MPa": 0.031,
+     "safety_factor": 1040.0,
+     "slope_at_camera_deg": 0.0024
+    },
+    {
+     "g": 3,
+     "sigma_max_MPa": 0.047,
+     "safety_factor": 693.3,
+     "slope_at_camera_deg": 0.0036
+    },
+    {
+     "g": 5,
+     "sigma_max_MPa": 0.078,
+     "safety_factor": 416.0,
+     "slope_at_camera_deg": 0.006
+    }
+   ]
+  },
+  "method_check_old_plate": {
+   "sigma_1g_MPa": 0.764,
+   "slope_1g_deg": 0.511,
+   "published": {
+    "sigma_1g_MPa": 0.76,
+    "slope_1g_deg": 0.51
+   }
+  },
+  "raster_check_z130": {
+   "exact_channel_I_fore_aft_mm4": 81934.0,
+   "raster_mm4": 81934.0
+  },
+  "sections": [
+   {
+    "z": 40.0,
+    "area_mm2": 454.0,
+    "centroid_x_mm": 66.83,
+    "I_fore_aft_mm4": 78683.71,
+    "I_lateral_mm4": 218150.96,
+    "c_fore_aft_mm": 25.62,
+    "c_lateral_mm": 24.95
+   },
+   {
+    "z": 80.0,
+    "area_mm2": 530.0,
+    "centroid_x_mm": 65.57,
+    "I_fore_aft_mm4": 81933.91,
+    "I_lateral_mm4": 200576.23,
+    "c_fore_aft_mm": 26.88,
+    "c_lateral_mm": 24.95
+   },
+   {
+    "z": 130.0,
+    "area_mm2": 530.0,
+    "centroid_x_mm": 65.57,
+    "I_fore_aft_mm4": 81933.91,
+    "I_lateral_mm4": 200576.23,
+    "c_fore_aft_mm": 26.88,
+    "c_lateral_mm": 24.95
+   },
+   {
+    "z": 150.0,
+    "area_mm2": 481.2,
+    "centroid_x_mm": 64.41,
+    "I_fore_aft_mm4": 74817.06,
+    "I_lateral_mm4": 174696.0,
+    "c_fore_aft_mm": 28.04,
+    "c_lateral_mm": 24.95
+   }
+  ]
+ }
+}

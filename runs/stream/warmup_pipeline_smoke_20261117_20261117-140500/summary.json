@@ -1,0 +1,99 @@
+{
+  "source": ".work\\combined_detector_smoke_20261117.avi",
+  "source_fps": 5.0,
+  "frames": 1,
+  "warmup_frames_excluded": 10,
+  "git_commit": "ff255712",
+  "weights": {
+    "hazard": {
+      "path": "runs/detect/card_C_11n_paper_s0/weights/best.pt",
+      "sha256_16": "967197f45aa72b75"
+    },
+    "coco": {
+      "path": "yolo11n.pt",
+      "sha256_16": "0ebbc80d4a7680d1"
+    }
+  },
+  "model_warmup": {
+    "synthetic_frame_wh": [
+      640,
+      480
+    ],
+    "hazard_ms": 21349.936,
+    "coco_ms": 446.642,
+    "wall_ms": 21796.618
+  },
+  "config": {
+    "hazard": {
+      "weights": "runs/detect/card_C_11n_paper_s0/weights/best.pt",
+      "imgsz": 960,
+      "conf": 0.25,
+      "iou": 0.5,
+      "expect_names": {
+        "0": "pothole",
+        "1": "speed_bump"
+      }
+    },
+    "coco": {
+      "weights": "yolo11n.pt",
+      "imgsz": 640,
+      "conf": 0.35,
+      "iou": 0.5,
+      "classes": null
+    },
+    "fsm": {
+      "corridor_x": [
+        0.25,
+        0.75
+      ],
+      "obstacle_labels": [
+        "coco:person",
+        "coco:bicycle",
+        "coco:car",
+        "coco:motorcycle",
+        "coco:bus",
+        "coco:truck",
+        "coco:dog"
+      ],
+      "obstacle_min_conf": 0.4,
+      "obstacle_warn_bottom": 0.55,
+      "obstacle_stop_bottom": 0.85,
+      "obstacle_stop_height": 0.45,
+      "hazard_labels": [
+        "hazard:pothole",
+        "hazard:speed_bump"
+      ],
+      "hazard_min_conf": 0.35,
+      "hazard_warn_bottom": 0.5,
+      "range_warn_m": 2.0,
+      "range_stop_m": 0.5,
+      "escalate_frames": 2,
+      "release_frames": 10,
+      "stale_timeout_s": 1.0
+    },
+    "stream": {
+      "warmup_frames": 10
+    }
+  },
+  "latency_ms": {
+    "hazard_ms": {
+      "n": 0
+    },
+    "coco_ms": {
+      "n": 0
+    },
+    "fsm_ms": {
+      "n": 0
+    },
+    "total_ms": {
+      "n": 0
+    }
+  },
+  "state_frames": {
+    "SAFE": 1,
+    "WARNING": 0,
+    "STOP": 0
+  },
+  "worst_state": "SAFE",
+  "note": "Latency measured on this machine for this run only. FSM thresholds are placeholders."
+}

@@ -1,0 +1,82 @@
+{
+ "class_names": [
+  "Rumble Strip",
+  "Speed-Bump"
+ ],
+ "train": {
+  "images": 1014,
+  "label_files": 1014,
+  "images_missing_label": 0,
+  "labels_without_image": 0,
+  "boxes_in_labels_without_image": 0,
+  "hazard_free_images": 0,
+  "boxes": {
+   "Rumble Strip": 536,
+   "Speed-Bump": 522
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "Rumble Strip": 0.1321,
+   "Speed-Bump": 0.1021
+  }
+ },
+ "valid": {
+  "images": 339,
+  "label_files": 339,
+  "images_missing_label": 0,
+  "labels_without_image": 0,
+  "boxes_in_labels_without_image": 0,
+  "hazard_free_images": 0,
+  "boxes": {
+   "Rumble Strip": 103,
+   "Speed-Bump": 238
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "Rumble Strip": 0.2251,
+   "Speed-Bump": 0.1163
+  }
+ },
+ "test": {
+  "images": 339,
+  "label_files": 339,
+  "images_missing_label": 0,
+  "labels_without_image": 0,
+  "boxes_in_labels_without_image": 0,
+  "hazard_free_images": 0,
+  "boxes": {
+   "Rumble Strip": 52,
+   "Speed-Bump": 316
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "Rumble Strip": 0.1637,
+   "Speed-Bump": 0.0902
+  }
+ },
+ "corrupt_images": [],
+ "image_sizes_top5": [
+  [
+   "640x640",
+   1692
+  ]
+ ],
+ "exact_duplicate_images": 0,
+ "near_duplicates_dhash_le4": {
+  "pairs": 2671,
+  "pairs_crossing_source_splits": 267,
+  "groups": 696,
+  "largest_group": 276,
+  "images_in_groups_of_2_plus": 1215
+ },
+ "filename_families_top15": [
+  [
+   "frame#-#-#-#",
+   851
+  ],
+  [
+   "frame#-#-#-#-#-",
+   841
+  ]
+ ]
+}

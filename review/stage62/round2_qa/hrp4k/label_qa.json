@@ -1,0 +1,71 @@
+{
+ "class_names": [
+  "pothole"
+ ],
+ "train": {
+  "images": 2286,
+  "label_files": 4203,
+  "images_missing_label": 0,
+  "labels_without_image": 1917,
+  "boxes_in_labels_without_image": 2469,
+  "hazard_free_images": 789,
+  "boxes": {
+   "pothole": 2790
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "pothole": 0.0212
+  }
+ },
+ "valid": {
+  "images": 900,
+  "label_files": 900,
+  "images_missing_label": 0,
+  "labels_without_image": 0,
+  "boxes_in_labels_without_image": 0,
+  "hazard_free_images": 300,
+  "boxes": {
+   "pothole": 1037
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "pothole": 0.0224
+  }
+ },
+ "test": {
+  "images": 900,
+  "label_files": 900,
+  "images_missing_label": 0,
+  "labels_without_image": 0,
+  "boxes_in_labels_without_image": 0,
+  "hazard_free_images": 300,
+  "boxes": {
+   "pothole": 921
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "pothole": 0.0219
+  }
+ },
+ "corrupt_images": [],
+ "image_sizes_top5": [
+  [
+   "3840x2160",
+   4086
+  ]
+ ],
+ "exact_duplicate_images": 0,
+ "near_duplicates_dhash_le4": {
+  "pairs": 8715,
+  "pairs_crossing_source_splits": 5187,
+  "groups": 2985,
+  "largest_group": 919,
+  "images_in_groups_of_2_plus": 1238
+ },
+ "filename_families_top15": [
+  [
+   "#",
+   4086
+  ]
+ ]
+}

@@ -1,0 +1,8 @@
+./gp36data/__pycache__
+./hardware/laptop/__pycache__
+./hardware/tests/__pycache__
+./perception/__pycache__
+./review/card_v1/__pycache__
+./tests/__pycache__
+./tools/__pycache__
+./__pycache__

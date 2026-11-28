@@ -4,7 +4,7 @@ class_check_<id>.jpg with 12 random boxed frames per id for Ahmed to look at. Th
 970 pothole / 755 speed bump boxes in its val split; speed bumps are wide and flat across the lane."""
 import os, csv, random, statistics, collections
 from PIL import Image, ImageDraw
-HERE = os.path.dirname(os.path.abspath(__file__)); RAW = os.path.join(HERE, '..', '..', 'data_card', 'raw')
+HERE = os.path.dirname(os.path.abspath(__file__)); RAW = os.path.join(HERE, '..', '..', 'data', 'card_raw')
 by = collections.defaultdict(list)
 for r in csv.DictReader(open(os.path.join(HERE, 'card_index.csv'), encoding='utf-8')):
     if int(r['label_bytes']) <= 0: continue

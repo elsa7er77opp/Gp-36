@@ -1,0 +1,18 @@
+{
+ "pred": "runs\\detect\\card_C_11n_tgt_s0_CARDVAL\\predictions.json",
+ "dataset": "data\\road_hazards_card_v4",
+ "split": "val",
+ "images": 2135,
+ "matched_image_ids": 2067,
+ "protocol": "greedy IoU 0.5, 101-point AP; diagnostic, not an A1 result",
+ "pothole": {
+  "gt": 1240,
+  "predictions": 7275,
+  "ap50": 0.754
+ },
+ "speed_bump": {
+  "gt": 1188,
+  "predictions": 3207,
+  "ap50": 0.752
+ }
+}

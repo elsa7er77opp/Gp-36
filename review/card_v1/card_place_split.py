@@ -11,7 +11,7 @@ Leak check across splits on the scene part only (top 62 % of the frame, bonnet r
 import os, sys, re, csv, json, itertools, shutil, collections
 import numpy as np, cv2
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-V1, V3 = os.path.join(ROOT, 'road_hazards_card_v1'), os.path.join(ROOT, 'road_hazards_card_v3')
+V1, V3 = os.path.join(ROOT, 'data', 'road_hazards_card_v1'), os.path.join(ROOT, 'data', 'road_hazards_card_v3')
 def place(fn):
     ds, seq, fr = fn[:-4].split('__')
     if ds == 'Germany-Batch1': return 'germany'

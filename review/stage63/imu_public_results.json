@@ -1,0 +1,452 @@
+{
+ "label": "PUBLIC-DATA STUDY (PVS) - NOT A6 EVIDENCE",
+ "recordings": {
+  "1": {
+   "vehicle": "VW Saveiro",
+   "samples": 144036,
+   "minutes": 24.0,
+   "bump_samples": 3455,
+   "bad_left": 22155,
+   "bad_right": 21403,
+   "speed_median": 6.6189446,
+   "az_mean": 0.9996054340545596,
+   "gx_std": 3.3655215992539405
+  },
+  "2": {
+   "vehicle": "VW Saveiro",
+   "samples": 124684,
+   "minutes": 20.8,
+   "bump_samples": 2006,
+   "bad_left": 30677,
+   "bad_right": 30701,
+   "speed_median": 6.6921515,
+   "az_mean": 0.9870105923936261,
+   "gx_std": 2.994009263316732
+  },
+  "3": {
+   "vehicle": "VW Saveiro",
+   "samples": 105816,
+   "minutes": 17.6,
+   "bump_samples": 609,
+   "bad_left": 8255,
+   "bad_right": 7526,
+   "speed_median": 7.145476,
+   "az_mean": 0.9866413469663486,
+   "gx_std": 3.051385203946142
+  },
+  "4": {
+   "vehicle": "Fiat Bravo",
+   "samples": 132492,
+   "minutes": 22.1,
+   "bump_samples": 3134,
+   "bad_left": 18910,
+   "bad_right": 17658,
+   "speed_median": 7.431891,
+   "az_mean": 0.999935587785873,
+   "gx_std": 3.830462214214167
+  },
+  "5": {
+   "vehicle": "Fiat Bravo",
+   "samples": 133877,
+   "minutes": 22.3,
+   "bump_samples": 1943,
+   "bad_left": 47163,
+   "bad_right": 47780,
+   "speed_median": 5.2646403,
+   "az_mean": 0.9880186175506408,
+   "gx_std": 3.1778205846016108
+  },
+  "6": {
+   "vehicle": "Fiat Bravo",
+   "samples": 96279,
+   "minutes": 16.0,
+   "bump_samples": 606,
+   "bad_left": 4782,
+   "bad_right": 5646,
+   "speed_median": 6.575975,
+   "az_mean": 0.9884385324518683,
+   "gx_std": 3.2219209471926002
+  },
+  "7": {
+   "vehicle": "Fiat Palio",
+   "samples": 128548,
+   "minutes": 21.4,
+   "bump_samples": 2876,
+   "bad_left": 13950,
+   "bad_right": 11278,
+   "speed_median": 7.8825145,
+   "az_mean": 1.0008636366817998,
+   "gx_std": 5.665875517363882
+  },
+  "8": {
+   "vehicle": "Fiat Palio",
+   "samples": 123618,
+   "minutes": 20.6,
+   "bump_samples": 1837,
+   "bad_left": 37203,
+   "bad_right": 34700,
+   "speed_median": 6.8142,
+   "az_mean": 0.9837067362689478,
+   "gx_std": 4.228635641484852
+  },
+  "9": {
+   "vehicle": "Fiat Palio",
+   "samples": 91555,
+   "minutes": 15.3,
+   "bump_samples": 643,
+   "bad_left": 10079,
+   "bad_right": 6219,
+   "speed_median": 8.550784,
+   "az_mean": 0.9858956243696154,
+   "gx_std": 4.921236299023194
+  }
+ },
+ "A": {
+  "version": "A",
+  "classes": [
+   "bump",
+   "no_bump"
+  ],
+  "window_counts": {
+   "100": {
+    "bump": 393,
+    "no_bump": 21146
+   },
+   "200": {
+    "bump": 221,
+    "no_bump": 10506
+   }
+  },
+  "folds": [
+   {
+    "test_vehicle": "Fiat Bravo",
+    "test_recordings": [
+     4,
+     5,
+     6
+    ],
+    "train_recordings": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     9
+    ],
+    "chosen_window": 200,
+    "chosen_model": "gnb_project",
+    "inner_val_balanced_acc": 0.7348779867766543,
+    "test_windows": 3599,
+    "confusion": [
+     [
+      54,
+      19
+     ],
+     [
+      1078,
+      2448
+     ]
+    ],
+    "accuracy": 0.6951931091969992,
+    "balanced_accuracy": 0.7169985780775296,
+    "recall": {
+     "bump": 0.7397260273972602,
+     "no_bump": 0.6942711287577992
+    },
+    "precision": {
+     "bump": 0.04770318021201413,
+     "no_bump": 0.992298338062424
+    },
+    "test_speed_mps_median": 6.6827173900000005,
+    "all_models_test_balanced_acc_info_only": {
+     "gnb_project": 0.7169985780775296,
+     "random_forest": 0.7117615521488123,
+     "hist_gb": 0.7802547028337439
+    }
+   },
+   {
+    "test_vehicle": "Fiat Palio",
+    "test_recordings": [
+     7,
+     8,
+     9
+    ],
+    "train_recordings": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "chosen_window": 200,
+    "chosen_model": "hist_gb",
+    "inner_val_balanced_acc": 0.8166709212026677,
+    "test_windows": 3411,
+    "confusion": [
+     [
+      31,
+      40
+     ],
+     [
+      9,
+      3331
+     ]
+    ],
+    "accuracy": 0.9856347112283788,
+    "balanced_accuracy": 0.716962553765708,
+    "recall": {
+     "bump": 0.43661971830985913,
+     "no_bump": 0.9973053892215569
+    },
+    "precision": {
+     "bump": 0.775,
+     "no_bump": 0.9881340848412934
+    },
+    "test_speed_mps_median": 7.791966390000002,
+    "all_models_test_balanced_acc_info_only": {
+     "gnb_project": 0.8442164965842962,
+     "random_forest": 0.5764168845407776,
+     "hist_gb": 0.716962553765708
+    }
+   },
+   {
+    "test_vehicle": "VW Saveiro",
+    "test_recordings": [
+     1,
+     2,
+     3
+    ],
+    "train_recordings": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "chosen_window": 200,
+    "chosen_model": "gnb_project",
+    "inner_val_balanced_acc": 0.762141430187288,
+    "test_windows": 3717,
+    "confusion": [
+     [
+      74,
+      3
+     ],
+     [
+      1255,
+      2385
+     ]
+    ],
+    "accuracy": 0.6615550174872209,
+    "balanced_accuracy": 0.8081293706293706,
+    "recall": {
+     "bump": 0.961038961038961,
+     "no_bump": 0.6552197802197802
+    },
+    "precision": {
+     "bump": 0.05568096313017306,
+     "no_bump": 0.9987437185929648
+    },
+    "test_speed_mps_median": 6.79755441,
+    "all_models_test_balanced_acc_info_only": {
+     "gnb_project": 0.8081293706293706,
+     "random_forest": 0.8663586413586414,
+     "hist_gb": 0.8711663336663337
+    }
+   }
+  ],
+  "mean_accuracy": 0.7807942793041995,
+  "mean_balanced_accuracy": 0.7473635008242029
+ },
+ "B_assumption_pothole_proxy": {
+  "version": "B",
+  "classes": [
+   "bump",
+   "pothole_proxy",
+   "smooth"
+  ],
+  "window_counts": {
+   "100": {
+    "bump": 393,
+    "pothole_proxy": 3919,
+    "smooth": 8957
+   },
+   "200": {
+    "bump": 221,
+    "pothole_proxy": 1928,
+    "smooth": 4410
+   }
+  },
+  "folds": [
+   {
+    "test_vehicle": "Fiat Bravo",
+    "test_recordings": [
+     4,
+     5,
+     6
+    ],
+    "train_recordings": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     9
+    ],
+    "chosen_window": 200,
+    "chosen_model": "hist_gb",
+    "inner_val_balanced_acc": 0.6834316042780558,
+    "test_windows": 2168,
+    "confusion": [
+     [
+      48,
+      18,
+      7
+     ],
+     [
+      6,
+      537,
+      162
+     ],
+     [
+      0,
+      76,
+      1314
+     ]
+    ],
+    "accuracy": 0.8759225092250923,
+    "balanced_accuracy": 0.7881867050807038,
+    "recall": {
+     "bump": 0.6575342465753424,
+     "pothole_proxy": 0.7617021276595745,
+     "smooth": 0.9453237410071943
+    },
+    "precision": {
+     "bump": 0.8888888888888888,
+     "pothole_proxy": 0.8510301109350238,
+     "smooth": 0.8860418071476737
+    },
+    "test_speed_mps_median": 11.70369157,
+    "all_models_test_balanced_acc_info_only": {
+     "gnb_project": 0.673312798318617,
+     "random_forest": 0.7823608790030057,
+     "hist_gb": 0.7881867050807038
+    }
+   },
+   {
+    "test_vehicle": "Fiat Palio",
+    "test_recordings": [
+     7,
+     8,
+     9
+    ],
+    "train_recordings": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "chosen_window": 200,
+    "chosen_model": "random_forest",
+    "inner_val_balanced_acc": 0.843946524706152,
+    "test_windows": 2117,
+    "confusion": [
+     [
+      21,
+      49,
+      1
+     ],
+     [
+      2,
+      601,
+      1
+     ],
+     [
+      5,
+      926,
+      511
+     ]
+    ],
+    "accuracy": 0.5351913084553613,
+    "balanced_accuracy": 0.5483922308363135,
+    "recall": {
+     "bump": 0.29577464788732394,
+     "pothole_proxy": 0.9950331125827815,
+     "smooth": 0.35436893203883496
+    },
+    "precision": {
+     "bump": 0.75,
+     "pothole_proxy": 0.3813451776649746,
+     "smooth": 0.9961013645224172
+    },
+    "test_speed_mps_median": 12.143088349999996,
+    "all_models_test_balanced_acc_info_only": {
+     "gnb_project": 0.7165410215639193,
+     "random_forest": 0.5483922308363135,
+     "hist_gb": 0.615663041020723
+    }
+   },
+   {
+    "test_vehicle": "VW Saveiro",
+    "test_recordings": [
+     1,
+     2,
+     3
+    ],
+    "train_recordings": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "chosen_window": 200,
+    "chosen_model": "hist_gb",
+    "inner_val_balanced_acc": 0.696492456255329,
+    "test_windows": 2274,
+    "confusion": [
+     [
+      61,
+      11,
+      5
+     ],
+     [
+      50,
+      540,
+      29
+     ],
+     [
+      1,
+      59,
+      1518
+     ]
+    ],
+    "accuracy": 0.9318381706244503,
+    "balanced_accuracy": 0.8755199255269895,
+    "recall": {
+     "bump": 0.7922077922077922,
+     "pothole_proxy": 0.8723747980613893,
+     "smooth": 0.9619771863117871
+    },
+    "precision": {
+     "bump": 0.5446428571428571,
+     "pothole_proxy": 0.8852459016393442,
+     "smooth": 0.9780927835051546
+    },
+    "test_speed_mps_median": 11.45152116,
+    "all_models_test_balanced_acc_info_only": {
+     "gnb_project": 0.7787100864583865,
+     "random_forest": 0.8813187221603839,
+     "hist_gb": 0.8755199255269895
+    }
+   }
+  ],
+  "mean_accuracy": 0.7809839961016346,
+  "mean_balanced_accuracy": 0.7373662871480023
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "frames": 1179,
+  "seconds": 90.4,
+  "esp_ip": "172.20.10.2",
+  "config": "C:\\Users\\ahmed\\Desktop\\GP36_AI\\perception\\config_card_candidate_laptop.yaml",
+  "detector_plus_fsm_ms": {
+    "n": 1179,
+    "mean": 61.27,
+    "p50": 56.75,
+    "p95": 101.13,
+    "p99": 119.4,
+    "max": 507.24
+  },
+  "decision_to_esp_ack_ms": {
+    "n": 4,
+    "mean": 37.84,
+    "p50": 41.52,
+    "p95": 42.88,
+    "p99": 43.03,
+    "max": 43.07
+  },
+  "state_changes": 4,
+  "ping_rtt_ms": {
+    "n": 183,
+    "mean": 11.19,
+    "p50": 9.36,
+    "p95": 18.78,
+    "p99": 39.95,
+    "max": 61.3
+  },
+  "esp_status_packets": 4736,
+  "bad_packets": 0,
+  "note": "Laptop + own ESP32 board on Wi-Fi, LED only, no motors. ack = heartbeat wait (<=20 ms at 50 Hz) + Wi-Fi to ESP + ESP status period (<=20 ms) + Wi-Fi back."
+}

@@ -1,0 +1,10 @@
+place,class,iou_0,iou_0-0.1,iou_0.1-0.3,iou_0.3-0.5,total
+Germany-Batch2__bibi,pothole,15,0,1,17,33
+Germany-Batch2__bibi,speed_bump,26,15,13,2,56
+Germany-Batch2__korntal,speed_bump,0,0,0,20,20
+Italy__avetrana,pothole,301,6,7,15,329
+Italy__avetrana,speed_bump,30,0,0,1,31
+Italy__carmiano,pothole,9,0,0,0,9
+Italy__carmiano,speed_bump,1,0,0,13,14
+Italy__monte,pothole,42,0,2,1,45
+Italy__monte,speed_bump,11,0,0,5,16

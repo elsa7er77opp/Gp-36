@@ -1,0 +1,61 @@
+# hardware tests after command lease + stale 0.5 candidate (simulation, not a physical pass), run 2026-11-22T00:15:29Z
+## test_command_lease
+test_frozen_capture_loop_now_stops (__main__.TestLease)
+Known finding 2 (PROJECT_STATE): capture loop blocks, nobody calls tick() or set_drive(). ... 
+  [simulation, not a physical pass] frozen loop -> sim motors 0: 264.6 ms
+ok
+test_refreshed_drive_stays_drive (__main__.TestLease) ... ok
+test_stop_is_latched_until_new_drive (__main__.TestLease) ... ok
+test_unrefreshed_drive_expires_to_stop (__main__.TestLease) ... 
+  [simulation, not a physical pass] last set_drive -> sim motors 0 (lease 300 ms): 302.7 ms
+ok
+test_stream_loss_under_1s_with_stale_0_5 (__main__.TestStale05) ... 
+  [simulation, not a physical pass] last frame -> FSM stale 0.5 s STOP -> sim motors 0: 561.1 ms
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.026s
+
+OK
+exit=0
+## test_fault_injection
+test_boot_without_command_stops (__main__.TestDecideFaults) ... ok
+test_link_loss_boundary (__main__.TestDecideFaults) ... ok
+test_sensor_loss_stale_and_invalid (__main__.TestDecideFaults) ... ok
+test_commanded_stop_reaches_sim (__main__.TestLinkLossSim) ... ok
+test_heartbeat_stops_link_lost_within_1s (__main__.TestLinkLossSim) ... 
+  [simulation, not a physical pass] heartbeat stopped -> sim LINK_LOST STOP: 306.2 ms
+ok
+test_range_sensor_invalid_stops (__main__.TestSensorLossSim) ... 
+  [simulation, not a physical pass] range reading invalid -> sim LUNA_STALE STOP: 19.6 ms
+ok
+test_known_gap_frozen_loop_keeps_driving (__main__.TestStreamLossSim)
+Documents known finding 2 (PROJECT_STATE): if cap.read() blocks, nobody calls tick() while the ... 
+  [simulation, not a physical pass] frozen capture loop: still DRIVE after 1500 ms (known gap)
+ok
+test_stream_loss_stops_via_fsm (__main__.TestStreamLossSim) ... 
+  [simulation, not a physical pass] last frame -> FSM stale STOP -> sim motors 0: 1010.5 ms
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.293s
+
+OK
+exit=0
+## test_hub_link
+test_esp_to_laptop_across_wraps (__main__.TestClockSync) ... ok
+test_offset_from_min_rtt (__main__.TestClockSync) ... ok
+test_wraparound (__main__.TestClockSync) ... ok
+test_imu_units_and_missing (__main__.TestParsing) ... ok
+test_reason_names (__main__.TestParsing) ... ok
+test_status_roundtrip (__main__.TestParsing) ... ok
+test_default_heartbeat_is_stop (__main__.TestWithSimulator) ... ok
+test_drive_then_link_loss_stops (__main__.TestWithSimulator) ... ok
+test_imu_and_clock_sync (__main__.TestWithSimulator) ... ok
+test_local_range_stop (__main__.TestWithSimulator) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.700s
+
+OK
+exit=0

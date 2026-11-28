@@ -1,0 +1,9 @@
+{
+ "run": "card_C_11n_tgt_sb15_s0",
+ "rule": "speed_bump >= 0.746 AND pothole >= 0.740 (STATUS, written before launch)",
+ "speed_bump": 0.714,
+ "pothole": 0.737,
+ "accepted": false,
+ "D2_base": "baseline (CARD v4 train + card_add)",
+ "T2_bump_floor": 0.716
+}

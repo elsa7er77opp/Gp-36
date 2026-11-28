@@ -1,0 +1,1 @@
+Self-consistency rule written BEFORE the second pass (2026-11-28): primary agreement = same label decision (label as pothole/speed_bump vs do-not-label, where U and every N-* count as do-not-label) on the random 10 % re-review; stop if primary agreement < 90 %. Secondary (reported only) = exact verdict code agreement.

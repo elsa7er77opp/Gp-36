@@ -3,7 +3,7 @@ across splits, verified with ORB + RANSAC (>= 30 inliers). Usage: card_leakcheck
 import os, sys, csv, json
 import numpy as np, cv2
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-V1 = os.path.join(ROOT, sys.argv[1])
+V1 = os.path.join(ROOT, sys.argv[1])  # e.g. data\\road_hazards_card_v4
 items = [dict(sp=sp, f=f, new=sp) for sp in ('train', 'val', 'test') for f in sorted(os.listdir(os.path.join(V1, 'images', sp)))]
 # leak check
 def load(i):

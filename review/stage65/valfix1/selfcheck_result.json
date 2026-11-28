@@ -1,0 +1,13 @@
+{
+ "items": 203,
+ "primary_agree": 177,
+ "primary_rate": 0.8719211822660099,
+ "exact_agree": 163,
+ "exact_rate": 0.8029556650246306,
+ "pass1_vs_pass2": {
+  "L->n": 13,
+  "n->n": 123,
+  "L->L": 54,
+  "n->L": 13
+ }
+}

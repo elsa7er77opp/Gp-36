@@ -1,0 +1,85 @@
+﻿GP36_AI - CPU test run (stage 56 checks)
+Date/time: 2026-11-20 18:15:37 +02:00
+Working directory: C:\Users\ahmed\Desktop\GP36_AI
+CUDA_VISIBLE_DEVICES: -1
+Python: Python 3.12.10 (venv\Scripts\python.exe)
+hardware\tests\test_hub_link.py exists: True
+
+Commands run (PowerShell, from project root):
+1. $env:CUDA_VISIBLE_DEVICES='-1'; venv\Scripts\python.exe -m pytest tests/test_perception.py -v
+   (pytest not installed in venv; fallback used)
+2. $env:CUDA_VISIBLE_DEVICES='-1'; $env:PYTHONPATH='tests'; venv\Scripts\python.exe -m unittest -v test_perception
+3. $env:CUDA_VISIBLE_DEVICES='-1'; $env:PYTHONPATH='hardware\laptop;hardware\tests'; venv\Scripts\python.exe -m unittest -v test_hub_link
+   (hub_link and hub_sim are in hardware\laptop; test uses 127.0.0.1 simulator only)
+
+==================================================================
+RUN 1: pytest tests/test_perception.py -v
+Exit code: 1
+--- full console output (stdout+stderr) ---
+C:\Users\ahmed\Desktop\GP36_AI\venv\Scripts\python.exe: No module named pytest
+
+==================================================================
+RUN 2: unittest -v test_perception (PYTHONPATH=tests)
+Exit code: 0
+--- full console output (stdout+stderr) ---
+test_hazard_and_coco_share_one_predict_result (test_perception.TestCombinedDetector.test_hazard_and_coco_share_one_predict_result) ... ok
+test_config_yaml_matches_fsm_fields (test_perception.TestConfigFile.test_config_yaml_matches_fsm_fields) ... ok
+test_detectors_module_imports_without_ultralytics (test_perception.TestConfigFile.test_detectors_module_imports_without_ultralytics) ... ok
+test_unknown_key_rejected (test_perception.TestConfigFile.test_unknown_key_rejected) ... ok
+test_escalation_needs_consecutive_frames (test_perception.TestHysteresis.test_escalation_needs_consecutive_frames) ... ok
+test_missed_detection_keeps_stop (test_perception.TestHysteresis.test_missed_detection_keeps_stop) ... ok
+test_no_input_at_all_is_stop (test_perception.TestHysteresis.test_no_input_at_all_is_stop) ... ok
+test_range_stop_is_immediate (test_perception.TestHysteresis.test_range_stop_is_immediate) ... ok
+test_release_is_slow (test_perception.TestHysteresis.test_release_is_slow) ... ok
+test_single_glitch_does_not_escalate (test_perception.TestHysteresis.test_single_glitch_does_not_escalate) ... ok
+test_stale_input_forces_stop (test_perception.TestHysteresis.test_stale_input_forces_stop) ... ok
+test_bump_ahead_is_warning (test_perception.TestInstantState.test_bump_ahead_is_warning) ... ok
+test_empty_is_safe (test_perception.TestInstantState.test_empty_is_safe) ... ok
+test_far_bump_is_safe (test_perception.TestInstantState.test_far_bump_is_safe) ... ok
+test_far_person_is_safe (test_perception.TestInstantState.test_far_person_is_safe) ... ok
+test_hazard_never_stops_on_its_own (test_perception.TestInstantState.test_hazard_never_stops_on_its_own) ... ok
+test_low_confidence_person_ignored (test_perception.TestInstantState.test_low_confidence_person_ignored) ... ok
+test_near_person_in_corridor_is_stop (test_perception.TestInstantState.test_near_person_in_corridor_is_stop) ... ok
+test_person_ahead_is_warning (test_perception.TestInstantState.test_person_ahead_is_warning) ... ok
+test_person_outside_corridor_is_safe (test_perception.TestInstantState.test_person_outside_corridor_is_safe) ... ok
+test_range_thresholds (test_perception.TestInstantState.test_range_thresholds) ... ok
+test_tall_person_is_stop (test_perception.TestInstantState.test_tall_person_is_stop) ... ok
+test_unlisted_class_ignored (test_perception.TestInstantState.test_unlisted_class_ignored) ... ok
+test_worst_case_wins (test_perception.TestInstantState.test_worst_case_wins) ... ok
+test_fsm_label_lists_are_namespaced (test_perception.TestNamespaces.test_fsm_label_lists_are_namespaced) ... ok
+test_same_class_id_different_models_do_not_collide (test_perception.TestNamespaces.test_same_class_id_different_models_do_not_collide) ... ok
+test_unknown_namespace_rejected (test_perception.TestNamespaces.test_unknown_namespace_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.201s
+
+OK
+
+==================================================================
+RUN 3: unittest -v test_hub_link (PYTHONPATH=hardware\laptop;hardware\tests)
+Exit code: 1
+--- full console output (stdout+stderr) ---
+test_offset_from_min_rtt (test_hub_link.TestClockSync.test_offset_from_min_rtt) ... ok
+test_wraparound (test_hub_link.TestClockSync.test_wraparound) ... ok
+test_imu_units_and_missing (test_hub_link.TestParsing.test_imu_units_and_missing) ... ok
+test_reason_names (test_hub_link.TestParsing.test_reason_names) ... ok
+test_status_roundtrip (test_hub_link.TestParsing.test_status_roundtrip) ... ok
+test_default_heartbeat_is_stop (test_hub_link.TestWithSimulator.test_default_heartbeat_is_stop) ... ok
+test_drive_then_link_loss_stops (test_hub_link.TestWithSimulator.test_drive_then_link_loss_stops) ... ok
+test_imu_and_clock_sync (test_hub_link.TestWithSimulator.test_imu_and_clock_sync) ... FAIL
+test_local_range_stop (test_hub_link.TestWithSimulator.test_local_range_stop) ... ok
+
+======================================================================
+FAIL: test_imu_and_clock_sync (test_hub_link.TestWithSimulator.test_imu_and_clock_sync)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ahmed\Desktop\GP36_AI\hardware\tests\test_hub_link.py", line 102, in test_imu_and_clock_sync
+    self.assertLess(err, 2000)   # localhost only; real Wi-Fi offset error must be measured on hardware
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 274877906824 not less than 2000
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.738s
+
+FAILED (failures=1)
+

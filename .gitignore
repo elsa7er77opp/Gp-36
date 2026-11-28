@@ -51,3 +51,20 @@ supervisor_*/**/*.docx
 
 # hashes only (no pixels): lets cloud sessions run the leakage guard
 !review/new_data_r3/protected_hashes.npz
+
+# Added 2026-11-28 (GitHub upload of the YOLO work): local-only material
+data/
+UPLOAD_DRIVE_*/
+STUDY_*/
+deliverables/
+archive/
+PROJECT_FILES/
+.claude/settings.local.json
+review/alldata_v1/ds/labels/
+runs/**/*.mp4
+*.tmp
+*.pdf#
+.~lock*
+docs/**/build_*/
+docs/**/old_versions/
+review/stage65/valfix1/human_review/img/

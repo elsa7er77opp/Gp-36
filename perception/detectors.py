@@ -46,3 +46,35 @@ class NamespacedDetector:
         dets = [Detection(self.ns, int(c), self.names[int(c)], float(p), tuple(float(v) for v in box), (w, h))
                 for box, c, p in zip(xyxy, cls, conf)]
         return dets, ms
+
+
+class CombinedDetector:
+    """Single runtime API for the hazard and COCO detectors.
+
+    The two checkpoints remain separate; this class runs both on the same frame
+    and returns one namespaced detection list plus each detector's latency.
+    """
+
+    def __init__(self, hazard_cfg, coco_cfg, device=None):
+        self.hazard = NamespacedDetector(
+            hazard_cfg["weights"], "hazard",
+            imgsz=hazard_cfg.get("imgsz", 960),
+            conf=hazard_cfg.get("conf", 0.25),
+            iou=hazard_cfg.get("iou", 0.5),
+            expect_names=hazard_cfg.get("expect_names"),
+            device=device,
+        )
+        self.coco = NamespacedDetector(
+            coco_cfg["weights"], "coco",
+            imgsz=coco_cfg.get("imgsz", 640),
+            conf=coco_cfg.get("conf", 0.25),
+            iou=coco_cfg.get("iou", 0.5),
+            classes=coco_cfg.get("classes"),
+            device=device,
+        )
+
+    def predict(self, frame):
+        """Return (all_detections, hazard_ms, coco_ms) for one BGR frame."""
+        hazard_detections, hazard_ms = self.hazard.predict(frame)
+        coco_detections, coco_ms = self.coco.predict(frame)
+        return hazard_detections + coco_detections, hazard_ms, coco_ms

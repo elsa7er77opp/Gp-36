@@ -1,0 +1,146 @@
+# test outputs 2026-11-28 14:09:59 - host/simulation only, NOT hardware
+
+===== hardware.tests.test_hub_brake_pi
+test_before_init_is_off_not_brake (hardware.tests.test_hub_brake_pi.TestBrakePerReason.test_before_init_is_off_not_brake) ... ok
+test_every_stop_reason_brakes (hardware.tests.test_hub_brake_pi.TestBrakePerReason.test_every_stop_reason_brakes) ... ok
+test_link_lost_timing_unchanged (hardware.tests.test_hub_brake_pi.TestBrakePerReason.test_link_lost_timing_unchanged) ... ok
+test_run_when_all_ok (hardware.tests.test_hub_brake_pi.TestBrakePerReason.test_run_when_all_ok) ... ok
+test_statements (hardware.tests.test_hub_brake_pi.TestCSourcesMatchPort.test_statements) ... ok
+test_link_loss_brakes (hardware.tests.test_hub_brake_pi.TestSpeedOverUdpSim.test_link_loss_brakes) ... 
+  [simulation, not a physical pass] heartbeat stopped -> sim brake: 313.0 ms (hub limit 300 ms + loop)
+ok
+test_speed_lease_expires_to_brake (hardware.tests.test_hub_brake_pi.TestSpeedOverUdpSim.test_speed_lease_expires_to_brake) ... 
+  [simulation, not a physical pass] unrefreshed SPEED -> brake after 328.0 ms
+ok
+test_speed_tracks_then_stop_brakes (hardware.tests.test_hub_brake_pi.TestSpeedOverUdpSim.test_speed_tracks_then_stop_brakes) ... 
+  [simulation, not a physical pass] wheel speed after 1.5 s at target 0.45 m/s: 0.450 m/s, PWM 129
+  [simulation, not a physical pass] set_stop -> sim brake mode: 62.0 ms
+ok
+test_cmd_stop_and_local_range_brake (hardware.tests.test_hub_brake_pi.TestSpeedPi.test_cmd_stop_and_local_range_brake) ... ok
+test_open_loop_drive_and_boot_reset_pi (hardware.tests.test_hub_brake_pi.TestSpeedPi.test_open_loop_drive_and_boot_reset_pi) ... ok
+test_pi_drives_then_link_loss_brakes_and_resets (hardware.tests.test_hub_brake_pi.TestSpeedPi.test_pi_drives_then_link_loss_brakes_and_resets) ... ok
+test_pi_step_matches_design_gains (hardware.tests.test_hub_brake_pi.TestSpeedPi.test_pi_step_matches_design_gains) ... ok
+test_reverse_sign_change_zero_and_saturation (hardware.tests.test_hub_brake_pi.TestSpeedPi.test_reverse_sign_change_zero_and_saturation) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.792s
+
+OK
+exit 0
+
+===== hardware.tests.test_hub_link
+test_esp_to_laptop_across_wraps (hardware.tests.test_hub_link.TestClockSync.test_esp_to_laptop_across_wraps) ... ok
+test_offset_from_min_rtt (hardware.tests.test_hub_link.TestClockSync.test_offset_from_min_rtt) ... ok
+test_wraparound (hardware.tests.test_hub_link.TestClockSync.test_wraparound) ... ok
+test_imu_units_and_missing (hardware.tests.test_hub_link.TestParsing.test_imu_units_and_missing) ... ok
+test_reason_names (hardware.tests.test_hub_link.TestParsing.test_reason_names) ... ok
+test_status_roundtrip (hardware.tests.test_hub_link.TestParsing.test_status_roundtrip) ... ok
+test_default_heartbeat_is_stop (hardware.tests.test_hub_link.TestWithSimulator.test_default_heartbeat_is_stop) ... ok
+test_drive_then_link_loss_stops (hardware.tests.test_hub_link.TestWithSimulator.test_drive_then_link_loss_stops) ... ok
+test_imu_and_clock_sync (hardware.tests.test_hub_link.TestWithSimulator.test_imu_and_clock_sync) ... ok
+test_local_range_stop (hardware.tests.test_hub_link.TestWithSimulator.test_local_range_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.701s
+
+OK
+exit 0
+
+===== hardware.tests.test_fault_injection
+test_boot_without_command_stops (hardware.tests.test_fault_injection.TestDecideFaults.test_boot_without_command_stops) ... ok
+test_link_loss_boundary (hardware.tests.test_fault_injection.TestDecideFaults.test_link_loss_boundary) ... ok
+test_sensor_loss_stale_and_invalid (hardware.tests.test_fault_injection.TestDecideFaults.test_sensor_loss_stale_and_invalid) ... ok
+test_commanded_stop_reaches_sim (hardware.tests.test_fault_injection.TestLinkLossSim.test_commanded_stop_reaches_sim) ... ok
+test_heartbeat_stops_link_lost_within_1s (hardware.tests.test_fault_injection.TestLinkLossSim.test_heartbeat_stops_link_lost_within_1s) ... 
+  [simulation, not a physical pass] heartbeat stopped -> sim LINK_LOST STOP: 312.0 ms
+ok
+test_range_sensor_invalid_stops (hardware.tests.test_fault_injection.TestSensorLossSim.test_range_sensor_invalid_stops) ... 
+  [simulation, not a physical pass] range reading invalid -> sim LUNA_STALE STOP: 31.0 ms
+ok
+test_known_gap_frozen_loop_keeps_driving (hardware.tests.test_fault_injection.TestStreamLossSim.test_known_gap_frozen_loop_keeps_driving)
+Documents known finding 2 (PROJECT_STATE): if cap.read() blocks, nobody calls tick() while the ... 
+  [simulation, not a physical pass] frozen capture loop: still DRIVE after 1500 ms (known gap)
+ok
+test_stream_loss_stops_via_fsm (hardware.tests.test_fault_injection.TestStreamLossSim.test_stream_loss_stops_via_fsm) ... 
+  [simulation, not a physical pass] last frame -> FSM stale STOP -> sim motors 0: 1063.0 ms
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.337s
+
+OK
+exit 0
+
+===== hardware.tests.test_command_lease
+test_frozen_capture_loop_now_stops (hardware.tests.test_command_lease.TestLease.test_frozen_capture_loop_now_stops)
+Known finding 2 (PROJECT_STATE): capture loop blocks, nobody calls tick() or set_drive(). ... 
+  [simulation, not a physical pass] frozen loop -> sim motors 0: 312.0 ms
+ok
+test_refreshed_drive_stays_drive (hardware.tests.test_command_lease.TestLease.test_refreshed_drive_stays_drive) ... ok
+test_stop_is_latched_until_new_drive (hardware.tests.test_command_lease.TestLease.test_stop_is_latched_until_new_drive) ... ok
+test_unrefreshed_drive_expires_to_stop (hardware.tests.test_command_lease.TestLease.test_unrefreshed_drive_expires_to_stop) ... 
+  [simulation, not a physical pass] last set_drive -> sim motors 0 (lease 300 ms): 328.0 ms
+ok
+test_stream_loss_under_1s_with_stale_0_5 (hardware.tests.test_command_lease.TestStale05.test_stream_loss_under_1s_with_stale_0_5) ... 
+  [simulation, not a physical pass] last frame -> FSM stale 0.5 s STOP -> sim motors 0: 563.0 ms
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.083s
+
+OK
+exit 0
+
+===== tests.test_control_panel
+test_frozen_or_closed_gui_blocks_drive (tests.test_control_panel.TestLatchLogic.test_frozen_or_closed_gui_blocks_drive) ... ok
+test_resume_needs_both_steps (tests.test_control_panel.TestLatchLogic.test_resume_needs_both_steps) ... ok
+test_starts_latched_and_refuses_drive (tests.test_control_panel.TestLatchLogic.test_starts_latched_and_refuses_drive) ... ok
+test_stop_has_priority_over_drive (tests.test_control_panel.TestLatchLogic.test_stop_has_priority_over_drive) ... ok
+test_frozen_panel_stops_hub (tests.test_control_panel.TestStopOnSimHub.test_frozen_panel_stops_hub)
+GUI refresh stops (frozen window) while the FSM keeps sending DRIVE -> PANEL_STALE -> STOP. ... 
+  [SIMULATED, not an A5 pass] panel frozen -> hub (0,0) (gui_timeout 500 ms): 478.9 ms
+ok
+test_latch_holds_while_drive_keeps_arriving (tests.test_control_panel.TestStopOnSimHub.test_latch_holds_while_drive_keeps_arriving) ... ok
+test_program_crash_stops_hub_by_link_loss (tests.test_control_panel.TestStopOnSimHub.test_program_crash_stops_hub_by_link_loss)
+Whole laptop program dies (no STOP sent, heartbeats just end) -> hub LINK_LOST after 300 ms. ... 
+  [SIMULATED, not an A5 pass] program crash -> hub (0,0) by lease/LINK_LOST: 298.4 ms
+ok
+test_resume_needs_explicit_action (tests.test_control_panel.TestStopOnSimHub.test_resume_needs_explicit_action) ... ok
+test_stop_press_reaches_hub (tests.test_control_panel.TestStopOnSimHub.test_stop_press_reaches_hub)
+STOP press -> hub sim motors (0, 0). Repeated 10 times; worst case printed. ... 
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 50.5 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 25.6 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 25.4 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 26.0 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 24.9 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 11.4 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 25.0 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 15.0 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 29.3 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 23.7 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0), worst of 10: 50.5 ms
+ok
+test_window_buttons (tests.test_control_panel.TestWindow.test_window_buttons) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 7.822s
+
+OK
+exit 0
+
+===== matlab/control_v1/host_test/test_speed_pi_port.py
+steps 200, saturated steps in MATLAB vector 99
+max |u_port - u_matlab| = 1.774e-07, max |I_port - I_matlab| = 1.772e-07 (tolerance 1e-5, float32 vs double)
+C body statements missing from speed_pi.h: none
+PASS
+exit 0

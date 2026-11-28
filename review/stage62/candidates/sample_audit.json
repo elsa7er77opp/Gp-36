@@ -1,0 +1,40 @@
+{
+ "rf_qiyuanrobot_newdatasets": {
+  "requested": 60,
+  "downloaded": 60,
+  "failed": [],
+  "bytes": 3220672,
+  "image_sizes": {
+   "640x480": 2,
+   "640x640": 58
+  },
+  "sample_images_with_dhash64_le6_match_in_CARD_v4": {
+   "train": 0,
+   "val": 0,
+   "test": 1
+  }
+ },
+ "rf_vilnius_potholes_manholes_speedbumps": {
+  "requested": 60,
+  "downloaded": 60,
+  "failed": [],
+  "bytes": 9156104,
+  "image_sizes": {
+   "768x378": 50,
+   "1140x640": 6,
+   "1280x720": 4
+  },
+  "sample_images_with_dhash64_le6_match_in_CARD_v4": {
+   "train": 0,
+   "val": 0,
+   "test": 0
+  }
+ },
+ "card_v4_hashed": {
+  "train": 11434,
+  "val": 2135,
+  "test": 1799
+ },
+ "card_v4_unreadable": 0,
+ "hash_seconds": 96.6
+}

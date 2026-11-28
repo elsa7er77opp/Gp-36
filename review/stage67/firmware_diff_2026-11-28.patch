@@ -1,0 +1,525 @@
+--- firmware/esp32_devkit_hub/config.h.before_2026-11-27	2026-11-20 18:11:19.082807100 +0200
++++ firmware/esp32_devkit_hub/config.h	2026-11-28 14:19:21.115255300 +0200
+@@ -60,5 +60,20 @@
+                                 // (same value as range_stop_m 0.5 in perception configs / PDS R7)
+ #define MAX_PWM            200  // 0..255 cap for bench work; change only with approval
+ 
++// ---- Stop = active short brake (2026-11-27, owner approval in PROMPT_FIRMWARE_BRAKE_PI.md) ---------------------
++// Every stop reason: EN = BRAKE_PWM duty, IN1 = IN2 = LOW (L298 "fast motor stop"). Before init: EN low (coast).
++// Calculated brake current at 0.5 m/s with the ASSUMED TT motors (2 per channel): 1.26-1.57 A per channel, inside the
++// L298 2 A DC limit (review/stage67/FIRMWARE_BRAKE_PI.md). 255 = full brake. If system ID measures a lower motor
++// resistance (channel brake current > 2 A), use the backup in that report (BRAKE_PWM < 255 or coast first).
++#define BRAKE_PWM          255
++
++// ---- Closed-loop wheel speed (speed_pi.h; gains from matlab/control_v1/results/p4_pi_design.json, ASSUMED plant) --
++#define PI_PERIOD_MS        20  // Ts
++#define PI_KP          0.06976f
++#define PI_KI           6.976f
++#define WHEEL_RADIUS_M  0.0325f // ASSUMED 65 mm TT wheel (matlab params.m); re-check on the car
++#define ENC_SLOTS           20  // ASSUMED 20-slot disc (matlab params.m); one RISING edge per slot
++#define ENC_TIMEOUT_US  200000  // no edge for 200 ms -> measured speed 0
++
+ // ---- Battery ------------------------------------------------------------------
+ #define VBAT_DIVIDER     ((10.0f + 4.7f) / 4.7f)
+--- firmware/esp32_devkit_hub/hub_logic.h.before_2026-11-27	2026-11-20 18:11:18.912168200 +0200
++++ firmware/esp32_devkit_hub/hub_logic.h	2026-11-28 13:55:32.910034800 +0200
+@@ -5,6 +5,8 @@
+ #include <stdlib.h>
+ #include <string.h>
+ #include <stdio.h>
++#include <math.h>
++#include "speed_pi.h"   // 2026-11-27: closed-loop wheel speed (owner approval 2026-11-27, PROMPT_FIRMWARE_BRAKE_PI.md)
+ 
+ // ---------------- Motor decision (fail-safe) -----------------------------------
+ enum StopReason : uint8_t {
+@@ -16,6 +18,17 @@
+   REASON_BOOT        = 1 << 4,  // no command received since power-up
+ };
+ 
++// Motor output stage (2026-11-27). ST L298 datasheet, "Bidirectional DC motor control" table:
++//   Ven = H, C = D        -> fast motor stop (short brake through the bridge)
++//   Ven = L, C = X, D = X -> free running motor stop (coast)
++// Brake used here: EN high (BRAKE_PWM duty) with IN1 = IN2 = LOW, i.e. both LOW-side switches on.
++// LOW-LOW is chosen so the safe boot state (EN low, IN low) and the brake differ only by EN.
++enum MotorMode : uint8_t {
++  MOTOR_OFF   = 0,  // EN low, IN1 = IN2 = LOW: bridge off (coast). Only before init is done.
++  MOTOR_BRAKE = 1,  // EN high (BRAKE_PWM), IN1 = IN2 = LOW: short brake. Every stop reason after init.
++  MOTOR_RUN   = 2,  // driving allowed: signed PWM (0 = coast, as before)
++};
++
+ struct HubInputs {
+   uint32_t now_ms;
+   bool     have_cmd;          // at least one valid command since boot
+@@ -28,6 +41,11 @@
+   int16_t  luna_cm;           // -1 = invalid
+   int16_t  us_left_cm;        // -1 = no echo
+   int16_t  us_right_cm;
++  // 2026-11-27 additions (zero = old behaviour, so older callers and tests keep their meaning):
++  bool     init_pending;      // true until setup() has finished -> MOTOR_OFF (EN low), never brake or drive
++  bool     cmd_speed;         // last command was SPEED (closed-loop target speeds below); cmd_drive is also true
++  float    tgt_left_mps;      // SPEED targets, m/s, signed
++  float    tgt_right_mps;
+ };
+ 
+ struct HubLimits {
+@@ -41,6 +59,9 @@
+   int16_t left;    // signed PWM after limits; 0 when stopped
+   int16_t right;
+   uint8_t reasons; // StopReason bits; 0 = driving allowed
++  uint8_t mode = MOTOR_OFF;   // MotorMode; default = bridge off (safe)
++  bool  speed_mode = false;   // MOTOR_RUN with closed-loop speed: left/right are set by hub_speed_tick()
++  float tgt_left = 0.0f, tgt_right = 0.0f;   // m/s targets in speed mode
+   bool stopped() const { return reasons != REASON_NONE; }
+ };
+ 
+@@ -50,7 +71,8 @@
+   return v;
+ }
+ 
+-// Motors run only if EVERY condition is true; otherwise both outputs are 0.
++// Motors run only if EVERY condition is true; otherwise both outputs are 0 and the mode is BRAKE
++// (OFF before init). Stop always wins: any reason bit -> no drive, whatever the command or the PI says.
+ static inline MotorOut hub_decide(const HubInputs& in, const HubLimits& lim) {
+   MotorOut o{0, 0, REASON_NONE};
+   if (!in.have_cmd) o.reasons |= REASON_BOOT;
+@@ -60,19 +82,64 @@
+   }
+   if (!in.have_luna || in.now_ms - in.last_luna_ms > lim.luna_timeout_ms || in.luna_cm < 0)
+     o.reasons |= REASON_LUNA_STALE;
+-  bool forward = (in.cmd_left > 0 || in.cmd_right > 0);
++  bool forward = in.cmd_speed ? (in.tgt_left_mps > 0.0f || in.tgt_right_mps > 0.0f)
++                              : (in.cmd_left > 0 || in.cmd_right > 0);
+   if (forward) {
+     if (in.luna_cm >= 0 && in.luna_cm < lim.local_stop_cm) o.reasons |= REASON_LOCAL_RANGE;
+     if (in.us_left_cm >= 0 && in.us_left_cm < lim.local_stop_cm) o.reasons |= REASON_LOCAL_RANGE;
+     if (in.us_right_cm >= 0 && in.us_right_cm < lim.local_stop_cm) o.reasons |= REASON_LOCAL_RANGE;
+   }
+-  if (o.reasons == REASON_NONE) {
++  if (in.init_pending) { o.reasons |= REASON_BOOT; o.mode = MOTOR_OFF; return o; }
++  if (o.reasons != REASON_NONE) { o.mode = MOTOR_BRAKE; return o; }
++  o.mode = MOTOR_RUN;
++  if (in.cmd_speed) {
++    o.speed_mode = true; o.tgt_left = in.tgt_left_mps; o.tgt_right = in.tgt_right_mps;   // PWM from hub_speed_tick()
++  } else {
+     o.left = hub_clamp(in.cmd_left, lim.max_pwm);
+     o.right = hub_clamp(in.cmd_right, lim.max_pwm);
+   }
+   return o;
+ }
+ 
++// ---------------- Closed-loop wheel speed (speed_pi.h) -------------------------------
++// One PI per side on |speed| (the LM393 encoder gives no direction); the sign comes from the target.
++// A target sign change or a zero target resets that side's integrator (zero target = coast, PWM 0).
++// Call hub_speed_tick() on EVERY loop pass right after hub_decide(); pi_due = true once per Ts.
++// If the decision is not MOTOR_RUN in speed mode (any stop reason, OFF, or open-loop DRIVE), both integrators
++// are reset at once and the held PWM is cleared: the brake is never overridden and a restart begins from zero.
++struct HubSpeedCtl {
++  SpeedPi pi[2];
++  int8_t  dir[2];
++  int16_t pwm[2];        // last PI output, held between PI ticks
++};
++
++static inline void hub_speed_reset(HubSpeedCtl& s) {
++  for (int i = 0; i < 2; i++) { speed_pi_reset(&s.pi[i]); s.dir[i] = 0; s.pwm[i] = 0; }
++}
++
++static inline void hub_speed_init(HubSpeedCtl& s, float kp, float ki, float ts, float umax) {
++  for (int i = 0; i < 2; i++) speed_pi_init(&s.pi[i], kp, ki, ts, 0.0f, umax);
++  hub_speed_reset(s);
++}
++
++static inline void hub_speed_tick(HubSpeedCtl& s, MotorOut& m, const float meas_mps[2], int16_t max_pwm, bool pi_due) {
++  if (m.mode != MOTOR_RUN || !m.speed_mode) { hub_speed_reset(s); return; }   // stop has priority
++  const float tgt[2] = {m.tgt_left, m.tgt_right};
++  for (int i = 0; i < 2; i++) {
++    const int8_t d = tgt[i] > 0.0f ? 1 : (tgt[i] < 0.0f ? -1 : 0);
++    if (d != s.dir[i]) { speed_pi_reset(&s.pi[i]); s.dir[i] = d; s.pwm[i] = 0; }
++    if (d == 0) { s.pwm[i] = 0; continue; }
++    if (pi_due) {
++      const float u = speed_pi_step(&s.pi[i], fabsf(tgt[i]), meas_mps[i]);
++      int16_t p = (int16_t)(u * 255.0f + 0.5f);
++      if (p > max_pwm) p = max_pwm;
++      if (p < 0) p = 0;
++      s.pwm[i] = (int16_t)(d * p);
++    }
++  }
++  m.left = s.pwm[0]; m.right = s.pwm[1];
++}
++
+ // ---------------- TF-Luna UART frame parser --------------------------------------
+ // 9-byte frame: 0x59 0x59 Dist_L Dist_H Amp_L Amp_H Temp_L Temp_H Checksum (low byte of sum of bytes 0..7).
+ struct LunaParser {
+@@ -111,16 +178,32 @@
+ 
+ // ---------------- Command parser ---------------------------------------------------
+ // Laptop -> ESP32 text packets (one per UDP datagram):
+-//   C,<seq>,<laptop_ms>,<STOP|DRIVE>,<left>,<right>   drive/stop heartbeat (send >= 10 Hz)
++//   C,<seq>,<laptop_ms>,<STOP|DRIVE>,<left>,<right>   drive/stop heartbeat (send >= 10 Hz), left/right = PWM
++//   C,<seq>,<laptop_ms>,SPEED,<left_mps>,<right_mps> closed-loop target wheel speeds in m/s (added 2026-11-27;
++//                                                     backward compatible: STOP / DRIVE lines parse as before)
+ //   P,<seq>,<laptop_us>                               ping for clock offset (time sync)
+ struct Command {
+   char type = 0;          // 'C' or 'P'
+   uint32_t seq = 0;
+   uint64_t laptop_t = 0;  // ms for C, us for P
+-  bool drive = false;
++  bool drive = false;      // DRIVE or SPEED (both are driving commands)
+   int16_t left = 0, right = 0;
++  bool speed = false;      // SPEED command
++  float v_left = 0.0f, v_right = 0.0f;   // m/s
+ };
+ 
++#ifndef HUB_SPEED_CMD_MAX_MPS
++#define HUB_SPEED_CMD_MAX_MPS 1.0f      // PDS R10 upper speed; larger targets are rejected (packet ignored)
++#endif
++
++static inline bool hub_parse_mps(const char* p, char** e, float* v) {
++  double d = strtod(p, e);
++  if (*e == p) return false;
++  if (!(d >= -HUB_SPEED_CMD_MAX_MPS && d <= HUB_SPEED_CMD_MAX_MPS)) return false;   // also rejects NaN
++  *v = (float)d;
++  return true;
++}
++
+ static inline bool hub_parse_command(const char* s, Command& c) {
+   if (!s || (s[0] != 'C' && s[0] != 'P') || s[1] != ',') return false;
+   c = Command();
+@@ -136,6 +219,15 @@
+   if (c.type == 'P') return (*e == '\0' || *e == '\n');
+   if (*e != ',') return false;
+   p = e + 1;
++  if (strncmp(p, "SPEED,", 6) == 0) {
++    p += 6;
++    float vl, vr;
++    if (!hub_parse_mps(p, &e, &vl) || *e != ',') return false;
++    p = e + 1;
++    if (!hub_parse_mps(p, &e, &vr) || (*e != '\0' && *e != '\n')) return false;
++    c.drive = true; c.speed = true; c.v_left = vl; c.v_right = vr;
++    return true;
++  }
+   if (strncmp(p, "DRIVE,", 6) == 0) { c.drive = true; p += 6; }
+   else if (strncmp(p, "STOP,", 5) == 0) { c.drive = false; p += 5; }
+   else return false;
+--- firmware/esp32_devkit_hub/esp32_devkit_hub.ino.before_2026-11-27	2026-11-20 18:11:19.027630900 +0200
++++ firmware/esp32_devkit_hub/esp32_devkit_hub.ino	2026-11-28 14:05:16.891009700 +0200
+@@ -4,6 +4,9 @@
+ // valid DRIVE commands and the range data is fresh (fail-safe STOP otherwise).
+ //
+ // STATUS: source prepared 20 Nov 2026. NOT compiled on the target, NOT flashed, NOT tested on hardware.
++// 2026-11-27 (owner approval, review/plan_W10/PROMPT_FIRMWARE_BRAKE_PI.md): STOP = active short brake for every stop
++// reason; EN low until setup() is done; optional closed-loop wheel speed (SPEED command, speed_pi.h).
++// Compiled for ESP32 and host-tested only; NOT flashed, NOT verified on hardware (review/stage67/FIRMWARE_BRAKE_PI.md).
+ // Before flashing: confirm the delivered board, check the pin map (config.h) and get Ahmed's approval.
+ //
+ // Board: "ESP32 Dev Module" (Arduino IDE, esp32 core by Espressif 2.x or 3.x).
+@@ -43,6 +46,10 @@
+ static uint32_t usTrigMs = 0;
+ 
+ static volatile uint32_t encCount[2] = {0, 0};
++static EdgeSpeed encSpeed[2];                   // edge-period speed estimate per wheel (speed_pi.h)
++static HubSpeedCtl speedCtl;
++static uint32_t lastPiMs = 0;
++static bool motorsReady = false;                // false until setup() is done: bridge stays OFF (EN low)
+ 
+ static Command lastCmd;
+ static bool haveCmd = false;
+@@ -66,8 +73,8 @@
+ }
+ void IRAM_ATTR echoL() { echoIsr(0, PIN_US_L_ECHO); }
+ void IRAM_ATTR echoR() { echoIsr(1, PIN_US_R_ECHO); }
+-void IRAM_ATTR encL() { encCount[0]++; }
+-void IRAM_ATTR encR() { encCount[1]++; }
++void IRAM_ATTR encL() { encCount[0] = encCount[0] + 1; edge_speed_on_edge(&encSpeed[0], micros()); }
++void IRAM_ATTR encR() { encCount[1] = encCount[1] + 1; edge_speed_on_edge(&encSpeed[1], micros()); }
+ 
+ // ---------------- Motors (L298N) ----------------------------------------------------------
+ static void pwmSetup(uint8_t pin) {
+@@ -87,22 +94,38 @@
+   (void)pin; ledcWrite(ch, duty);
+ #endif
+ }
+-static void motorSide(int16_t v, uint8_t en, uint8_t ch, uint8_t a, uint8_t b) {
++static void motorSide(int16_t v, uint8_t mode, uint8_t en, uint8_t ch, uint8_t a, uint8_t b) {
++  if (mode == MOTOR_BRAKE) {                    // L298 fast motor stop: Ven = H, C = D (both LOW)
++    digitalWrite(a, LOW); digitalWrite(b, LOW); pwmWrite(en, ch, (uint8_t)BRAKE_PWM); return;
++  }
++  if (mode != MOTOR_RUN) v = 0;                 // MOTOR_OFF (before init): bridge off
+   if (v > 0)      { digitalWrite(a, HIGH); digitalWrite(b, LOW);  pwmWrite(en, ch, (uint8_t)v); }
+   else if (v < 0) { digitalWrite(a, LOW);  digitalWrite(b, HIGH); pwmWrite(en, ch, (uint8_t)(-v)); }
+   else            { digitalWrite(a, LOW);  digitalWrite(b, LOW);  pwmWrite(en, ch, 0); }
+ }
+ static void applyMotors(const MotorOut& m) {
+-  motorSide(m.left,  PIN_MOT_ENA, 0, PIN_MOT_IN1, PIN_MOT_IN2);
+-  motorSide(m.right, PIN_MOT_ENB, 1, PIN_MOT_IN3, PIN_MOT_IN4);
++  motorSide(m.left,  m.mode, PIN_MOT_ENA, 0, PIN_MOT_IN1, PIN_MOT_IN2);
++  motorSide(m.right, m.mode, PIN_MOT_ENB, 1, PIN_MOT_IN3, PIN_MOT_IN4);
+ }
++[[maybe_unused]] static MotorOut motorRun(int16_t l, int16_t r) { MotorOut m{l, r, REASON_NONE}; m.mode = MOTOR_RUN; return m; }
++static MotorOut motorBrake(uint8_t why) { MotorOut m{0, 0, why}; m.mode = MOTOR_BRAKE; return m; }
+ static void motorsInitStopped() {
++  // Safe state first: EN pins driven LOW as plain GPIO before the PWM peripheral is attached (EN low = bridge off).
++  pinMode(PIN_MOT_ENA, OUTPUT); pinMode(PIN_MOT_ENB, OUTPUT);
++  digitalWrite(PIN_MOT_ENA, LOW); digitalWrite(PIN_MOT_ENB, LOW);
+   pinMode(PIN_MOT_IN1, OUTPUT); pinMode(PIN_MOT_IN2, OUTPUT);
+   pinMode(PIN_MOT_IN3, OUTPUT); pinMode(PIN_MOT_IN4, OUTPUT);
+   digitalWrite(PIN_MOT_IN1, LOW); digitalWrite(PIN_MOT_IN2, LOW);
+   digitalWrite(PIN_MOT_IN3, LOW); digitalWrite(PIN_MOT_IN4, LOW);
+   pwmSetup(PIN_MOT_ENA); pwmSetup(PIN_MOT_ENB);
+-  applyMotors(MotorOut{0, 0, REASON_BOOT});
++  applyMotors(MotorOut{0, 0, REASON_BOOT});     // mode MOTOR_OFF (default): EN duty 0
++}
++static void wheelSpeeds(float out[2]) {
++  uint32_t nowUs = micros();
++  for (int i = 0; i < 2; i++) {
++    noInterrupts(); EdgeSpeed copy = encSpeed[i]; interrupts();   // consistent pair of edge times
++    out[i] = edge_speed_get(&copy, nowUs);
++  }
+ }
+ 
+ // ---------------- MPU6050 ------------------------------------------------------------------
+@@ -261,8 +284,8 @@
+   if (!done && Serial.available() && Serial.readStringUntil('\n').startsWith("GO")) {
+     const int16_t seq[][2] = {{120, 0}, {-120, 0}, {0, 120}, {0, -120}};
+     for (auto& s : seq) { Serial.printf("motors L=%d R=%d for 1 s\n", s[0], s[1]);
+-      applyMotors(MotorOut{s[0], s[1], REASON_NONE}); delay(1000); applyMotors(MotorOut{0, 0, REASON_CMD_STOP}); delay(500); }
+-    Serial.println("motor test done (motors stopped)"); done = true;
++      applyMotors(motorRun(s[0], s[1])); delay(1000); applyMotors(motorBrake(REASON_CMD_STOP)); delay(500); }
++    Serial.println("motor test done (motors braked)"); done = true;
+   }
+ #endif
+ }
+@@ -289,6 +312,10 @@
+   pinMode(PIN_US_L_ECHO, INPUT); pinMode(PIN_US_R_ECHO, INPUT);
+   attachInterrupt(digitalPinToInterrupt(PIN_US_L_ECHO), echoL, CHANGE);
+   attachInterrupt(digitalPinToInterrupt(PIN_US_R_ECHO), echoR, CHANGE);
++  const float mPerEdge = 2.0f * 3.14159265f * WHEEL_RADIUS_M / (float)ENC_SLOTS;
++  edge_speed_init(&encSpeed[0], mPerEdge, ENC_TIMEOUT_US);
++  edge_speed_init(&encSpeed[1], mPerEdge, ENC_TIMEOUT_US);
++  hub_speed_init(speedCtl, PI_KP, PI_KI, PI_PERIOD_MS / 1000.0f, MAX_PWM / 255.0f);
+   pinMode(PIN_ENC_L, INPUT); pinMode(PIN_ENC_R, INPUT);
+   attachInterrupt(digitalPinToInterrupt(PIN_ENC_L), encL, RISING);
+   attachInterrupt(digitalPinToInterrupt(PIN_ENC_R), encR, RISING);
+@@ -307,6 +334,9 @@
+   udpData.begin(UDP_DATA_PORT + 1);                  // local source port for outgoing data
+ #endif
+   lastImuUs = micros();
++  motorsReady = true;                                // init done: from now on every stop reason = active brake
++  motor = motorBrake(REASON_BOOT);
++  applyMotors(motor);
+ }
+ 
+ void loop() {
+@@ -328,7 +358,14 @@
+   in.cmd_drive = lastCmd.drive; in.cmd_left = lastCmd.left; in.cmd_right = lastCmd.right;
+   in.have_luna = haveLuna; in.last_luna_ms = lastLunaMs; in.luna_cm = luna.dist_cm;
+   in.us_left_cm = usCm[0]; in.us_right_cm = usCm[1];
++  in.init_pending = !motorsReady;
++  in.cmd_speed = lastCmd.speed; in.tgt_left_mps = lastCmd.v_left; in.tgt_right_mps = lastCmd.v_right;
+   motor = hub_decide(in, LIMITS);
++  bool piDue = (in.now_ms - lastPiMs >= PI_PERIOD_MS);
++  if (piDue) lastPiMs = in.now_ms;
++  float meas[2];
++  wheelSpeeds(meas);
++  hub_speed_tick(speedCtl, motor, meas, MAX_PWM, piDue);   // stop reason -> integrators reset, brake kept
+   applyMotors(motor);
+ 
+   uint32_t now = millis();
+--- firmware/esp32_devkit_hub/speed_pi.h.before_2026-11-27	2026-11-26 21:25:02.916601500 +0200
++++ firmware/esp32_devkit_hub/speed_pi.h	2026-11-28 14:05:16.986463800 +0200
+@@ -1,5 +1,5 @@
+ // speed_pi.h - discrete PI wheel-speed controller + encoder edge-period speed estimate for the GP36 hub.
+-// NEW FILE 2026-11-26 (MATLAB control lane P7). NOT included by esp32_devkit_hub.ino, NOT flashed, NOT tested on hardware.
++// NEW FILE 2026-11-26 (MATLAB control lane P7). 2026-11-27: included via hub_logic.h (owner approval); NOT flashed, NOT tested on hardware.
+ // Same equations as matlab/control_v1/pi_step.m (checked against MATLAB test vectors: matlab/control_v1/host_test/).
+ // Gains from matlab/control_v1/results/p4_pi_design.json are for the ASSUMED small-car model; re-tune after system ID.
+ //
+@@ -58,7 +58,7 @@
+ 
+ static inline void edge_speed_on_edge(EdgeSpeed* s, uint32_t now_us) {
+   s->prev_us = s->last_us; s->last_us = now_us;
+-  if (s->n < 2) s->n++;
++  if (s->n < 2) s->n = (uint8_t)(s->n + 1);   // (no ++ on volatile: deprecated in C++20)
+ }
+ 
+ static inline float edge_speed_get(const EdgeSpeed* s, uint32_t now_us) {
+--- laptop/hub_link.py.before_2026-11-27	2026-11-22 02:10:04.169804900 +0200
++++ laptop/hub_link.py	2026-11-28 14:08:53.109714700 +0200
+@@ -8,6 +8,7 @@
+ 
+ Protocol (one text line per UDP datagram):
+   laptop -> hub (port 5005):  C,<seq>,<laptop_ms>,<STOP|DRIVE>,<left>,<right>     P,<seq>,<laptop_us>
++                              C,<seq>,<laptop_ms>,SPEED,<left_mps>,<right_mps>   (added 2026-11-27, closed loop)
+   hub -> laptop (port 5006):  S,... (see FIELDS_S)   I,<seq>,<n>,n x 13 values   Q,<seq>,<laptop_us>,<esp_rx_us>,<esp_tx_us>
+ """
+ from __future__ import annotations
+@@ -186,6 +187,19 @@
+             self._cmd = ("DRIVE", left, right)
+             self._cmd_t = time.monotonic()
+ 
++    def set_speed(self, left_mps: float, right_mps: float) -> None:
++        """Closed-loop target wheel speeds in m/s (hub firmware 2026-11-27). Same lease as DRIVE.
++        Only call when Ahmed has approved driving (hardware action)."""
++        lim = 1.0                                        # firmware HUB_SPEED_CMD_MAX_MPS (PDS R10)
++        left_mps = max(-lim, min(lim, float(left_mps)))
++        right_mps = max(-lim, min(lim, float(right_mps)))
++        if left_mps != left_mps or right_mps != right_mps:   # NaN -> STOP
++            self.set_stop()
++            return
++        with self._lock:
++            self._cmd = ("SPEED", f"{left_mps:.3f}", f"{right_mps:.3f}")
++            self._cmd_t = time.monotonic()
++
+     def _send(self, text: str) -> None:
+         self.tx.sendto(text.encode(), self.esp)
+ 
+@@ -193,7 +207,7 @@
+         next_ping = time.monotonic()
+         while not self._stop.is_set():
+             with self._lock:
+-                if (self.drive_lease_s is not None and self._cmd[0] == "DRIVE"
++                if (self.drive_lease_s is not None and self._cmd[0] in ("DRIVE", "SPEED")
+                         and time.monotonic() - self._cmd_t > self.drive_lease_s):
+                     self._cmd = ("STOP", 0, 0)          # lease expired: latch STOP until set_drive() again
+                 mode, left, right = self._cmd
+--- laptop/hub_sim.py.before_2026-11-27	2026-11-20 18:11:19.321160300 +0200
++++ laptop/hub_sim.py	2026-11-28 14:08:53.109714700 +0200
+@@ -1,7 +1,9 @@
+ """hub_sim.py - SOFTWARE SIMULATION of the ESP32 hub protocol, for laptop-side tests without hardware.
+ 
+ It speaks the same UDP protocol as hardware/firmware/esp32_devkit_hub and copies the fail-safe rule of
+-hub_logic.h (hub_decide). Results from this simulator are simulation evidence only: they do not show
++hub_logic.h (hub_decide). 2026-11-27: also copies the brake mode (decide_mode), the closed-loop speed controller
++(SpeedCtl = hub_speed_tick + speed_pi_step) and the SPEED command; SPEED runs on a first-order wheel model with the
++MATLAB design plant (matlab/control_v1/results/p4_pi_design.json: tau 0.0424 s, 0.889 m/s per duty) - ASSUMED plant. Results from this simulator are simulation evidence only: they do not show
+ real hardware timing, Wi-Fi behaviour or vehicle stopping (AGENTS.md: simulation != hardware evidence).
+ """
+ from __future__ import annotations
+@@ -12,6 +14,10 @@
+ 
+ CMD_TIMEOUT_MS, LUNA_TIMEOUT_MS, LOCAL_STOP_CM, MAX_PWM = 300, 300, 50, 200
+ R_CMD_STOP, R_LINK_LOST, R_LUNA_STALE, R_LOCAL_RANGE, R_BOOT = 1, 2, 4, 8, 16
++MOTOR_OFF, MOTOR_BRAKE, MOTOR_RUN = 0, 1, 2                      # hub_logic.h MotorMode
++PI_KP, PI_KI, PI_TS, PI_UMAX = 0.06976, 6.976, 0.020, MAX_PWM / 255.0   # config.h
++SPEED_MAX_MPS = 1.0                                              # hub_logic.h HUB_SPEED_CMD_MAX_MPS
++PLANT_TAU_S, PLANT_GAIN_MPS_PER_DUTY = 0.042386, 0.888946        # p4_pi_design.json (ASSUMED small-car plant)
+ 
+ 
+ def decide(now_ms, have_cmd, last_cmd_ms, drive, left, right, have_luna, last_luna_ms, luna_cm, us_l, us_r):
+@@ -35,6 +41,69 @@
+     return clamp(left), clamp(right), 0
+ 
+ 
++def decide_mode(now_ms, have_cmd, last_cmd_ms, drive, left, right, have_luna, last_luna_ms, luna_cm, us_l, us_r,
++                init_pending=False, speed=False, tgt_l=0.0, tgt_r=0.0):
++    """Python copy of the 2026-11-27 hub_decide(): returns dict(mode, left, right, reasons, speed_mode, tgt)."""
++    fwd_l, fwd_r = (tgt_l, tgt_r) if speed else (left, right)
++    l, r, reasons = decide(now_ms, have_cmd, last_cmd_ms, drive, 1 if fwd_l > 0 else (-1 if fwd_l < 0 else 0),
++                           1 if fwd_r > 0 else (-1 if fwd_r < 0 else 0), have_luna, last_luna_ms, luna_cm, us_l, us_r)
++    out = {"mode": MOTOR_RUN, "left": 0, "right": 0, "reasons": reasons, "speed_mode": False, "tgt": (0.0, 0.0)}
++    if init_pending:
++        out.update(mode=MOTOR_OFF, reasons=reasons | R_BOOT)
++    elif reasons:
++        out.update(mode=MOTOR_BRAKE)
++    elif speed:
++        out.update(speed_mode=True, tgt=(tgt_l, tgt_r))
++    else:
++        clamp = lambda v: max(-MAX_PWM, min(MAX_PWM, v))
++        out.update(left=clamp(left), right=clamp(right))
++    return out
++
++
++def pi_step(integ, r, y, kp=PI_KP, ki=PI_KI, ts=PI_TS, umin=0.0, umax=PI_UMAX):
++    """Python copy of speed_pi_step() (same as matlab/control_v1/pi_step.m). Returns (u, integ)."""
++    e = r - y
++    ic = integ + ki * ts * e
++    u = kp * e + ic
++    if u > umax:
++        u = umax
++        if e > 0:
++            ic = integ
++    elif u < umin:
++        u = umin
++        if e < 0:
++            ic = integ
++    return u, ic
++
++
++class SpeedCtl:
++    """Python copy of HubSpeedCtl / hub_speed_tick(): stop (or any non-speed decision) resets both integrators."""
++
++    def __init__(self):
++        self.integ, self.dir, self.pwm = [0.0, 0.0], [0, 0], [0, 0]
++
++    def reset(self):
++        self.integ, self.dir, self.pwm = [0.0, 0.0], [0, 0], [0, 0]
++
++    def tick(self, m: dict, meas, pi_due: bool) -> dict:
++        if m["mode"] != MOTOR_RUN or not m["speed_mode"]:
++            self.reset()
++            return m
++        for i, t in enumerate(m["tgt"]):
++            d = 1 if t > 0 else (-1 if t < 0 else 0)
++            if d != self.dir[i]:
++                self.integ[i], self.dir[i], self.pwm[i] = 0.0, d, 0
++            if d == 0:
++                self.pwm[i] = 0
++                continue
++            if pi_due:
++                u, self.integ[i] = pi_step(self.integ[i], abs(t), meas[i])
++                self.pwm[i] = d * max(0, min(MAX_PWM, int(u * 255.0 + 0.5)))
++        m = dict(m)
++        m["left"], m["right"] = self.pwm
++        return m
++
++
+ class HubSim:
+     def __init__(self, laptop_addr=("127.0.0.1", 5006), cmd_port=5005, luna_cm=300, clock_offset_us=123_456_789):
+         self.laptop = laptop_addr
+@@ -48,6 +117,11 @@
+         self.offset = clock_offset_us
+         self.have_cmd, self.last_cmd_ms, self.drive, self.left, self.right, self.last_seq = False, 0, False, 0, 0, -1
+         self.motor = (0, 0, R_BOOT)
++        self.mode = MOTOR_BRAKE
++        self.speed, self.tgt = False, (0.0, 0.0)
++        self.ctl = SpeedCtl()
++        self.wheel_mps = [0.0, 0.0]       # simulated wheel speed (first-order plant), SPEED mode only
++        self._last_pi = time.monotonic()
+         self.seq = 0
+         self._stop = threading.Event()
+         self._t = None
+@@ -67,15 +141,33 @@
+                 p = data.decode().strip().split(",")
+                 if p[0] == "P":
+                     self.out.sendto(f"Q,{p[1]},{p[2]},{rx},{self.micros()}".encode(), self.laptop)
++                elif p[0] == "C" and len(p) == 6 and p[3] == "SPEED" and int(p[1]) > self.last_seq:
++                    tl, tr = float(p[4]), float(p[5])
++                    if abs(tl) <= SPEED_MAX_MPS and abs(tr) <= SPEED_MAX_MPS:     # NaN fails both tests
++                        self.last_seq = int(p[1])
++                        self.have_cmd, self.last_cmd_ms = True, self.millis()
++                        self.drive, self.speed, self.tgt, self.left, self.right = True, True, (tl, tr), 0, 0
+                 elif p[0] == "C" and len(p) == 6 and int(p[1]) > self.last_seq:
+                     self.last_seq = int(p[1])
+                     self.have_cmd, self.last_cmd_ms = True, self.millis()
+                     self.drive, self.left, self.right = p[3] == "DRIVE", int(p[4]), int(p[5])
++                    self.speed, self.tgt = False, (0.0, 0.0)
+             except socket.timeout:
+                 pass
+             now = self.millis()
+-            self.motor = decide(now, self.have_cmd, self.last_cmd_ms, self.drive, self.left, self.right,
+-                                True, now, self.luna_cm, self.us[0], self.us[1])
++            m = decide_mode(now, self.have_cmd, self.last_cmd_ms, self.drive, self.left, self.right,
++                            True, now, self.luna_cm, self.us[0], self.us[1], False, self.speed, *self.tgt)
++            t = time.monotonic()
++            pi_due = t - self._last_pi >= PI_TS
++            if pi_due:
++                dt, self._last_pi = t - self._last_pi, t
++            m = self.ctl.tick(m, [abs(v) for v in self.wheel_mps], pi_due)
++            if pi_due:                    # wheel model (simulation only): brake / coast -> decays to 0
++                for i, pwm in enumerate((m["left"], m["right"])):
++                    target = PLANT_GAIN_MPS_PER_DUTY * pwm / 255.0 if m["mode"] == MOTOR_RUN else 0.0
++                    self.wheel_mps[i] += (target - self.wheel_mps[i]) * min(1.0, dt / PLANT_TAU_S)
++            self.mode = m["mode"]
++            self.motor = (m["left"], m["right"], m["reasons"])
+             if time.monotonic() >= next_status:
+                 next_status += 0.02
+                 self.seq += 1

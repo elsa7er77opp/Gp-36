@@ -1,0 +1,67 @@
+# Stage 61 tests, 2026-11-22 01:52 - venv/Scripts/python -m unittest (pytest not installed). Software/simulation only.
+## tests/ (discover)
+Ran 205 tests in 25.836s
+OK (skipped=2)
+## hardware/tests (verbose)
+test_esp_to_laptop_across_wraps (hardware.tests.test_hub_link.TestClockSync.test_esp_to_laptop_across_wraps) ... ok
+test_offset_from_min_rtt (hardware.tests.test_hub_link.TestClockSync.test_offset_from_min_rtt) ... ok
+test_wraparound (hardware.tests.test_hub_link.TestClockSync.test_wraparound) ... ok
+test_imu_units_and_missing (hardware.tests.test_hub_link.TestParsing.test_imu_units_and_missing) ... ok
+test_reason_names (hardware.tests.test_hub_link.TestParsing.test_reason_names) ... ok
+test_status_roundtrip (hardware.tests.test_hub_link.TestParsing.test_status_roundtrip) ... ok
+test_default_heartbeat_is_stop (hardware.tests.test_hub_link.TestWithSimulator.test_default_heartbeat_is_stop) ... ok
+test_drive_then_link_loss_stops (hardware.tests.test_hub_link.TestWithSimulator.test_drive_then_link_loss_stops) ... ok
+test_imu_and_clock_sync (hardware.tests.test_hub_link.TestWithSimulator.test_imu_and_clock_sync) ... ok
+test_local_range_stop (hardware.tests.test_hub_link.TestWithSimulator.test_local_range_stop) ... ok
+test_boot_without_command_stops (hardware.tests.test_fault_injection.TestDecideFaults.test_boot_without_command_stops) ... ok
+test_link_loss_boundary (hardware.tests.test_fault_injection.TestDecideFaults.test_link_loss_boundary) ... ok
+test_sensor_loss_stale_and_invalid (hardware.tests.test_fault_injection.TestDecideFaults.test_sensor_loss_stale_and_invalid) ... ok
+test_commanded_stop_reaches_sim (hardware.tests.test_fault_injection.TestLinkLossSim.test_commanded_stop_reaches_sim) ... ok
+test_heartbeat_stops_link_lost_within_1s (hardware.tests.test_fault_injection.TestLinkLossSim.test_heartbeat_stops_link_lost_within_1s) ... 
+  [simulation, not a physical pass] heartbeat stopped -> sim LINK_LOST STOP: 328.0 ms
+ok
+test_range_sensor_invalid_stops (hardware.tests.test_fault_injection.TestSensorLossSim.test_range_sensor_invalid_stops) ... 
+  [simulation, not a physical pass] range reading invalid -> sim LUNA_STALE STOP: 32.0 ms
+ok
+test_known_gap_frozen_loop_keeps_driving (hardware.tests.test_fault_injection.TestStreamLossSim.test_known_gap_frozen_loop_keeps_driving)
+Documents known finding 2 (PROJECT_STATE): if cap.read() blocks, nobody calls tick() while the ... 
+  [simulation, not a physical pass] frozen capture loop: still DRIVE after 1500 ms (known gap)
+ok
+test_stream_loss_stops_via_fsm (hardware.tests.test_fault_injection.TestStreamLossSim.test_stream_loss_stops_via_fsm) ... 
+  [simulation, not a physical pass] last frame -> FSM stale STOP -> sim motors 0: 1000.0 ms
+FAIL
+
+======================================================================
+FAIL: test_stream_loss_stops_via_fsm (hardware.tests.test_fault_injection.TestStreamLossSim.test_stream_loss_stops_via_fsm)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ahmed\Desktop\GP36_AI\hardware\tests\test_fault_injection.py", line 130, in test_stream_loss_stops_via_fsm
+    self.assertGreater(dt, FsmConfig().stale_timeout_s * 1000)
+AssertionError: 1000.0 not greater than 1000.0
+
+----------------------------------------------------------------------
+Ran 18 tests in 4.997s
+
+FAILED (failures=1)
+## new tests verbose
+test_gap_within_max_age_keeps_id_longer_gap_new_id (test_tracking.TestTracker.test_gap_within_max_age_keeps_id_longer_gap_new_id) ... ok
+test_input_not_modified_and_reset (test_tracking.TestTracker.test_input_not_modified_and_reset) ... ok
+test_interface (test_tracking.TestTracker.test_interface) ... ok
+test_iou (test_tracking.TestTracker.test_iou) ... ok
+test_min_hits_hides_new_ids (test_tracking.TestTracker.test_min_hits_hides_new_ids) ... ok
+test_moving_object_keeps_id (test_tracking.TestTracker.test_moving_object_keeps_id) ... ok
+test_two_objects_two_ids_and_labels_never_mix (test_tracking.TestTracker.test_two_objects_two_ids_and_labels_never_mix) ... ok
+test_confusion_and_accuracy (test_imu_surface.TestImuSurface.test_confusion_and_accuracy) ... ok
+test_features_finite_and_fixed_length (test_imu_surface.TestImuSurface.test_features_finite_and_fixed_length) ... ok
+test_pipeline_runs_with_recording_split (test_imu_surface.TestImuSurface.test_pipeline_runs_with_recording_split)
+Train/test split by synthetic recording id (no window of a test recording in training). ... ok
+test_to_array_and_missing_windows_dropped (test_imu_surface.TestImuSurface.test_to_array_and_missing_windows_dropped) ... ok
+test_recovers_known_camera (test_camera_calibrate.TestCameraCalibrate.test_recovers_known_camera) ... ok
+test_too_few_images (test_camera_calibrate.TestCameraCalibrate.test_too_few_images) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.252s
+
+OK
+
+  [synthetic] fx 795.5 fy 795.6 cx 485.9 cy 360.8 rms 0.251 px

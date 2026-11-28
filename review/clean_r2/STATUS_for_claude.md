@@ -1474,3 +1474,183 @@ Dataset: C:\Users\ahmed\Desktop\GP36_AI\road_hazards_v5_source_review_20261112_u
 - **Stage 45k (~06:35) time plan, fixed before any run:** training uses C's recipe EXACTLY, incl. `cache=disk` (C's args.yaml; .npy written inside road_hazards_card_v4 only, ~2.8 MB per image, disk has ~160 GB free). After epoch 2 the seconds per epoch are read from `results.csv` and the finish time is projected. Ultralytics keeps `best.pt` (best val fitness so far) after every epoch, so a model exists at any moment: if the projected finish is later than the cut-off Ahmed gives for the submission, the candidate is the `best.pt` at the cut-off (still chosen on CARD val only), training continues afterwards and the later model is reported as an update. Order of levers if a class is < 0.90 on CARD val: TTA of the candidate (minutes) -> Run 2 (yolo11s, same recipe) -> WBF(Run 1, Run 2). CARD test once, with Ahmed's OK, for the final candidate.
 - **Stage 45l (checked 2026-11-14 12:57):** road_hazards_card_v4 built (`build_report_v4.json`): train 11,434 / val 2,135 / test 1,799 images = all 15,368 labelled frames; boxes pothole/bump train 9,288/6,632, val 1,240/1,188, test 710/1,385; 0 problems. ORB leak check `leak_check_road_hazards_card_v4.csv`: 0 confirmed cross-split pairs. Training not started yet at 12:57.
 - **Stage 45m — owner decision (Ahmed, 14 Nov 12:57, before any training): epochs 35 instead of C's 70** because 70 epochs on 11,434 images was estimated at ~9 h (from C: 28,522 s / 70 epochs on 10,562 images). Everything else stays C's recipe: imgsz 960, batch 8, patience 20, seed 0, deterministic, cache disk, close_mosaic 10, start from C's best.pt (Run 1). Estimate ~4.5 h (to be replaced by the measured s/epoch after epoch 2). Same 35 for Run 2.
+
+
+## 2026-11-17 status-file recovery notice
+
+At 13:49 on 17 Nov, the assistant accidentally overwrote the uncommitted tail of this status file while trying to record new findings. The previous committed history through Stage 45m was restored from Git. The exact prose of the lost, uncommitted tail could not be recovered byte-for-byte; the notes below reconstruct the relevant state from retained run files, configs, TEST_LEDGER entries, and execution records. A short Stage 54 snapshot is retained at `.work/STATUS_stage54_snapshot.md`; the committed baseline is at `.work/STATUS_committed_HEAD.md`.
+
+## Reconstructed post-Stage45m notes — 2026-11-17
+
+- CARD paper candidate `card_C_11n_paper_s0` and its run artifacts remain on disk. `card_C_11n_paper_s0_PAPERTEST.txt` is recorded in `review/metrics_r3/TEST_LEDGER.csv` as use 10: paper-protocol random-frame split, used once. Do not rerun or tune on that test. Results and route-validation logs remain in their respective files; this recovery note is not a replacement metric table.
+- `perception/detectors.py` contains `CombinedDetector`; `detect_stream.py` runs the hazard and COCO checkpoints on the same frame and combines namespaced outputs. They remain two separate checkpoints, not one trained network. `config_card_paper_demo_laptop.yaml` uses the paper hazard checkpoint with the selected COCO classes. `config_card_all_coco_laptop.yaml` was added for all 80 COCO classes while the FSM still reacts only to its configured obstacle labels. Unit and synthetic-stream smoke records exist; synthetic smoke is not an accuracy result.
+- NVIDIA Studio 621.24 was installed from the official signed package on 17 Nov. After Ahmed's manual Windows restart, the RTX 5050 reports PnP OK and project PyTorch 2.11.0+cu128 sees CUDA; both Ultralytics predictors were verified on `cuda:0`. `nvidia-smi` still reports an NVML initialization error despite successful PyTorch inference.
+- The ESP was not connected during these checks. CP2102 on COM3 was not confirmed as the ESP; no COM port was opened, no firmware was flashed, and no hardware was reset or actuated.
+- Natural-image smoke with bundled Ultralytics `bus.jpg` and `zidane.jpg` confirmed joint inference: COCO detected a bus and people; both backends used `cuda:0`. This was not a dataset metric.
+- Two labeled images from `road_hazards_card_paper/images/val` were run through `CombinedDetector` only (no FSM, no threshold tuning): the pothole image emitted `hazard:pothole` at 0.792; the speed-bump image emitted `hazard:speed_bump` at 0.817; COCO emitted vehicle detections. This split was used for checkpoint selection, so these are only functionality smoke checks, not independent validation or accuracy evidence. The test split was not accessed in this check.
+- The first cold hazard inference on a validation sample took about 20.5 s and emitted an NMS time-limit warning; the next sample was about 21 ms hazard + 46 ms COCO. This motivated the warm-up change below.
+
+## Stage 54 — explicit model warm-up before opening the stream (2026-11-17)
+
+`detect_stream.py` now runs both models once on a synthetic 640x480 black frame before opening the camera/video source and records those warm-up times in `summary.json:model_warmup`. This moves CUDA/model initialization ahead of live capture; it does not eliminate startup delay. `py_compile detect_stream.py` passed and all 27 tests in `tests/test_perception.py` passed. A one-frame synthetic stream completed. A 15-frame synthetic black video completed end-to-end with the configured first 10 frames excluded and 5 remaining samples: total p50 39.16 ms and p95 73.44 ms; all frames were SAFE and had no detections. These few synthetic samples are only a pipeline smoke check, not a real-scene throughput benchmark. Warm-up wall time varied by process (21.8 s, then 7.6 s); Ultralytics printed a deprecated `half` warning, and the first run emitted an NMS time-limit warning. Investigate startup variance and warnings before a demo. Output: `runs/stream/warmup_sequence_smoke_20261117_20261117-140556/summary.json` and `frames.csv`. No ESP, camera, or motor hardware was connected or exercised.
+
+## Stage 53 - three-checkpoint CARDVAL comparison and supervisor deck (2026-11-17)
+
+- Requested by Ahmed: compare YOLO11n against the earlier YOLOv8 checkpoints (`yolov8s`/`yolov8n` from the `road_hazards_v2` era) for the supervisor meeting.
+- Protocol: `road_hazards_card_v4/data.yaml`, split=val ONLY (the YAML has no test key), imgsz 960, batch 8, conf 0.001, iou 0.7, max_det 300, rect, device cuda:0, RTX 5050. Same settings for all three. Script: `.work/scripts/compare_three_yolo_models_cardval.py`. Outputs: `runs/compare_three_yolo_CARDVAL_20261117/{yolo11n_cardc,yolov8s_legacy,yolov8n_legacy}`.
+- Dataset: 2,135 validation images, 2,428 boxes (1,240 pothole / 1,188 speed bump), consistent with `build_report_v4.json`. The script's first metadata pass counted non-image sidecar files and printed 4,270; corrected to 2,135 in the saved JSON with an explicit `count_note`. No evaluation was rerun; metrics were unaffected.
+- Results (mAP50 / mAP50-95 / pothole / speed bump / inference ms per image):
+  - YOLO11n CARD-C candidate (`card_C_11n_tgt_s0`): 0.7378 / 0.4869 / 0.7495 / 0.7261 / 7.42; P 0.770, R 0.675.
+  - YOLOv8s legacy (`gp36_v2_s960`): 0.3368 / 0.1495 / 0.2341 / 0.4395 / 13.48; P 0.491, R 0.363.
+  - YOLOv8n legacy (`gp36_v2_n960`): 0.3057 / 0.1262 / 0.2129 / 0.3984 / 6.12; P 0.403, R 0.361.
+- Caveat recorded everywhere: the checkpoints were trained on different releases (card_add 35 epochs vs road_hazards_v2 150 epochs; the v2 folder no longer exists). This is a checkpoint generalization comparison, not an architecture-only experiment. One NMS time-limit warning appeared in the YOLO11n run; its mAP50 matches the earlier CARDVAL run to rounding, timings are indicative.
+- Comparison context (existing, not rerun): YOLO11s 0.734 and CARD-C 11n baseline 0.717 on the same CARDVAL. Candidate's +0.4 pt lead over 11s is within single-run noise.
+- Honest 90% status: PAPERTEST 0.967 mAP50 is a random-by-frame split and does NOT satisfy the registered rule (per-class mAP50 or A1-A3 on a leak-free sequence-aware set). Best per-class on the route split is 0.750 (pothole) and 0.726 (speed bump). Target still open.
+- Deliverables: `outputs/supervisor_brief_2026-11-17/AI_Results_for_Supervisor_2026-11-17.md`, `model_comparison_CARDVAL.png`, `three_model_CARDVAL_results.csv/.json`, `assets/cover_validation_frame.jpg` (CARD val frame, Germany), `assets/validation_prediction_example.jpg` (speed_bump 0.50). Five-slide deck delivered via Slides (project id gp36-ai-progress-three-model-car-mwko5whb-64401b4c).
+- Not done: no training (policy still waits for 13,000 reviewed images), no test access, no ESP/camera work.
+
+
+## Cleanup 2 + re-organisation (2026-11-18, owner request in the claude.ai chat 14:18; delete permission granted in the app)
+- **Deleted** (list + reasons `review/cleanup_2026-11-18/DELETE_LIST.txt`, times `DELETED_LOG.txt`): road_hazards_card_v1, _v2, _v3 (never trained on), road_hazards_v3a_r2 (copies inside C's data), the 1 GB NVIDIA installer (installed 17 Nov), all YOLO `.npy` image caches (regenerated by the next `cache=disk` run), review image views of the dead v5/u4k and v4_clean tracks (`review/v5`, `review/std_v4` jpg; decision logs kept) and `review/v5/expansion13000`. Disk used before ~657 GiB (df -h at start), after 611.8 GiB.
+- **Moved** (every move in `review/cleanup_2026-11-18/MOVED_LOG.csv`): datasets -> `data/` (`road_hazards_card_v4`, `_paper`, `_add`, CARD originals `data_card/raw` -> `data/card_raw`; old track `road_hazards_v3b_C` and `parts_r3` -> `data/old_track/`); active bats -> `bat/` (first line now `cd /d %~dp0..`, dataset paths now `data\...`), all other bats -> `bat/old/`; notes -> `docs/old_notes/`, supervisor material -> `docs/supervisor/`, CARD report -> `docs/reports/`; other agents' folders (`inputs`, `outputs` skills, `manus-slides`, `.manus`) and `.work` -> `archive/` (the 17 Nov STATUS snapshots are now in `archive/work_2026-11-17/`); old review folders -> `review/old/`; `train.py`, `prepare_dataset.py` -> `archive/old_root_scripts/`; yolov8n/s.pt -> `weights/`.
+- `review/card_v1/*.py` path constants updated to the new `data/` layout (syntax checked). Checked after: v4 11,434/2,135/1,799, paper 10,757/3,074/1,537, add 657 images = labels, 0 .npy; card_raw 15,368 jpg; all weights named in `perception/config*.yaml` present.
+- New folder map: `00_START_HERE.md` (old one in `docs/old_notes/`).
+
+## Stage 55 — fair 3-architecture comparison on CARD: PLAN, written before any run (2026-11-20 17:20 Africa/Cairo, Claude)
+- Purpose: supervisor task from the signed 16/11/2026 logbook, "Compare the YOLO11n with 2 models". Stage 53 compared checkpoints trained on different data (caveat recorded there), so it is not an architecture comparison.
+- Owner approval: 2026-11-19 22:48 (YOLOv8n + YOLOv8s on CARD) and 2026-11-20 17:12 (option B: add YOLO11n from COCO so all three start from the same point). Recorded in PROJECT_LOG.md.
+- Protocol (frozen now): three runs, each from COCO-pretrained weights: `weights/yolov8n.pt`, `yolo11n.pt` (root), `weights/yolov8s.pt`. Same recipe as `card_C_11n_tgt_s0` except the start weights: data `data/road_hazards_card_add/data.yaml`, epochs 35, patience 20, imgsz 960, batch 8, workers 2, cache disk, seed 0, deterministic, optimizer auto. Run order: v8n, 11n, v8s (one GPU job at a time). Names: `card_coco_v8n_s0`, `card_coco_11n_s0`, `card_coco_v8s_s0`.
+- Evaluation: CARDVAL only (`data/road_hazards_card_v4/data.yaml` split=val, 2,135 images, imgsz 960, batch 8, save_json). NO test set is read. Report per-class AP50 (pothole, speed_bump), mAP50, mAP50-95, precision, recall, Ultralytics inference ms/image, parameters, and training wall time (start/end stamps written by the bat).
+- Reading rule (fixed before results): single seed, so a difference below 2 points mAP50 is reported as "no clear difference" (seed spread about ±1 point, W7 progress review). `card_C_11n_tgt_s0` (model C start, CARDVAL 0.738) is shown beside them to measure the effect of model-C pre-training versus COCO start.
+- Decision rule: this experiment answers the supervisor's question only. It does NOT change the approved/default hazard model or any config; any change needs a separate owner decision. A1 (>=0.90 per class on an independent test) is not affected by these validation numbers.
+- If a run fails (e.g. out of GPU memory for v8s at batch 8), the bat continues with the next run and leaves a .failed marker; no recipe change is made without owner approval. Backup for the supervisor meeting if runs are not finished: present finished runs plus Stage 53 with its caveat.
+- Estimated time (estimate, not measured): about 4.5 h per n-model from the measured 4 h 28 min of `card_C_11n_tgt_s0`; v8s roughly twice as long. Disk: cache=disk rebuilds image caches; 136 GB free on 2026-11-20.
+
+### Stage 55 amendment — time-reduced recipe, written before any run (2026-11-20 18:15 Africa/Cairo, Claude)
+- Owner request 18:09: "reduce the training time, I have no time". The 18 h estimate (35 epochs at 960, three models) is too long before the 22 Nov meeting.
+- New recipe, IDENTICAL for all three runs (so the comparison stays fair): imgsz 640 (was 960), epochs 15 (was 35), patience 15, workers 4 (was 2; loader speed only). Data, batch 8, seed 0, deterministic, cache disk, start weights and run order unchanged. Validation on CARDVAL at imgsz 640. No data is removed.
+- Consequence: these three numbers are compared with each other only; they are NOT directly comparable with `card_C_11n_tgt_s0` (960 px, 35 epochs, model-C start). Lower imgsz/epochs may lower all three scores.
+- Time estimate (estimate, not measured): roughly 4 h total for the three runs; the real per-epoch time is read from results.csv after the first epoch.
+- Launch = Ahmed double-clicks `bat/run_card_F_fair_compare_visible.bat`.
+
+## Stage 55 — RESULTS (2026-11-20 23:05 Africa/Cairo, Claude)
+- All three runs finished (`runs/card_coco_{v8n,11n,v8s}_s0_train.done`, no `.failed`). Recipe as in the 18:15 amendment (640 px, 15 epochs, identical). CARDVAL = `data/road_hazards_card_v4` split=val, imgsz 640. No test set read.
+- CARDVAL (pothole AP50 / speed_bump AP50 / mAP50 / mAP50-95 / P / R), sources `runs/card_coco_*_s0_CARDVAL.txt`:
+  - YOLOv8n: 0.644 / 0.653 / 0.649 / 0.398 / 0.701 / 0.596
+  - YOLO11n: 0.656 / 0.710 / 0.683 / 0.407 / 0.709 / 0.633
+  - YOLOv8s: 0.677 / 0.706 / 0.691 / 0.437 / 0.736 / 0.653
+- Params (train summary): 3,011,238 / 2,590,230 / 11,136,374; GFLOPs 8.2 / 6.5 / 28.6 (`runs/card_coco_*_s0_train.log`). Ultralytics inference ms (val batch 8): 3.7 / 5.3 / 6.0. Train wall time (`runs/card_coco_*_s0_time.txt`): 1:29:34 / 1:40:09 / 1:23:32.
+- Frozen reading rule: v8s vs 11n +0.8 pt mAP50 = no clear difference; 11n vs v8n +3.4 pt and v8s vs v8n +4.2 pt = clear.
+- Not comparable with `card_C_11n_tgt_s0` (960 px / 35 epochs / model-C start, CARDVAL 0.738). No config or approved model changed. A1 unaffected.
+- My 18:30 ETA (≈ 8 h, v8s assumed 2×) was wrong: actual total ≈ 4 h 37 min; v8s was not slower than the n-models.
+- Full write-up: `review/stage55/RESULTS.md`, CSV `review/stage55/stage55_results_CARDVAL.csv`.
+
+## Stage 56b — hub_link clock-sync test fix + new Stage 58/59 files recorded (2026-11-21 Africa/Cairo, Claude)
+- Failing test (2026-11-20, `review/stage56_checks/tests_2026-11-20.txt`): `test_imu_and_clock_sync`, err 274877906824 us.
+- Root cause (evidence): NOT a struct/numpy width issue (the hub protocol is ASCII text, no struct). `hardware/laptop/hub_sim.py:56` simulates ESP32 `micros()` as `(perf_counter_ns//1000 + offset) % 2**32`, while the laptop clock `hub_link.now_us()` = `perf_counter_ns()//1000` is not wrapped. On Windows perf_counter = time since boot (measured 2026-11-21: 318,022,288,554 us = 88.34 h = 74 wraps; boot uptime 88.34 h from Win32_OperatingSystem). The measured offset is therefore `offset - k*2**32`; observed error = 64*2**32 - 120 us exactly (k = 64, true error 120 us). On a Linux box with < 71.6 min uptime k = 0, so it passed there. `ClockSync` (hub_link.py) is correct: it measures esp_unwrapped - laptop, which is valid up to the arbitrary wrap count.
+- Fix (test expectation only, same 2000 us limit): `hardware/tests/test_hub_link.py:101-104` compares the wrap-aware difference `((measured - sim.offset + 2**31) % 2**32) - 2**31`. No change to `hardware/laptop/*.py`, firmware or packet format.
+- Re-run (CPU, CUDA_VISIBLE_DEVICES=-1): test_hub_link 9/9 OK, test_perception 27/27 OK — `review/stage56_checks/tests_2026-11-21_clocksync_fix.txt`.
+- Noted, not fixed (no extras): `ClockSync.esp_to_laptop_us(esp_us)` subtracts the offset from a RAW (not unwrapped) esp time, so after an ESP32 micros() wrap (~71.6 min ESP uptime) conversions would be off by 2**32 us. It is not called anywhere in the repo today (grep). Needs owner go-ahead before use in fusion.
+- New files from Claude chat, read and recorded (not run by Claude): `bat/run_eval_H_error_analysis_visible.bat` (Stage 59: `tools/error_analysis.py` on CARD v4 val with card_C_11n_tgt_s0 at 960 -> `runs/error_analysis/tgt_s0_val/`, plus `yolo val` with plots -> `runs/erran_tgt_s0_CARDVAL_plots.txt`); `bat/run_demo_G_latency_webcam_visible.bat` (Stage 58: `tools/make_val_clip.py` builds `runs/demo/val_clip.mp4` from every 7th CARD val image at 10 fps; `detect_stream.py` latency on that clip and a 600-frame webcam demo, config_card_candidate_laptop.yaml, -> `runs/stream/latency_valclip_*`, `runs/stream/webcam_demo_*`); `tools/error_analysis.py` (val only, refuses existing out dir); `tools/make_val_clip.py` (val only, refuses existing out); `hardware/cad_v4/` (pod-only CAD v4 with vendor/detailed component models, preliminary, not manufacturing-ready); `hardware/wiring/` (WIRING.md, wiring_diagram.png). Both bats wait while yolo.exe runs and read no test set.
+
+## Stage 55b — seed-1 repeat: PLAN + bat diff, written before launch (2026-11-21 Africa/Cairo, Claude)
+- Owner authorization 2026-11-21 06:15 (PROJECT_LOG): repeat Stage 55 with seed=1 to address the single-seed caveat. Same data (card_add), imgsz 640, 15 epochs, patience 15, batch 8, workers 4, cache disk, deterministic, COCO start weights; CARDVAL (card_v4 val, 640) only. No test set. Launched visible, only after Stage 59 ends.
+- New bat `bat/run_card_F2_fair_compare_seed1_visible.bat` = copy of `bat/run_card_F_fair_compare_visible.bat` (CRLF kept). Full diff (`diff --strip-trailing-cr`):
+```
+11,13c11,13
+< call :run card_coco_v8n_s0 weights\yolov8n.pt
+< call :run card_coco_11n_s0 yolo11n.pt
+< call :run card_coco_v8s_s0 weights\yolov8s.pt
+---
+> call :run card_coco_v8n_s1 weights\yolov8n.pt
+> call :run card_coco_11n_s1 yolo11n.pt
+> call :run card_coco_v8s_s1 weights\yolov8s.pt
+16c16
+< for %%N in (card_coco_v8n_s0 card_coco_11n_s0 card_coco_v8s_s0) do (
+---
+> for %%N in (card_coco_v8n_s1 card_coco_11n_s1 card_coco_v8s_s1) do (
+34c34
+< ... cache=disk seed=0 deterministic=True plots=False ...
+---
+> ... cache=disk seed=1 deterministic=True plots=False ...
+```
+- Cosmetic leftovers kept unchanged on purpose (owner: change ONLY seed and names): the `rem` header line still says "seed 0" and the window title is the same as Stage 55.
+- Reading rule (unchanged from Stage 55, fixed before results): per model, report seed0, seed1, mean and range; conclusions use the mean of 2 seeds with the < 2-point mAP50 = "no clear difference" rule, and are reported as fragile if the seed range is >= the between-model difference.
+
+## Stage 59 — RESULTS: error analysis of card_C_11n_tgt_s0 on CARD VAL (2026-11-21 Africa/Cairo, Claude)
+- Ran 06:15:19–06:19:23 (`runs/error_analysis/stage59_time.txt`), visible window, owner authorization 06:15. VAL only, inference only, no test set.
+- At conf 0.25 / IoU 0.5 (`runs/error_analysis/tgt_s0_val/summary.json`): pothole TP 887 / FP 416 / FN 353, P 0.681 R 0.715; speed_bump TP 771 / FP 123 / confused 14 / FN 417, P 0.849 R 0.649. Ultralytics val reproduces mAP50 0.738 (pothole 0.750, bump 0.726) (`runs/erran_tgt_s0_CARDVAL_plots.txt`).
+- Main findings (`per_sequence.csv`): night recall 0.394 pothole / 0.352 bump vs ~0.78–0.79 by day (very uneven between night sequences); 329/416 pothole FPs in the three Avetrana sequences; contaminated lens BiBi1 10/90 bumps found vs BiBi2 69/72; confusions rare (14, one sequence). Causes not yet inspected on images.
+- Write-up `review/stage59/RESULTS.md`; confusion matrix `runs/detect/erran_tgt_s0_CARDVAL_plots/confusion_matrix.png`.
+- Stage 55b (seed 1) launched 06:20:23 after Stage 59 ended (`runs/card_coco_v8n_s1_time.txt` START 06:20:24).
+
+## Stage 55b — RESULTS (2026-11-21 09:10, Claude)
+- Seed-1 runs all completed (06:20:24 → 09:03:04; `.done` ×3, no `.failed`). CARDVAL split=val only, no test set.
+- mAP50 s0/s1/mean: v8n 0.649/0.676/0.6625; 11n 0.683/0.655/0.669; v8s 0.691/0.673/0.682 (`runs/card_coco_*_s{0,1}_CARDVAL.txt`).
+- Frozen rule applied to the 2-seed mean: v8s−11n +1.3 → no clear difference (holds, fragile); 11n−v8n +0.65 → no clear difference (seed-0 "11n > v8n" does NOT hold); v8s−v8n +1.95 → no clear difference. Seed range 1.8–2.8 points > the ±1 assumed.
+- Full table: `review/stage55/RESULTS_seed1.md`. Morning summary: `review/MORNING_2026-11-21.md`. No config/default model changed.
+
+## Stage 62 - accept rules written before any run (2026-11-23, Claude Code)
+Owner: no fusion (E4 cancelled); improve the single YOLO model. Runs start only from bat/run_stage62_yolo_E1_E2_queue_visible.bat, launched by Ahmed. Val only (CARD v4 val, Ultralytics, imgsz 960). Baseline card_C_11n_tgt_s0: pothole 0.750, speed_bump 0.726.
+- E1 (scale 0.9): accept if speed_bump >= 0.746 and pothole >= 0.740.
+- E2 (+1,200 hazard-free crops from CARD v4 train): accept if pothole >= 0.770 and speed_bump >= 0.716.
+A pass selects a candidate only. It does not close A1 (each class >= 0.90 on an independent protected set). No test use.
+
+## Stage 62 - E1/E2 results against the accept rules (2026-11-23, Claude Code)
+Val only (CARD v4 val, Ultralytics, imgsz 960, seed 0). Baseline card_C_11n_tgt_s0: pothole 0.750, speed_bump 0.726.
+- E1 card_C_11n_tgt_scale09_s0: pothole 0.762, speed_bump 0.721. FAIL (speed_bump < 0.746).
+- E2 card_C_11n_tgt_bg_s0: pothole 0.725, speed_bump 0.730. FAIL (pothole < 0.770).
+Baseline stays. A1 open. No test use. Details: review/stage62/RESULTS_E1_E2_2026-11-23.md
+
+## Stage 62 - Vilnius speed-bump review rule, written before any review decision (2026-11-23, Claude Code)
+Scope: speedbump boxes on images marked kept in review/stage62/vilnius_qa/filter_manifest.csv. Each box gets one human decision:
+- raised: a physically raised bump, hump or raised crossing is visible (height, ramp edge, or shadow profile).
+- flat: paint only, including crosswalk or checker marks with no visible height.
+- synthetic: rendered or game-like frame.
+- unsure: cannot be decided from the image.
+- bad_box: real bump, but the box is clearly wrong.
+Only raised boxes are eligible for a later proposal. All other decisions are excluded and are not relabelled. Passing this review does not approve training or a dataset change. Decisions must not use CARD val or test results.
+
+## Stage 62 - Vilnius bump review: owner change (2026-11-23, Claude Code)
+Ahmed in chat: Claude does the review, Ahmed will not review. This replaces "human decision" in the rule above; the five categories stay. Decisions are an AI visual review from image tiles, labelled unverified, not human-verified labels. Conservative rule: raised needs a clear height cue; a marking with no clear height is flat or unsure. Decisions are made before any model is trained on these images and use no CARD val/test result.
+
+## Stage 62 - Vilnius bump review result (2026-11-23, Claude Code)
+AI visual review, unverified by a human: 840 boxes = raised 28, synthetic 201, bad_box 4, unsure 607. Clean set: 21 images, 26 speed_bump boxes, 958x960, 0 format errors. No training started. Details: review/stage62/VILNIUS_CLEAN_RESULT_2026-11-23.md
+
+## Stage 62 - Round 2 QA result (2026-11-23, Claude Code)
+Speed Bump v15 = existing sb15 (1,692 exact matches to protected r2 train; absent by name from CARD v4 and card_add). HRP4K lacks 1,917 train images in its official archive and is on hold. Visual notes are AI review of small samples, unverified by a human. No training, no val/test evaluation. Details: review/stage62/ROUND2_QA_2026-11-23.md
+
+## Stage 66 - T1/T2 accept rules, written BEFORE launch (2026-11-26, Claude Code)
+Owner approval 2026-11-26 18:48 (review/plan_W10/PROMPT_TRAINING_T1_T2.md): exactly two YOLO11n runs, one visible queue bat/run_stage66_T1_T2_queue_visible.bat; one-time exception: Claude Code may start that visible .bat (Ahmed away). CARD v4 place-held-out VAL only; no test set; no model replacement; no config*.yaml change.
+Recipe = card_C_11n_tgt_s0 (start runs/detect/v3b_C_11n_960_s0_r2/weights/best.pt, 35 epochs, imgsz 960, batch 8, seed 0, workers 2). Only non-data difference: cache=false (disk addendum).
+- T1 card_C_11n_tgt_sb15_s0, data configs/stage66_D1_data.yaml = baseline train (CARD v4 train + card_add) + data/incoming_2026-11-26/sb15_clean_958x960.
+  ACCEPT (candidate) iff speed_bump AP50 >= 0.746 AND pothole AP50 >= 0.740.
+- T2 card_C_11n_tgt_hrp_s0, data = (D1 if T1 accepted else baseline train) + data/incoming_2026-11-26/hrp4k_clean_958x960.
+  ACCEPT (candidate) iff pothole AP50 >= 0.770 AND speed_bump AP50 >= (T1 bump - 0.010 if T1 accepted, else 0.716).
+- Baseline card_C_11n_tgt_s0: pothole 0.750, speed_bump 0.726 (runs/card_C_11n_tgt_s0_CARDVAL.txt).
+- AP50 read from the per-class rows of runs/<name>_CARDVAL.txt (Ultralytics yolo val, CARD v4 val, imgsz 960). The D2 base is chosen automatically by tools/stage66_t1t2_data.py decide using the T1 rule above.
+- Single seed: a pass is a candidate, not proof; a follow-up seed is proposed, not run. A1 stays open (val is not the independent set).
+
+## Stage 66 - T1 result against the accept rule (2026-11-26 23:25, Claude Code)
+Val only (CARD v4 val, Ultralytics, imgsz 960, seed 0). card_C_11n_tgt_sb15_s0: pothole 0.737 (P 0.620, R 0.740), speed_bump 0.714 (P 0.851, R 0.617), all 0.726. Rule speed_bump >= 0.746 AND pothole >= 0.740 -> **NOT ACCEPTED**. Baseline stays (pothole 0.750, speed_bump 0.726). Queue chose D2 base = baseline data (tools/stage66_t1t2_data.py decide, runs/stage66_T1_decision.json); T2 floor speed_bump 0.716. Training 20:57:48 -> 23:23:29. No test use.
+
+## Stage 66b - T2 result and queue end (2026-11-27, Claude Code)
+Val only (CARD v4 val). card_C_11n_tgt_hrp_s0 (D2 = baseline + hrp4k_clean, 15,076 images): pothole 0.745 (P 0.732, R 0.662), speed_bump 0.748 (P 0.881, R 0.641), all 0.746 (runs/card_C_11n_tgt_hrp_s0_CARDVAL.txt). Rule pothole >= 0.770 AND speed_bump >= 0.716 -> **NOT ACCEPTED**. Training 23:24:56 -> 02:10:35; QUEUE END 02:11:59. Baseline card_C_11n_tgt_s0 stays; no model replaced; no test set used; A1 open. Pothole precision rose as hypothesised (0.692 -> 0.732) but recall fell (0.717 -> 0.662); bump gain is an unplanned single-seed observation, rule not changed. Report review/stage62/RESULTS_T1_T2_2026-11-26.md. Follow-up seed / ablation = proposal only. Bat line 34 echo "->" (parsed as redirect, log line cut, config verified unchanged) fixed after the queue ended: "->" replaced by "to".
+
+## 2026-11-28 (Claude Code) - valfix1 Avetrana relabel STOPPED at self-check (owner approval 2026-11-26 19:59)
+- CPU candidates (5 models, conf>=0.10) + GT -> 2,033 candidates (928 GT-seeded); pass 1 AI review of all (P 695, U 908, N 430). Random 10 %% re-review (203): label-decision agreement 177/203 = 87.2 %% < 90 %% rule -> STOPPED as the prompt requires. valfix1 labels NOT built, data/road_hazards_card_v4_valfix1 NOT created, band review and evaluation NOT done. Original val unchanged; val only; no test; no GPU; AI review not human-verified. All 40 Avetrana speed_bump GT are painted crossings with no visible raise (unsure under v1) - needs Ahmed decision. Backup paths in review/stage65/VALFIX1_REPORT.md. A1 open.
+
+## 2026-11-28 (Claude Code) - valfix1 backup path 1 chosen by Ahmed ("Higher-res review"), rule written BEFORE the new pass
+- New pass B over the 1,921 pothole candidates with native-resolution crops (crop side max(3x box, 120 px), shown at 240 px: small boxes 2x upscaled, never downscaled below native unless the box is > 80 px), new random order (seed 69); pass-1 verdicts not shown. Then a new random 10 % re-check (seed 6969) in a separate pass, same rule: label-decision agreement >= 90 % to continue, else STOP and report. Pass B replaces pass 1 for potholes. Speed bumps keep the pass-1 verdict (40 GT crossings = unsure) until Ahmed decides on painted crossings. Then (only if >= 90 %): band review of all 763 images for missed potholes, build data/road_hazards_card_v4_valfix1, CPU val of the 5 models on both val versions.
+
+## 2026-11-28 (Claude Code) - valfix1 backup path 1 (higher-res review, chosen by Ahmed) STOPPED at re-check
+- Pass B over 1,921 pothole candidates (native-res crops, new order, pass 1 hidden): P 602, U 814, N 505. 10 % re-check (192): label agreement 155/192 = 80.7 % < 90 % -> STOPPED per rule. Pass 1 vs pass B over all: 84.2 %. Flips are P<->U on small shallow holes. valfix1 NOT built, no evaluation; original val unchanged; val only; no test; AI review not human-verified; A1 open. Remaining backup paths (human check of borderline / AI-consensus with ignore regions / definition v2 / drop valfix1) in review/stage65/VALFIX1_REPORT.md addendum.
+
+## 2026-11-28 (Claude Code) - valfix1 human check rule (Ahmed chose "Human check borderline"), written BEFORE the check
+- Human reviewer: Ahmed (or a teammate he names). Page: review/stage65/valfix1/human_review/review.html (local only, images stay on the laptop).
+- Items: (a) pothole borderline set = candidates where pass 1 or pass B said U, or the two passes disagree on label/no-label (1,054); (b) the 40 Avetrana speed_bump GT boxes (painted crossings); (c) a hidden random control sample of 50 pothole items where both AI passes agreed (seed 6870). Shown in one random order, no AI verdicts, no model names.
+- Labels: human verdict is final for (a) and (b). AI-agreed items keep the AI label (P in both -> pothole; not-P in both and neither U -> no box) ONLY IF the human agrees with the AI on >= 90 % of the 50 control items; otherwise the agreed set also goes to human review and nothing is built yet.
+- Then: missed-pothole band review (sheets_band) before building; build data/road_hazards_card_v4_valfix1; CPU val of the 5 models on both val versions; report. Human "unsure" = no box.
+
+## 2026-11-28 (Claude Code) - valfix1 human review page ready (rule in STATUS written before)
+- Local page review/stage65/valfix1/human_review/review.html (open with bat/open_valfix1_human_review.bat): 1,144 items = 1,054 pothole borderline + 40 Avetrana bump GT (painted crossings) + 50 hidden AI-agreed controls; random order, no AI verdicts. Keys 1 yes / 2 no / 3 unsure; autosave in browser; Export CSV -> send to Claude. Hidden key file items_key_DO_NOT_OPEN_BEFORE_REVIEW.csv. Tested in the browser pane (keys, autosave, reload); test decisions cleared. Tools: tools/stage68_human_review.py + template. Nothing built yet; waiting for Ahmed decisions.

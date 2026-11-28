@@ -1,0 +1,23 @@
+{
+  "weights": "runs/detect/card_C_11n_tgt_s0/weights/best.pt",
+  "weights_sha256_12": "1b4e4082b543",
+  "data": "data/road_hazards_card_v4",
+  "split": "val",
+  "images": 2135,
+  "imgsz": 960,
+  "predict": {
+    "conf": 0.001,
+    "iou_nms": 0.7,
+    "max_det": 300,
+    "device": "cpu"
+  },
+  "match_iou": 0.5,
+  "fp_conf": 0.25,
+  "preds_reused": null,
+  "fp_town": "Italy__avetrana",
+  "sample_pool": 250,
+  "sample_n": 50,
+  "seed": 61,
+  "inference_seconds": 282.9,
+  "total_seconds": 305.0
+}

@@ -148,5 +148,43 @@ class TestConfigFile(unittest.TestCase):
         import perception.detectors  # noqa: F401  (Ultralytics is only imported inside the class)
 
 
+class TestCombinedDetector(unittest.TestCase):
+    def test_hazard_and_coco_share_one_predict_result(self):
+        from unittest.mock import patch
+        from perception.detectors import CombinedDetector
+
+        hazard_detection = bump(0.70)
+        coco_detection = person(0.65)
+        constructed, seen = [], []
+
+        class FakeDetector:
+            def __init__(self, weights, namespace, *args, **kwargs):
+                self.namespace = namespace
+                constructed.append((weights, namespace, kwargs))
+
+            def predict(self, frame):
+                seen.append((self.namespace, frame))
+                detections = [hazard_detection] if self.namespace == "hazard" else [coco_detection]
+                latency_ms = 3.0 if self.namespace == "hazard" else 5.0
+                return detections, latency_ms
+
+        hazard_cfg = {"weights": "hazard.pt", "imgsz": 960, "conf": 0.25, "iou": 0.5,
+                      "expect_names": {0: "pothole", 1: "speed_bump"}}
+        coco_cfg = {"weights": "yolo11n.pt", "imgsz": 640, "conf": 0.35, "iou": 0.5,
+                    "classes": ["person", "bicycle", "car"]}
+        frame = object()
+        with patch("perception.detectors.NamespacedDetector", FakeDetector):
+            model = CombinedDetector(hazard_cfg, coco_cfg, device="cpu")
+            detections, hazard_ms, coco_ms = model.predict(frame)
+
+        self.assertEqual([d.label for d in detections], ["hazard:speed_bump", "coco:person"])
+        self.assertEqual((hazard_ms, coco_ms), (3.0, 5.0))
+        self.assertEqual([item[1] for item in constructed], ["hazard", "coco"])
+        self.assertEqual(constructed[0][2]["expect_names"], hazard_cfg["expect_names"])
+        self.assertEqual(constructed[1][2]["classes"], coco_cfg["classes"])
+        self.assertEqual([item[0] for item in seen], ["hazard", "coco"])
+        self.assertTrue(all(item[1] is frame for item in seen))
+
+
 if __name__ == "__main__":
     unittest.main()

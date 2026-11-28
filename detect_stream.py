@@ -30,9 +30,10 @@ from datetime import datetime
 from pathlib import Path
 
 import cv2
+import numpy as np
 import yaml
 
-from perception.detectors import NamespacedDetector
+from perception.detectors import CombinedDetector
 from perception.fsm import LEVEL, PerceptionFSM, FsmConfig
 from perception.latency import summarize
 from perception.overlay import draw
@@ -86,12 +87,19 @@ def main():
     hz, cc = cfg["hazard"], cfg["coco"]
     hz_w, cc_w = ROOT / hz["weights"], ROOT / cc["weights"]
 
-    hazard = NamespacedDetector(hz_w, HAZARD_NS, hz["imgsz"], hz["conf"], hz["iou"],
-                                expect_names=hz.get("expect_names"), device=args.device)
-    coco = NamespacedDetector(cc_w, COCO_NS, cc["imgsz"], cc["conf"], cc["iou"],
-                              classes=cc.get("classes"), device=args.device)
+    hazard_cfg = {**hz, "weights": hz_w}
+    coco_cfg = {**cc, "weights": cc_w}
+    detector = CombinedDetector(hazard_cfg, coco_cfg, device=args.device)
     fsm = PerceptionFSM(fsm_cfg)
     warmup = int(cfg.get("stream", {}).get("warmup_frames", 10))
+
+    warmup_frame = np.zeros((480, 640, 3), dtype=np.uint8)
+    print("warming both models on a synthetic 640x480 frame before opening the source...")
+    model_warmup_start = time.perf_counter()
+    _, warm_h_ms, warm_c_ms = detector.predict(warmup_frame)
+    model_warmup_wall_ms = (time.perf_counter() - model_warmup_start) * 1000.0
+    print(f"model warm-up complete: hazard={warm_h_ms:.1f} ms, coco={warm_c_ms:.1f} ms, "
+          f"wall={model_warmup_wall_ms:.1f} ms")
 
     cap = open_source(args.source)
     src_fps = cap.get(cv2.CAP_PROP_FPS) or None
@@ -127,16 +135,16 @@ def main():
                 continue
             read_failures = 0
             t0 = time.perf_counter()
-            h_dets, h_ms = hazard.predict(frame)
-            c_dets, c_ms = coco.predict(frame)
+            dets, h_ms, c_ms = detector.predict(frame)
+            n_hazard = sum(d.ns == HAZARD_NS for d in dets)
+            n_coco = sum(d.ns == COCO_NS for d in dets)
             t1 = time.perf_counter()
-            dets = h_dets + c_dets
             state, reasons = fsm.update(dets, now)
             f_ms = (time.perf_counter() - t1) * 1000.0
             total = (time.perf_counter() - t0) * 1000.0
 
             fw.writerow([n, f"{now:.3f}", f"{h_ms:.2f}", f"{c_ms:.2f}", f"{f_ms:.3f}", f"{total:.2f}",
-                         len(h_dets), len(c_dets), state, " | ".join(reasons)])
+                         n_hazard, n_coco, state, " | ".join(reasons)])
             for d in dets:
                 dw.writerow([n, d.label, d.uid, f"{d.conf:.4f}", *(f"{v:.1f}" for v in d.xyxy), *d.frame_wh])
             if n >= warmup:
@@ -175,6 +183,8 @@ def main():
         "git_commit": git_commit(),
         "weights": {"hazard": {"path": hz["weights"], "sha256_16": sha256_short(hz_w)},
                     "coco": {"path": cc["weights"], "sha256_16": sha256_short(cc_w)}},
+        "model_warmup": {"synthetic_frame_wh": [640, 480], "hazard_ms": round(warm_h_ms, 3),
+                         "coco_ms": round(warm_c_ms, 3), "wall_ms": round(model_warmup_wall_ms, 3)},
         "config": cfg, "latency_ms": {k: summarize(v) for k, v in lat.items()},
         "state_frames": states, "worst_state": worst,
         "note": "Latency measured on this machine for this run only. FSM thresholds are placeholders.",

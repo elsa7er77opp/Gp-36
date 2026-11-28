@@ -1,0 +1,48 @@
+# Cleanup proposal — 2026-11-20 (PROPOSAL ONLY, nothing deleted or moved)
+
+Writer: Claude. Ahmed asked for everything not needed to be removed; deletion needs his explicit approval per item (AGENTS.md "Inventory and cleanup"). Nothing below has been executed.
+
+Sources: `du -sh`, `find`, `ls` run on 2026-11-20 18:30–18:45 (Africa/Cairo). Raw inventory (scratch, not project evidence): routine-worker listing in the session scratchpad, spot-checked by Claude; one subagent number (parts_r3 2.8G) was wrong and is replaced by Claude's own `du` (915M). du sizes are rounded disk usage.
+
+Disk context: project total excluding venv/.git ≈ 23 GB (data 19G at 18:10 → 55G du at 18:40 because Stage 55 is writing image caches, see C1).
+
+## Must KEEP (needed by the current plan or evidence) — not candidates
+| Path | Size | Why kept |
+|---|---|---|
+| `data/road_hazards_card_v4` (images/labels) | ~2 GB without caches | CARD place split; Stage 55 val; future A1 work |
+| `data/road_hazards_card_add` | ~0.1 GB without caches | Stage 55 training data (running) |
+| `data/road_hazards_card_paper` | 3.8G | Data of `card_C_11n_paper_s0` (PAPERTEST 0.967 provenance) |
+| `data/card_raw` | 7.0G | Unique CARD originals (15,368 frames); all CARD sets derive from it |
+| `runs/detect/card_C_*`, `card_11s_960_s0`, `card_coco_*` | ~70M + running | Current candidate, paper model, Stage 55 |
+| `runs/detect/v3a_r1_11n_960_s0` | 16M | Weights selected by default `perception/config.yaml` |
+| `runs/detect/v3b_C_11n_960_s0_r2` | 17M | Model C start weights named in `bat/run_card_B..E` |
+| `runs/detect/gp36_v2_n960`, `gp36_v2_s960` | 18M + 48M | Checkpoints used in Stage 53 comparison (supervisor evidence 17 Nov) |
+| `runs/*.txt`, `runs/*.json` (top level) | 85 MB | Metric/eval evidence cited in STATUS |
+| `runs/detect/*` folders without weights (eval outputs, ~120) | part of 1.3G | Evaluation evidence (predictions json, metrics) |
+| `review/clean_r2/`, `review/metrics_r3/` (incl. TEST_LEDGER) | small | Append-only history and test ledger |
+| `perception/`, `hardware/`, `tests/`, `tools/`, `gp36data/`, `bat/`, `docs/` | small | Code, launchers, deliverables |
+| `venv/` | 4.8G | Runtime environment; rebuilding is slow |
+| `.git/` | 84M | History |
+
+## Candidates (Ahmed decides each item)
+| # | Path | Size | Reason | Consequence if deleted | Suggestion |
+|---|---|---|---|---|---|
+| C1 | `*.npy` image caches: `data/road_hazards_card_v4` (13,569 files, 37.4 GB), `data/road_hazards_card_add` (657, 1.0 GB), `review/alldata_v1` (3,508, 3 MB) | ≈ 38.5 GB | Regenerated automatically by any `cache=disk` run. **All 13,569 card_v4 files are newer than the Stage 55 start (18:16:25) — the running training uses them.** | Next `cache=disk` training rebuilds them (extra minutes at the first epoch). No data loss. | Delete ONLY after Stage 55 finishes (bat shows DONE). Biggest saving. |
+| C2 | `last.pt` in 32 finished `runs/detect/*/weights/` (excluding card_coco_*) | 337 MB | Duplicate-size copy of each finished run; all runs completed, none needs resume | Cannot resume those runs (they are finished); `best.pt` stays | Delete `last.pt` only; keep every `best.pt` |
+| C3 | Dead-track weight folders: `v4_clean_11n_960_s0` 19M, `v5_all_11n_960_s0` 19M, `v5_u4k_11n_960_s0` 19M (v4_clean/v5 tracks closed, 18 Nov cleanup removed their image views) | ≈ 57 MB | Tracks abandoned | Their STATUS numbers can no longer be re-evaluated | Optional; small saving |
+| C4 | `runs/detect/v3a_r2_11s_960_s0` | 183M | Old 11s experiment on removed r2 data; largest single folder | Its STATUS results cannot be reproduced from weights | Delete or move to external disk |
+| C5 | Other old-track weights: `v3a_*`, `v3b_A_*`, `v3b_B_*`, `v3b_C2/C3_*`, `v3b_C_11n*adamw*`, `v3b_F1_*`, `gp36_road_hazards`, `gp36_v2`, `gp36_v2_11n960`, `v3a_r1_v8n_960_s0`, `v3a_v8n_960_s0` | ≈ 0.45 GB total (16–53M each) | Superseded by CARD models; kept only for history | Old ablation results not reproducible | Move to external disk rather than delete |
+| C6 | `data/old_track/road_hazards_v3b_C` 3.3G, `data/old_track/parts_r3` 915M | 4.2G | Old mixed-source track; model C training data | Cannot retrain/re-evaluate model C or old ablations; leak checks against old parts | Archive to external disk (provenance of model C used as start weights) — do not delete outright |
+| C7 | `review/alldata_v1` | 1.1G | ALLVAL/ALLTEST copies of the old track | ALLTEST was a consumed test set: the copy is evidence of what was tested | Keep, or archive externally together with C6 |
+| C8 | `review/old/` (phase1c 107M, phase1d_claude 75M, v3a_r1_test_review 34M, new_data_r3 25M, label_audit_r3 17M, ...) | 306M | Older review material | Lose old review images/notes | Archive externally |
+| C9 | `review/clean_r2/STATUS_for_claude.before_stage38.bak.md`, `...before_stage41b.bak.md` | 0.24 MB | Backups of append-only STATUS | None in practice (STATUS + git have the content) | Optional |
+| C10 | `__pycache__` (8 dirs) | ≈ 1 MB | Regenerated by Python | None | Optional |
+| C11 | `weights/yolo26n.pt` | 5.3M | Not referenced by any config/bat; only mentioned in `audit/*.md` | Lose that downloaded checkpoint | Optional |
+
+## Notes
+- `runs/detect/v3b_C_11n_960_s0` has an EMPTY `weights/` folder (best.pt and last.pt missing). The model C reference used by bats is `v3b_C_11n_960_s0_r2`, which is present. Recorded as an incomplete artifact, no action proposed.
+- Git working tree already shows many deleted/moved files from the 18 Nov re-organisation; not part of this proposal.
+- No image/weight leaves the laptop unless Ahmed asks; "archive to external disk" means Ahmed copies it himself.
+
+## How to approve
+Reply with item numbers (e.g. "approve C1 after Stage 55, C2, C4"). Each executed action will be logged with paths and times under `review/cleanup_2026-11-2x/`, and references re-checked afterwards.

@@ -3,7 +3,7 @@ into road_hazards_card_v4 under their PLACE split, so card_build.py skips them (
 (card_build writes them from the raw labels). Read-only on v1; never overwrites."""
 import os, re, json, shutil
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-V1, V4 = os.path.join(ROOT, 'road_hazards_card_v1'), os.path.join(ROOT, 'road_hazards_card_v4')
+V1, V4 = os.path.join(ROOT, 'data', 'road_hazards_card_v1'), os.path.join(ROOT, 'data', 'road_hazards_card_v4')
 A = json.load(open(os.path.join(HERE, 'place_split_report.json')))['assignment']
 n = 0
 for sp in ('train', 'val', 'test'):

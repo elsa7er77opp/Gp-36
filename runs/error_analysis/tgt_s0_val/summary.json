@@ -1,0 +1,31 @@
+{
+  "weights": "runs\\detect\\card_C_11n_tgt_s0\\weights\\best.pt",
+  "weights_sha256_12": "1b4e4082b543",
+  "data": "data/road_hazards_card_v4",
+  "split": "val",
+  "images": 2135,
+  "imgsz": 960,
+  "conf": 0.25,
+  "iou_match": 0.5,
+  "seconds": 102.0,
+  "per_class": {
+    "pothole": {
+      "tp": 887,
+      "fp": 416,
+      "confused_as": 0,
+      "fn": 353,
+      "gt": 1240,
+      "precision": 0.681,
+      "recall": 0.715
+    },
+    "speed_bump": {
+      "tp": 771,
+      "fp": 123,
+      "confused_as": 14,
+      "fn": 417,
+      "gt": 1188,
+      "precision": 0.849,
+      "recall": 0.649
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "created_utc": "2026-11-17T12:22:42.943537+00:00",
+  "dataset_yaml": "road_hazards_card_v4\\data.yaml",
+  "split": "val only; test not accessed",
+  "images": 2135,
+  "instances": 2428,
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "ultralytics_version": "8.4.192",
+  "comparison_note": "All checkpoints use the same validation images and evaluation settings, but were trained on different datasets/recipes. This is a checkpoint transfer/generalization comparison, not a controlled architecture-only experiment.",
+  "models": [
+    {
+      "model": "YOLO11n (CARD-C candidate)",
+      "weights": "runs\\detect\\card_C_11n_tgt_s0\\weights\\best.pt",
+      "training_data_note": "road_hazards_card_add (35 epochs, 960px; see saved args.yaml)",
+      "class_names": {
+        "0": "pothole",
+        "1": "speed_bump"
+      },
+      "split": "road_hazards_card_v4 validation only (CARDVAL)",
+      "images": 2135,
+      "instances": 2428,
+      "precision": 0.7703595415517445,
+      "recall": 0.6753869338546759,
+      "map50": 0.7378196070360155,
+      "map50_95": 0.486895129167881,
+      "per_class_map50": {
+        "pothole": 0.7495161428703727,
+        "speed_bump": 0.7261230712016583
+      },
+      "speed_ms_per_image": {
+        "preprocess": 4.024727025762012,
+        "inference": 7.415832084307517,
+        "loss": 0.0025148946133626117,
+        "postprocess": 2.8802051990650646
+      },
+      "run_dir": "runs\\compare_three_yolo_CARDVAL_20261117\\yolo11n_cardc",
+      "settings": {
+        "imgsz": 960,
+        "batch": 8,
+        "conf": 0.001,
+        "iou": 0.7,
+        "max_det": 300,
+        "rect": true,
+        "half": false,
+        "device": "cuda:0",
+        "split": "val"
+      }
+    },
+    {
+      "model": "YOLOv8s (legacy)",
+      "weights": "runs\\detect\\gp36_v2_s960\\weights\\best.pt",
+      "training_data_note": "road_hazards_v2 (150 epochs, 960px; source dataset folder is absent)",
+      "class_names": {
+        "0": "pothole",
+        "1": "speed_bump"
+      },
+      "split": "road_hazards_card_v4 validation only (CARDVAL)",
+      "images": 2135,
+      "instances": 2428,
+      "precision": 0.49129783274728156,
+      "recall": 0.3633566851308787,
+      "map50": 0.33676483862374174,
+      "map50_95": 0.14954653805745383,
+      "per_class_map50": {
+        "pothole": 0.23407442376399046,
+        "speed_bump": 0.439455253483493
+      },
+      "speed_ms_per_image": {
+        "preprocess": 6.12989409835842,
+        "inference": 13.483944871195085,
+        "loss": 0.0026781264654904212,
+        "postprocess": 2.9287964871185492
+      },
+      "run_dir": "runs\\compare_three_yolo_CARDVAL_20261117\\yolov8s_legacy",
+      "settings": {
+        "imgsz": 960,
+        "batch": 8,
+        "conf": 0.001,
+        "iou": 0.7,
+        "max_det": 300,
+        "rect": true,
+        "half": false,
+        "device": "cuda:0",
+        "split": "val"
+      }
+    },
+    {
+      "model": "YOLOv8n (legacy)",
+      "weights": "runs\\detect\\gp36_v2_n960\\weights\\best.pt",
+      "training_data_note": "road_hazards_v2 (150 epochs, 960px; source dataset folder is absent)",
+      "class_names": {
+        "0": "pothole",
+        "1": "speed_bump"
+      },
+      "split": "road_hazards_card_v4 validation only (CARDVAL)",
+      "images": 2135,
+      "instances": 2428,
+      "precision": 0.4029833419548178,
+      "recall": 0.36056940371456503,
+      "map50": 0.3056786344995172,
+      "map50_95": 0.1261644160356638,
+      "per_class_map50": {
+        "pothole": 0.21292324065587767,
+        "speed_bump": 0.3984340283431568
+      },
+      "speed_ms_per_image": {
+        "preprocess": 6.0224694613565175,
+        "inference": 6.117364683840217,
+        "loss": 0.0027343325515725354,
+        "postprocess": 3.100819250584586
+      },
+      "run_dir": "runs\\compare_three_yolo_CARDVAL_20261117\\yolov8n_legacy",
+      "settings": {
+        "imgsz": 960,
+        "batch": 8,
+        "conf": 0.001,
+        "iou": 0.7,
+        "max_det": 300,
+        "rect": true,
+        "half": false,
+        "device": "cuda:0",
+        "split": "val"
+      }
+    }
+  ],
+  "count_note": "Image count verified from image-file extensions and Ultralytics val logs: 2,135 images; 2,428 labeled instances. The earlier metadata count included non-image sidecar files and has been corrected; no evaluation was rerun."
+}

@@ -1,0 +1,14 @@
+# Cleanup 2 — 2026-11-18, owner request (Ahmed, chat 14:18): "clean the project folder of data that is not needed and organise it".
+# Kept datasets: road_hazards_card_v4 (place split, used by Run 1-3), road_hazards_card_paper (paper split, test used once = ledger 10),
+# road_hazards_card_add (extra train data of Run 3), data_card/raw (CARD originals), road_hazards_v3b_C (data of reference model C),
+# parts_r3 (source parts), review/alldata_v1/ds (ALLVAL/ALLTEST copies).
+# DELETED:
+road_hazards_card_v1   # first CARD build, 170 near-duplicates across splits, never trained on (Stage 45g)
+road_hazards_card_v2   # invalid split (train 323 / test 7,385), never trained on (Stage 45h)
+road_hazards_card_v3   # half of the frames (--step 2), never trained on (Stage 45j)
+road_hazards_v3a_r2    # superseded base of C; its val/test are byte-identical copies inside road_hazards_v3b_C, its train a subset
+.work/NVIDIA_Studio_621.24_Notebook.exe   # driver installer, already installed on 17 Nov
+*.npy inside the kept datasets          # YOLO image cache (cache=disk), regenerated automatically on the next training
+# Added during the run (same owner request):
+review/v5/**/*.jpg and review/v5/expansion13000   # review views of the AI label-fix track (u4k), whose data was deleted on 13 Nov; decision logs (json/csv/md) kept
+review/std_v4/**/*.jpg                             # review sheets of the rejected v4_clean track (Stage 39c); bad.txt and logs kept

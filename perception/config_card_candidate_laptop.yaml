@@ -1,0 +1,41 @@
+# EXPERIMENTAL laptop-only profile. Does not replace config.yaml.
+# Hazard candidate: card_C_11n_tgt_s0, selected by CARD place-held-out validation
+# among Runs 1/2/3. CARD val AP50: pothole 0.750, speed_bump 0.726.
+# This is below the project's >=0.90-per-class target; not a deployment/safety claim.
+# The hazard model and COCO model remain separate weights; detect_stream.py runs both
+# on each frame and merges namespaced detections. YOLO weights are not flashed to ESP32.
+
+hazard:
+  weights: runs/detect/card_C_11n_tgt_s0/weights/best.pt
+  imgsz: 960
+  conf: 0.25
+  iou: 0.5
+  expect_names: {0: pothole, 1: speed_bump}
+
+coco:
+  weights: yolo11n.pt
+  imgsz: 640
+  conf: 0.35
+  iou: 0.5
+  classes: [person, bicycle, car, motorcycle, bus, truck, dog]
+
+# Preserved unchanged from the existing experimental defaults. These are placeholders
+# until calibration on fresh pod footage; this file is for laptop software integration only.
+fsm:
+  corridor_x: [0.25, 0.75]
+  obstacle_labels: [coco:person, coco:bicycle, coco:car, coco:motorcycle, coco:bus, coco:truck, coco:dog]
+  obstacle_min_conf: 0.40
+  obstacle_warn_bottom: 0.55
+  obstacle_stop_bottom: 0.85
+  obstacle_stop_height: 0.45
+  hazard_labels: [hazard:pothole, hazard:speed_bump]
+  hazard_min_conf: 0.35
+  hazard_warn_bottom: 0.50
+  range_warn_m: 2.0
+  range_stop_m: 0.5
+  escalate_frames: 2
+  release_frames: 10
+  stale_timeout_s: 1.0
+
+stream:
+  warmup_frames: 10

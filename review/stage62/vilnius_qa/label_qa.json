@@ -1,0 +1,79 @@
+{
+ "train": {
+  "images": 6336,
+  "missing_labels": 0,
+  "empty_labels": 3004,
+  "boxes": {
+   "pothole": 2962,
+   "manhole": 2187,
+   "speedbump": 754
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "pothole": 0.0201,
+   "manhole": 0.0536,
+   "speedbump": 0.1788
+  }
+ },
+ "valid": {
+  "images": 1358,
+  "missing_labels": 0,
+  "empty_labels": 620,
+  "boxes": {
+   "pothole": 632,
+   "manhole": 502,
+   "speedbump": 152
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "pothole": 0.0197,
+   "manhole": 0.0543,
+   "speedbump": 0.1684
+  }
+ },
+ "test": {
+  "images": 1357,
+  "missing_labels": 0,
+  "empty_labels": 645,
+  "boxes": {
+   "pothole": 750,
+   "manhole": 434,
+   "speedbump": 147
+  },
+  "problems": {},
+  "median_sqrt_area": {
+   "pothole": 0.0206,
+   "manhole": 0.0549,
+   "speedbump": 0.1752
+  }
+ },
+ "unexpected_files": [],
+ "corrupt_images": [],
+ "image_sizes_top5": [
+  [
+   "3680x2760",
+   5215
+  ],
+  [
+   "768x378",
+   1751
+  ],
+  [
+   "1920x1080",
+   1397
+  ],
+  [
+   "1140x640",
+   382
+  ],
+  [
+   "1280x720",
+   123
+  ]
+ ],
+ "exact_duplicate_images": 0,
+ "near_duplicate_pairs_dhash_le4": {
+  "total": 48069,
+  "crossing_roboflow_splits": 22171
+ }
+}

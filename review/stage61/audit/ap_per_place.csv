@@ -1,0 +1,7 @@
+group,images,pothole_gt,pothole_ap50,speed_bump_gt,speed_bump_ap50
+Germany-Batch2__bibi,683,218,0.534,589,0.596
+Germany-Batch2__korntal,137,0,n/a (no GT),137,0.918
+Germany-Batch2__speedbump,1,0,n/a (no GT),1,0.995
+Italy__avetrana,763,888,0.831,40,0.901
+Italy__carmiano,312,77,0.780,235,0.890
+Italy__monte,239,57,0.407,186,0.892

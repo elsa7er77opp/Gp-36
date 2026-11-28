@@ -1,0 +1,113 @@
+{
+ "reference_hashes": {
+  "eval_hashes": 6406,
+  "base_train_hashes": 12091,
+  "r2_train_hashes": 3035
+ },
+ "card_v4_train_min_box_sqrt_area_px": 11.359,
+ "card_v4_train_boxes_scanned": 15920,
+ "free_gb_before": 132.4,
+ "sb15": {
+  "source_images": 1692,
+  "label_problems": {},
+  "excluded_rumble_strip_images": 687,
+  "boxes_dropped_small_or_degenerate": 0,
+  "images_with_a_dropped_box": 0,
+  "near_duplicate_groups": 495,
+  "largest_group": 88,
+  "eval_hits": [],
+  "groups_removed_for_eval_hits": 0,
+  "images_removed_with_eval_groups": 0,
+  "base_train_duplicates_removed": 0,
+  "r2_train_matches_reported_only": 1005,
+  "alt_greedy_dedup_count_not_used": 625,
+  "images_kept": 495,
+  "images_hazard_free_kept": 0,
+  "boxes_kept": {
+   "pothole": 0,
+   "speed_bump": 547
+  },
+  "bytes": 70186548
+ },
+ "hrp4k": {
+  "source_images": 4086,
+  "label_problems": {},
+  "excluded_rumble_strip_images": 0,
+  "boxes_dropped_small_or_degenerate": 1663,
+  "images_with_a_dropped_box": 989,
+  "near_duplicate_groups": 2986,
+  "largest_group": 906,
+  "eval_hits": [
+   {
+    "image": "data\\incoming_2026-11-23\\hrp4k\\extracted\\HRP4K\\train\\images\\1839.jpg",
+    "match": "d4p10:r2/val:rf8/train/Image00158_jpg.rf.37068cde062b60b4e21e432267da4f6b.jpg"
+   },
+   {
+    "image": "data\\incoming_2026-11-23\\hrp4k\\extracted\\HRP4K\\test\\images\\30538.jpg",
+    "match": "d3p10:r2/val:rf8/train/Image00177_jpg.rf.be359ee8b890b8b8980e5f01189b2099.jpg"
+   }
+  ],
+  "groups_removed_for_eval_hits": 1,
+  "images_removed_with_eval_groups": 906,
+  "base_train_duplicates_removed": 0,
+  "r2_train_matches_reported_only": 0,
+  "alt_greedy_dedup_count_not_used": 3010,
+  "images_kept": 2985,
+  "images_hazard_free_kept": 1521,
+  "boxes_kept": {
+   "pothole": 2239,
+   "speed_bump": 0
+  },
+  "bytes": 440248156
+ },
+ "D1": {
+  "train_dirs": [
+   "data\\road_hazards_card_add\\images\\train",
+   "data\\road_hazards_card_v4\\images\\train",
+   "data\\incoming_2026-11-26\\sb15_clean_958x960\\images\\train"
+  ],
+  "images": 12586,
+  "boxes": {
+   "pothole": 9645,
+   "speed_bump": 7554
+  },
+  "hazard_free_images": 103,
+  "label_problems": {},
+  "duplicate_file_names_across_dirs": 0,
+  "npy_cache_files": 0
+ },
+ "D2_on_D1": {
+  "train_dirs": [
+   "data\\road_hazards_card_add\\images\\train",
+   "data\\road_hazards_card_v4\\images\\train",
+   "data\\incoming_2026-11-26\\sb15_clean_958x960\\images\\train",
+   "data\\incoming_2026-11-26\\hrp4k_clean_958x960\\images\\train"
+  ],
+  "images": 15571,
+  "boxes": {
+   "pothole": 11884,
+   "speed_bump": 7554
+  },
+  "hazard_free_images": 1624,
+  "label_problems": {},
+  "duplicate_file_names_across_dirs": 0,
+  "npy_cache_files": 0
+ },
+ "D2_on_base": {
+  "train_dirs": [
+   "data\\road_hazards_card_add\\images\\train",
+   "data\\road_hazards_card_v4\\images\\train",
+   "data\\incoming_2026-11-26\\hrp4k_clean_958x960\\images\\train"
+  ],
+  "images": 15076,
+  "boxes": {
+   "pothole": 11884,
+   "speed_bump": 7007
+  },
+  "hazard_free_images": 1624,
+  "label_problems": {},
+  "duplicate_file_names_across_dirs": 0,
+  "npy_cache_files": 0
+ },
+ "free_gb_after": 131.5
+}

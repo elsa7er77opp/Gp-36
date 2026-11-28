@@ -1,0 +1,31 @@
+{
+ "LABEL": "SYNTHETIC - NOT EVIDENCE FOR A6",
+ "classes": [
+  "bump",
+  "pothole",
+  "smooth"
+ ],
+ "train_recordings": "0-19 (x3 classes)",
+ "test_recordings": "20-29 (x3 classes)",
+ "window": "100 samples, step 100, nominal 100 Hz",
+ "train_windows": 120,
+ "test_windows": 60,
+ "confusion_rows_true_cols_pred": [
+  [
+   14,
+   0,
+   6
+  ],
+  [
+   0,
+   12,
+   8
+  ],
+  [
+   0,
+   0,
+   20
+  ]
+ ],
+ "accuracy": 0.767
+}

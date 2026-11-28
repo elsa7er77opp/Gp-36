@@ -1,0 +1,3 @@
+run,status_index,esp_t_first_lost_ms,cmd_age_at_first_lost_ms,lower_bound_ms,last_ok_cmd_age_ms,esp_status_gap_before_ms,laptop_rx_gap_before_ms,lost_statuses,lost_duration_esp_ms,recovered,last_cmd_seq_before,last_cmd_seq_after
+esp_link_20261121-204912,3508,435033.2,313,293.0,293,20.0,0.0,93,1840.0,True,2138108778,2138108803
+esp_link_20261121-204912,3910,443116.2,310,290.0,290,20.0,0.2,95,1880.0,True,2138109089,2138109169

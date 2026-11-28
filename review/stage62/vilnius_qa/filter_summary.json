@@ -1,0 +1,17 @@
+{
+ "images": 9051,
+ "by_status": {
+  "kept": 3374,
+  "kept_empty_label": 769,
+  "linked_to_excluded": 135,
+  "hash_hit": 1998,
+  "gopro_family": 3544
+ },
+ "kept_boxes": {
+  "manhole": 2686,
+  "pothole": 77,
+  "speedbump": 840
+ },
+ "kept_groups": 2925,
+ "label_meaning_reviewed": false
+}

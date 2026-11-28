@@ -1,0 +1,16 @@
+1 {'vehicle': 'VW Saveiro', 'samples': 144036, 'minutes': 24.0, 'bump_samples': 3455, 'bad_left': 22155, 'bad_right': 21403, 'speed_median': 6.6189446, 'az_mean': 0.9996054340545596, 'gx_std': 3.3655215992539405}
+2 {'vehicle': 'VW Saveiro', 'samples': 124684, 'minutes': 20.8, 'bump_samples': 2006, 'bad_left': 30677, 'bad_right': 30701, 'speed_median': 6.6921515, 'az_mean': 0.9870105923936261, 'gx_std': 2.994009263316732}
+3 {'vehicle': 'VW Saveiro', 'samples': 105816, 'minutes': 17.6, 'bump_samples': 609, 'bad_left': 8255, 'bad_right': 7526, 'speed_median': 7.145476, 'az_mean': 0.9866413469663486, 'gx_std': 3.051385203946142}
+4 {'vehicle': 'Fiat Bravo', 'samples': 132492, 'minutes': 22.1, 'bump_samples': 3134, 'bad_left': 18910, 'bad_right': 17658, 'speed_median': 7.431891, 'az_mean': 0.999935587785873, 'gx_std': 3.830462214214167}
+5 {'vehicle': 'Fiat Bravo', 'samples': 133877, 'minutes': 22.3, 'bump_samples': 1943, 'bad_left': 47163, 'bad_right': 47780, 'speed_median': 5.2646403, 'az_mean': 0.9880186175506408, 'gx_std': 3.1778205846016108}
+6 {'vehicle': 'Fiat Bravo', 'samples': 96279, 'minutes': 16.0, 'bump_samples': 606, 'bad_left': 4782, 'bad_right': 5646, 'speed_median': 6.575975, 'az_mean': 0.9884385324518683, 'gx_std': 3.2219209471926002}
+7 {'vehicle': 'Fiat Palio', 'samples': 128548, 'minutes': 21.4, 'bump_samples': 2876, 'bad_left': 13950, 'bad_right': 11278, 'speed_median': 7.8825145, 'az_mean': 1.0008636366817998, 'gx_std': 5.665875517363882}
+8 {'vehicle': 'Fiat Palio', 'samples': 123618, 'minutes': 20.6, 'bump_samples': 1837, 'bad_left': 37203, 'bad_right': 34700, 'speed_median': 6.8142, 'az_mean': 0.9837067362689478, 'gx_std': 4.228635641484852}
+9 {'vehicle': 'Fiat Palio', 'samples': 91555, 'minutes': 15.3, 'bump_samples': 643, 'bad_left': 10079, 'bad_right': 6219, 'speed_median': 8.550784, 'az_mean': 0.9858956243696154, 'gx_std': 4.921236299023194}
+A Fiat Bravo 200 gnb_project 0.6951931091969992 0.7169985780775296
+A Fiat Palio 200 hist_gb 0.9856347112283788 0.716962553765708
+A VW Saveiro 200 gnb_project 0.6615550174872209 0.8081293706293706
+B Fiat Bravo 200 hist_gb 0.8759225092250923 0.7881867050807038
+B Fiat Palio 200 random_forest 0.5351913084553613 0.5483922308363135
+B VW Saveiro 200 hist_gb 0.9318381706244503 0.8755199255269895
+DONE

@@ -1,0 +1,12 @@
+# Stage 66 T1/T2 (owner approval 2026-11-26 18:48, review/plan_W10/PROMPT_TRAINING_T1_T2.md). VAL ONLY, no test set.
+# Paths are relative to this configs/ folder (no 'path' key -> Ultralytics uses the YAML folder).
+# D2 when T1 is ACCEPTED = D1 + hrp4k_clean (potholes + hazard-free negatives).
+train:
+  - ../data/road_hazards_card_add/images/train
+  - ../data/road_hazards_card_v4/images/train
+  - ../data/incoming_2026-11-26/sb15_clean_958x960/images/train
+  - ../data/incoming_2026-11-26/hrp4k_clean_958x960/images/train
+val: ../data/road_hazards_card_v4/images/val
+names:
+  0: pothole
+  1: speed_bump

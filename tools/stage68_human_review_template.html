@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pothole review - valfix1</title><style>
+:root{--bg:#f6f6f3;--panel:#fff;--text:#20211f;--muted:#646860;--line:#d7d8d2;--accent:#176b5b;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#171816;--panel:#22241f;--text:#eeeee9;--muted:#aaaea4;--line:#3b3e37;--accent:#62c7ad;--warn:#e0a84a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,sans-serif}
+main{max-width:1280px;margin:auto;padding:14px 16px}header,.bar,.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between}h1{font-size:20px;margin:0}.muted{color:var(--muted)}progress{width:100%;height:8px;margin:10px 0}
+.views{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}figure{margin:0;background:var(--panel);border:1px solid var(--line);padding:6px;min-width:0}
+figcaption{font-size:13px;color:var(--muted);margin-bottom:4px}img{display:block;width:100%;max-height:64vh;object-fit:contain}
+button{font:inherit;min-height:40px;padding:7px 12px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:5px;cursor:pointer}
+button.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}.actions{margin:10px 0}.bar{justify-content:space-between}
+.kind{font-weight:600;color:var(--warn)}kbd{border:1px solid var(--line);border-radius:3px;padding:0 4px;font-size:12px}
+details{margin-top:8px}@media(max-width:760px){.views{grid-template-columns:1fr}}</style></head><body><main>
+<header><h1>Pothole / bump review (valfix1)</h1><div class="muted" id="count"></div></header><progress id="prog"></progress>
+<p>Item <b id="pos"></b>: is the box a <span class="kind" id="kind"></span>?</p>
+<div class="views"><figure><figcaption>Close-up (box in yellow)</figcaption><img id="crop" alt="Close-up of the reviewed box"></figure>
+<figure><figcaption>Full frame</figcaption><img id="ctx" alt="Full road frame with the reviewed box"></figure></div>
+<div class="actions" id="acts"></div>
+<div class="bar"><div><button id="prev">Back (&larr;)</button> <button id="next">Next (&rarr;)</button> <button id="todo">Next undecided (N)</button></div>
+<div><input id="file" type="file" accept=".csv" hidden><button id="imp">Import CSV</button> <button id="exp">Export CSV</button></div></div>
+<p class="muted" id="msg">Decisions are saved in this browser automatically. Export the CSV when you stop and send it to Claude.</p>
+<details><summary>Definition v1 (short)</summary><p><b>Pothole</b>: pavement material is missing and the hole has a visible edge or depth (dark inside, broken rim, lower layer, loose material). Box the hole only.<br>
+<b>Not a pothole</b>: patch or repair with no depth; raveling or surface wear; cracks without a missing piece; manhole covers, grates, paint, stains, shadows.<br>
+<b>Speed bump</b>: a raised hump across the lane. Paint alone is flat, so a painted crossing counts only if you can see it is raised.<br>
+<b>Unsure</b>: the image cannot settle it. Do not guess.</p></details>
+</main><script>
+const ITEMS=__ITEMS__;
+const KEY="gp36_valfix1_human_v1";
+const CH=[["yes","Yes (1)","1"],["no","No (2)","2"],["unsure","Unsure (3)","3"]];
+let d=JSON.parse(localStorage.getItem(KEY)||"{}"),i=0;
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem(KEY,JSON.stringify(d))}
+function show(){const it=ITEMS[i];$("crop").src="img/"+it.id+"_crop.jpg";$("ctx").src="img/"+it.id+"_ctx.jpg";
+$("pos").textContent=(i+1)+" / "+ITEMS.length+" ("+it.id+")";$("kind").textContent=it.kind=="speed_bump"?"raised speed bump":"pothole";
+const n=Object.keys(d).length;$("count").textContent=n+" decided, "+(ITEMS.length-n)+" left";$("prog").max=ITEMS.length;$("prog").value=n;
+$("acts").innerHTML="";for(const [v,l] of CH){const b=document.createElement("button");b.textContent=l;if(d[it.id]==v)b.className="on";b.onclick=()=>pick(v);$("acts").appendChild(b)}}
+function pick(v){d[ITEMS[i].id]=v;save();if(i<ITEMS.length-1)i++;show()}
+function nextTodo(){for(let k=1;k<=ITEMS.length;k++){const j=(i+k)%ITEMS.length;if(!d[ITEMS[j].id]){i=j;show();return}}$("msg").textContent="All items decided. Export the CSV."}
+$("prev").onclick=()=>{if(i>0)i--;show()};$("next").onclick=()=>{if(i<ITEMS.length-1)i++;show()};$("todo").onclick=nextTodo;
+document.addEventListener("keydown",e=>{if(e.key=="ArrowLeft")$("prev").click();else if(e.key=="ArrowRight")$("next").click();
+else if(e.key=="n"||e.key=="N")nextTodo();else{const c=CH.find(x=>x[2]==e.key);if(c)pick(c[0])}});
+$("exp").onclick=()=>{const rows=["hid,verdict"].concat(ITEMS.filter(it=>d[it.id]).map(it=>it.id+","+d[it.id]));
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([rows.join("\n")+"\n"],{type:"text/csv"}));a.download="human_review_decisions.csv";a.click()};
+$("imp").onclick=()=>$("file").click();$("file").onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{let n=0;
+for(const line of t.split(/\r?\n/).slice(1)){const [h,v]=line.split(",");if(h&&["yes","no","unsure"].includes(v)){d[h]=v;n++}}save();$("msg").textContent="Imported "+n+" decisions.";show()})};
+i=ITEMS.findIndex(it=>!d[it.id]);if(i<0)i=0;show();
+</script></body></html>

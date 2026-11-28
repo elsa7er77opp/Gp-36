@@ -1,0 +1,66 @@
+{
+  "source": "runs/demo/val_clip.mp4",
+  "config": "perception/config_card_candidate_laptop.yaml",
+  "device": "cpu",
+  "tracker": "IoUTracker",
+  "tracker_params": {
+    "iou_min": 0.3,
+    "max_age": 5,
+    "min_hits": 1
+  },
+  "frames": 305,
+  "detections": 1198,
+  "seconds": 121.3,
+  "per_label": {
+    "coco:bus": {
+      "tracks": 6,
+      "detections": 7,
+      "single_frame_tracks": 5,
+      "median_len": 1.0,
+      "max_len": 2
+    },
+    "coco:car": {
+      "tracks": 294,
+      "detections": 837,
+      "single_frame_tracks": 163,
+      "median_len": 1.0,
+      "max_len": 180
+    },
+    "coco:motorcycle": {
+      "tracks": 2,
+      "detections": 2,
+      "single_frame_tracks": 2,
+      "median_len": 1.0,
+      "max_len": 1
+    },
+    "coco:person": {
+      "tracks": 16,
+      "detections": 17,
+      "single_frame_tracks": 15,
+      "median_len": 1.0,
+      "max_len": 2
+    },
+    "coco:truck": {
+      "tracks": 18,
+      "detections": 40,
+      "single_frame_tracks": 8,
+      "median_len": 2.0,
+      "max_len": 9
+    },
+    "hazard:pothole": {
+      "tracks": 171,
+      "detections": 188,
+      "single_frame_tracks": 161,
+      "median_len": 1,
+      "max_len": 7
+    },
+    "hazard:speed_bump": {
+      "tracks": 56,
+      "detections": 107,
+      "single_frame_tracks": 38,
+      "median_len": 1.0,
+      "max_len": 12
+    }
+  },
+  "note": "descriptive only; no GT track ids; simulation of the live path on recorded val images, CPU"
+}

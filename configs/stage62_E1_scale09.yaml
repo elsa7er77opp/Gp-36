@@ -1,0 +1,18 @@
+# Stage 62 proposal E1. PREPARED, NOT RUN. Needs Ahmed's approval; he launches bat\run_stage62_E1_scale_visible.bat.
+# Same recipe as runs/detect/card_C_11n_tgt_s0/args.yaml. ONE change: scale 0.5 -> 0.9.
+# Reason: review/stage62/ERROR_ANALYSIS.md (speed_bump GT median sqrt-area: train 0.085, val 0.150).
+task: detect
+mode: train
+model: runs/detect/v3b_C_11n_960_s0_r2/weights/best.pt
+data: data/road_hazards_card_add/data.yaml
+name: card_C_11n_tgt_scale09_s0
+epochs: 35
+patience: 20
+imgsz: 960
+batch: 8
+workers: 2
+cache: disk
+seed: 0
+deterministic: true
+plots: false
+scale: 0.9

@@ -1,0 +1,29 @@
+{
+ "conf": 0.1,
+ "imgsz": 960,
+ "iou": 0.7,
+ "device": "cpu",
+ "images": 763,
+ "models": {
+  "m_base": {
+   "weights": "runs/detect/card_C_11n_tgt_s0/weights/best.pt",
+   "predictions": 1472
+  },
+  "m_e1": {
+   "weights": "runs/detect/card_C_11n_tgt_scale09_s0/weights/best.pt",
+   "predictions": 1455
+  },
+  "m_e2": {
+   "weights": "runs/detect/card_C_11n_tgt_bg_s0/weights/best.pt",
+   "predictions": 1581
+  },
+  "m_t1": {
+   "weights": "runs/detect/card_C_11n_tgt_sb15_s0/weights/best.pt",
+   "predictions": 1654
+  },
+  "m_t2": {
+   "weights": "runs/detect/card_C_11n_tgt_hrp_s0/weights/best.pt",
+   "predictions": 1510
+  }
+ }
+}

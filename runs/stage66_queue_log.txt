@@ -1,0 +1,8 @@
+[Thu 11/26/2026 20:57:47.52] QUEUE START 
+free GB 131.5
+D1 sb15_clean_958x960: 495 images in manifest, size mismatches 0, extra files 0, label problems 0, npy 0, free 131.5 GB -> OK
+{"run": "card_C_11n_tgt_sb15_s0", "rule": "speed_bump >= 0.746 AND pothole >= 0.740 (STATUS, written before launch)", "speed_bump": 0.714, "pothole": 0.737, "accepted": false, "D2_base": "baseline (CARD v4 train + card_add)", "T2_bump_floor": 0.716}
+[Thu 11/26/2026 23:24:53.10] T1 decision code 3 (0 accepted, 3 not accepted) -
+free GB 127.9
+D2 hrp4k_clean_958x960: 2985 images in manifest, size mismatches 0, extra files 0, label problems 0, npy 0, free 127.9 GB -> OK
+[Fri 11/27/2026  2:11:58.96] QUEUE END 

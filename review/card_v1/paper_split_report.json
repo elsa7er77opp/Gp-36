@@ -1,0 +1,16 @@
+{
+ "counts": {
+  "train_1": 6438,
+  "train_images": 10757,
+  "train_0": 7897,
+  "val_0": 2188,
+  "val_images": 3074,
+  "val_1": 1858,
+  "test_0": 1153,
+  "test_images": 1537,
+  "test_1": 909
+ },
+ "n": 15368,
+ "seed": 0,
+ "rule": "random by frame 70/20/10"
+}

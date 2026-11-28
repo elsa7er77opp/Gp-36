@@ -1,0 +1,5 @@
+reference hashes: {'eval_hashes': 6406, 'base_train_hashes': 12091, 'r2_train_hashes': 3035}
+CARD v4 train smallest box sqrt(w*h) = 11.359 px over 15920 boxes (958x960 images)
+sb15: kept 495 images, boxes {1: 547}
+hrp4k: kept 2985 images, boxes {0: 2239}
+BUILD DONE -> review\stage66_t1t2\data_report.json

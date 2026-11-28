@@ -1,0 +1,19 @@
+group,images,pothole_gt,pothole_ap50,speed_bump_gt,speed_bump_ap50
+Germany-Batch2__BiBi1_cam1_contaminated,90,0,n/a (no GT),90,0.261
+Germany-Batch2__BiBi2_cam1_contaminated,72,0,n/a (no GT),72,0.986
+Germany-Batch2__Bibi1,154,0,n/a (no GT),154,0.913
+Germany-Batch2__Korntal1,137,0,n/a (no GT),137,0.918
+Germany-Batch2__bibi_night_3,38,36,0.110,2,0.000
+Germany-Batch2__bibi_night_4,105,182,0.674,0,n/a (no GT)
+Germany-Batch2__bibi_night_6,97,0,n/a (no GT),97,0.995
+Germany-Batch2__bibi_night_7,127,0,n/a (no GT),174,0.038
+Germany-Batch2__speedbump1,1,0,n/a (no GT),1,0.995
+Italy__avetrana_1,428,488,0.795,22,0.866
+Italy__avetrana_3,172,165,0.859,18,0.950
+Italy__avetrana_4_highspeed,163,235,0.888,0,n/a (no GT)
+Italy__carmiano_1,50,0,n/a (no GT),50,0.991
+Italy__carmiano_2,104,40,0.817,64,0.947
+Italy__carmiano_3,51,31,0.807,20,0.394
+Italy__carmiano_5,35,4,0.945,31,0.847
+Italy__carmiano_6,72,2,0.586,70,0.950
+Italy__monte_1,239,57,0.407,186,0.892

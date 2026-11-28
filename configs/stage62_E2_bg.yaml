@@ -1,0 +1,18 @@
+# Stage 62 E2. PREPARED, NOT RUN. Ahmed launches bat\run_stage62_yolo_E1_E2_queue_visible.bat.
+# Same recipe as runs/detect/card_C_11n_tgt_s0/args.yaml. ONE change: 1,200 hazard-free crops from CARD v4 TRAIN added.
+# Reason: review/stage62/ERROR_ANALYSIS.md (pothole background FPs; 0 empty-label images in CARD v4 train).
+task: detect
+mode: train
+model: runs/detect/v3b_C_11n_960_s0_r2/weights/best.pt
+data: data/incoming_2026-11-23/card_train_bg_crops/data.yaml
+name: card_C_11n_tgt_bg_s0
+epochs: 35
+patience: 20
+imgsz: 960
+batch: 8
+workers: 2
+cache: disk
+seed: 0
+deterministic: true
+plots: false
+scale: 0.5

@@ -1,0 +1,12 @@
+# CANDIDATE speed targets for the small lab car - NEW FILE 2026-11-28, NOT read by perception/fsm.py or any config.
+# Owner approval 2026-11-27 22:23 (review/plan_W10/PROMPT_FIRMWARE_BRAKE_PI.md): v_safe 0.45 / v_warn 0.25 m/s as
+# PROVISIONAL L2 values for the small car; re-check after system ID (review/stage64/SYSID_PROCEDURE.md).
+# Source: review/stage64/CONTROL_MODEL_REPORT.md / MORNING_CONTROL.md (SIMULATED, assumed TT motors, latency 0.1-1.0 s).
+# The approved FSM thresholds and configs are unchanged. Using these values on a vehicle needs Ahmed's approval.
+speed_targets_candidate:
+  status: provisional_candidate
+  vehicle: small_lab_car
+  v_safe_mps: 0.45      # FSM SAFE -> hub SPEED target
+  v_warn_mps: 0.25      # FSM WARNING -> hub SPEED target
+  v_stop_mps: 0.0       # FSM STOP -> hub STOP command (active short brake), never SPEED 0
+  hub_command: "C,<seq>,<laptop_ms>,SPEED,<left_mps>,<right_mps>  (hardware/laptop/hub_link.py set_speed)"

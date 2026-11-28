@@ -1,0 +1,27 @@
+# ESP32 compile, arduino-cli (Arduino IDE bundled), core esp32:esp32 3.3.12, FQBN esp32:esp32:esp32, --warnings all
+# Adafruit GFX/SSD1306 are NOT installed: compiled against compile-check STUB headers (display calls only). Not a flashable build.
+
+## TEST_MODE 0 (normal hub)
+Sketch uses 946063 bytes (72%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 51244 bytes (15%) of dynamic memory, leaving 276436 bytes for local variables. Maximum is 327680 bytes.
+exit 0
+
+## TEST_MODE 6 (bench motor test path)
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:27:2: warning: #warning "secrets.h not found - using secrets_example.h placeholders (Wi-Fi will not connect)" [-Wcpp]
+   27 | #warning "secrets.h not found - using secrets_example.h placeholders (Wi-Fi will not connect)"
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:248:13: warning: 'void drawOled()' defined but not used [-Wunused-function]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:231:13: warning: 'void sendStatus()' defined but not used [-Wunused-function]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:210:13: warning: 'void pollCommands()' defined but not used [-Wunused-function]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:180:13: warning: 'void sampleImu()' defined but not used [-Wunused-function]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:164:13: warning: 'void pollUltrasonic()' defined but not used [-Wunused-function]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:159:13: warning: 'void pollLuna()' defined but not used [-Wunused-function]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:123:13: warning: 'void wheelSpeeds(float*)' defined but not used [-Wunused-function]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:60:35: warning: 'lastOledMs' defined but not used [-Wunused-variable]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:60:17: warning: 'lastStatusMs' defined but not used [-Wunused-variable]
+C:\Users\ahmed\Desktop\GP36_AI\hardware\firmware\esp32_devkit_hub\esp32_devkit_hub.ino:51:17: warning: 'lastPiMs' defined but not used [-Wunused-variable]
+Sketch uses 421187 bytes (32%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 33344 bytes (10%) of dynamic memory, leaving 294336 bytes for local variables. Maximum is 327680 bytes.
+exit 0
+
+## host unit test hardware/firmware/tests/test_hub_logic.cpp, xtensa-esp32-elf-g++ 14.2.0 -std=c++17 -Wall -Wextra -Werror -O2 -c (compile only, NOT executed: no host compiler)
+exit 0

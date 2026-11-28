@@ -8,7 +8,7 @@ Checks: class ids, bounds, zero-size boxes, image/label pairing, SHA-256 duplica
   card_build.py build --map 0:1,1:0 [--resize 960] [--step 2]  -> road_hazards_card_v1 + build_report.json (resumable)"""
 import os, sys, csv, re, json, random, hashlib, shutil, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-RAW, OUT = os.path.join(ROOT, 'data_card', 'raw'), os.path.join(ROOT, 'road_hazards_card_v1')
+RAW, OUT = os.path.join(ROOT, 'data', 'card_raw'), os.path.join(ROOT, 'data', 'road_hazards_card_v1')
 IDX, SPL = os.path.join(HERE, 'card_index.csv'), os.path.join(HERE, 'split_groups.csv')
 REPORT = 'build_report.json'
 SUF = re.compile(r'((?<=\d)_2$|_slam\d*$|_lowexposure$|_isabell?[ae]\d*$|_exposure$|_cam1_contaminated$|_s7s$|_highspeed$|_slope$|_sw$|_offroad\d*$|_bumps$|_rock$)')

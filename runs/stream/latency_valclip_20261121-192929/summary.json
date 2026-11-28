@@ -1,0 +1,127 @@
+{
+  "source": "runs\\demo\\val_clip.mp4",
+  "source_fps": 10.0,
+  "frames": 305,
+  "warmup_frames_excluded": 10,
+  "git_commit": "ff255712",
+  "weights": {
+    "hazard": {
+      "path": "runs/detect/card_C_11n_tgt_s0/weights/best.pt",
+      "sha256_16": "1b4e4082b543bf85"
+    },
+    "coco": {
+      "path": "yolo11n.pt",
+      "sha256_16": "0ebbc80d4a7680d1"
+    }
+  },
+  "model_warmup": {
+    "synthetic_frame_wh": [
+      640,
+      480
+    ],
+    "hazard_ms": 11993.639,
+    "coco_ms": 504.528,
+    "wall_ms": 12498.201
+  },
+  "config": {
+    "hazard": {
+      "weights": "runs/detect/card_C_11n_tgt_s0/weights/best.pt",
+      "imgsz": 960,
+      "conf": 0.25,
+      "iou": 0.5,
+      "expect_names": {
+        "0": "pothole",
+        "1": "speed_bump"
+      }
+    },
+    "coco": {
+      "weights": "yolo11n.pt",
+      "imgsz": 640,
+      "conf": 0.35,
+      "iou": 0.5,
+      "classes": [
+        "person",
+        "bicycle",
+        "car",
+        "motorcycle",
+        "bus",
+        "truck",
+        "dog"
+      ]
+    },
+    "fsm": {
+      "corridor_x": [
+        0.25,
+        0.75
+      ],
+      "obstacle_labels": [
+        "coco:person",
+        "coco:bicycle",
+        "coco:car",
+        "coco:motorcycle",
+        "coco:bus",
+        "coco:truck",
+        "coco:dog"
+      ],
+      "obstacle_min_conf": 0.4,
+      "obstacle_warn_bottom": 0.55,
+      "obstacle_stop_bottom": 0.85,
+      "obstacle_stop_height": 0.45,
+      "hazard_labels": [
+        "hazard:pothole",
+        "hazard:speed_bump"
+      ],
+      "hazard_min_conf": 0.35,
+      "hazard_warn_bottom": 0.5,
+      "range_warn_m": 2.0,
+      "range_stop_m": 0.5,
+      "escalate_frames": 2,
+      "release_frames": 10,
+      "stale_timeout_s": 1.0
+    },
+    "stream": {
+      "warmup_frames": 10
+    }
+  },
+  "latency_ms": {
+    "hazard_ms": {
+      "n": 295,
+      "mean": 41.79,
+      "p50": 40.99,
+      "p95": 50.26,
+      "p99": 58.83,
+      "max": 69.57
+    },
+    "coco_ms": {
+      "n": 295,
+      "mean": 44.11,
+      "p50": 42.84,
+      "p95": 54.05,
+      "p99": 60.63,
+      "max": 72.11
+    },
+    "fsm_ms": {
+      "n": 295,
+      "mean": 0.04,
+      "p50": 0.03,
+      "p95": 0.05,
+      "p99": 0.06,
+      "max": 0.19
+    },
+    "total_ms": {
+      "n": 295,
+      "mean": 86.07,
+      "p50": 84.65,
+      "p95": 99.93,
+      "p99": 112.34,
+      "max": 124.89
+    }
+  },
+  "state_frames": {
+    "SAFE": 1,
+    "WARNING": 0,
+    "STOP": 304
+  },
+  "worst_state": "STOP",
+  "note": "Latency measured on this machine for this run only. FSM thresholds are placeholders."
+}

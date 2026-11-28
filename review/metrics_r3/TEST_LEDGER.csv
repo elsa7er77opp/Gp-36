@@ -10,3 +10,4 @@ use_id,date_time,model,benchmark,stage,status,source,note
 7,2026-11-06 14:35,WBF_v3b_C_11n_960_s0_r2+v3a_r1_11n_960_s0,r2_test,Stage 32,VERIFIED,review/metrics_r3/test_r2_final/report.md,"final candidate 2, WBF of top-two singles on r2 val; v1 test preds used only as WBF input, v1-alone not reported"
 8,2026-11-06 14:35,v3b_C_11n_960_s0_r2,bd87,Stage 32,VERIFIED,review/metrics_r3/test_bd87_final/report.md,final candidate 1; scored via external_tests/bd87_eval_view; log runs/v3b_C_11n_960_s0_r2_EXT_bd87_json.txt
 9,2026-11-06 14:35,WBF_v3b_C_11n_960_s0_r2+v3a_r1_11n_960_s0,bd87,Stage 32,VERIFIED,review/metrics_r3/test_bd87_final/report.md,final candidate 2; v1 BD87 preds used only as WBF input (v1 alone = use 3)
+10,2026-11-15 05:15,card_C_11n_paper_s0,card_paper_split_test,Stage 45s,VERIFIED,runs/card_C_11n_paper_s0_PAPERTEST.txt,"paper-protocol random frame split 70/20/10 (seed 0) of CARD v4; owner OK 14 Nov 22:02; used once; all 0.967 pothole 0.944 bump 0.991"

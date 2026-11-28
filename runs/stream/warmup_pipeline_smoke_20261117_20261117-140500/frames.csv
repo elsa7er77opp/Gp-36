@@ -1,0 +1,2 @@
+frame,t_s,hazard_ms,coco_ms,fsm_ms,total_ms,n_hazard,n_coco,state,reasons
+0,0.024,165.04,165.41,0.007,330.49,0,0,SAFE,

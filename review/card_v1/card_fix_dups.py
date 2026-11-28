@@ -11,7 +11,7 @@ import os, sys, csv, re, json, random, shutil, collections
 import numpy as np
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-V1, V2 = os.path.join(ROOT, 'road_hazards_card_v1'), os.path.join(ROOT, 'road_hazards_card_v2')
+V1, V2 = os.path.join(ROOT, 'data', 'road_hazards_card_v1'), os.path.join(ROOT, 'data', 'road_hazards_card_v2')
 LINK = 6
 
 seq_group = {}
