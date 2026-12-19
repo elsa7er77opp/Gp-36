@@ -68,3 +68,39 @@ runs/**/*.mp4
 docs/**/build_*/
 docs/**/old_versions/
 review/stage65/valfix1/human_review/img/
+
+# Added 2026-12-19 (GitHub upload of hardware, desktop_app, docs): never upload
+secrets.h
+**/secrets.h
+.env
+.env.*
+*.key
+*.pem
+venv/
+.venv/
+desktop_app/.venv/
+data/
+weights/
+models/*.pt
+*.pt
+*.onnx
+*.engine
+runs/
+desktop_app/dist*/
+desktop_app/build/
+desktop_app/station_data/
+*.mjpg
+*.mp4
+*.zip
+*.whl
+__pycache__/
+.pytest_cache/
+# bench photos in hardware/bench_tests are uploaded on purpose (Ahmed 2026-12-19)
+!hardware/bench_tests/**/*.jpg
+# files over 50 MB (GitHub limit), kept local only - 2026-12-19
+/hardware/cad_v4/out/components/hc_sr04_L.step
+/hardware/cad_v4/out/components/hc_sr04_R.step
+/hardware/cad_v4/out/gp36_pod_preliminary_assembly.step
+/hardware/cad_v5_1/out/gp36_pod_v5_1_assembly.step
+/hardware/cad_v5_2/out/gp36_pod_v5_2_assembly.step
+/hardware/cad_v5_3/out/gp36_pod_v5_3_assembly.step
