@@ -1,0 +1,87 @@
+pod built 80
+pod interference [] 114
+walls {'guide_A::M6_slot_and_head_pocket_0': {'min_wall_mm': 3.0, 'feature_faces': 9}, 'guide_A::M6_slot_and_head_pocket_1': {'min_wall_mm': 3.0, 'feature_faces': 9}, 'guide_A::M3_lock_and_insert_pilot': {'min_wall_mm': 3.0, 'feature_faces': 4}, 'bridge::saddle_slot_0': {'min_wall_mm': 8.0, 'feature_faces': 4}, 'bridge::saddle_slot_1': {'min_wall_mm': 8.0, 'feature_faces': 4}, 'bridge::guide_bolt_A0': {'min_wall_mm': 3.0, 'feature_faces': 8}, 'bridge::guide_bolt_A1': {'min_wall_mm': 3.0, 'feature_faces': 8}, 'bridge::guide_bolt_A2': {'min_wall_mm': 3.0, 'feature_faces': 8}, 'bridge::guide_bolt_A3': {'min_wall_mm': 3.0, 'feature_faces': 8}, 'bridge::guide_bolt_B0': {'min_wall_mm': 3.5, 'feature_faces': 8}, 'bridge::guide_bolt_B1': {'min_wall_mm': 3.5, 'feature_faces': 8}, 'bridge::guide_bolt_B2': {'min_wall_mm': 3.5, 'feature_faces': 8}, 'bridge::guide_bolt_B3': {'min_wall_mm': 3.5, 'feature_faces': 8}, 'saddle::U_bolt_leg_groove_p': {'min_wall_mm': 4.7, 'feature_faces': 1}, 'saddle::U_bolt_leg_groove_n': {'min_wall_mm': 4.7, 'feature_faces': 1}} 126
+deck_typeA True [] [] [] 154
+bridge_0deg_D20_s60.0 True [] [] [] 186
+bridge_0deg_D20_s99.7 True [] [] [] 218
+bridge_0deg_D20_s139.4 True [] [] [] 250
+bridge_0deg_D35_s60.0 True [] [] [] 281
+bridge_0deg_D35_s99.7 True [] [] [] 312
+bridge_0deg_D35_s139.4 True [] [] [] 345
+bridge_90deg_D20_s60.0 True [] [] [] 377
+bridge_90deg_D20_s99.7 True [] [] [] 408
+bridge_90deg_D20_s139.4 True [] [] [] 441
+bridge_90deg_D35_s60.0 True [] [] [] 473
+bridge_90deg_D35_s99.7 True [] [] [] 505
+bridge_90deg_D35_s139.4 True [] [] [] 537
+bars_0deg_D20_s200.0 True [] [] [] 566
+bars_0deg_D35_s200.0 True [] [] [] 595
+bars_90deg_D20_s200.0 True [] [] [] 625
+bars_90deg_D35_s200.0 True [] [] [] 654
+mass {'pod_R11_known_items_g': 649.7, 'pod_com_mm': [-3.32, -1.33, 37.08], 'pod_printed_parts_100pct_PLA_g': 434.6, 'pod_components_g': 215.1, 'v5_1_pod_known_items_g': 602.0, 'v5_1_pod_com_mm': [9.07, -0.95, 35.87], 'v5_1_source': 'hardware/cad_v5_1/out/v5_1_report.json', 'vehicle_adapter_bridge_printed_100pct_PETG_g': 552.8, 'vehicle_adapter_bridge_printed_est_40pct_infill_g': 395.6, 'vehicle_adapter_bridge_hardware_steel_est_g': 220.6, 'vehicle_adapter_bridge_rubber_pads_est_g': 11.4, 'vehicle_adapter_deck_typeA_guides_100pct_PETG_g': 142.3, 'v5_1_B1_pair_100pct_PLA_g': 390.6, 'note': 'Pod (R11) = pod printed parts at 100 % PLA (1.24 g/cm3) + components at sourced or ASSUMED masses (v5.1 ENV_SRC/COMP_MASS_V5; cells 46 g); excludes OLED, perfboard, capacitors, terminals, fasteners, wiring (as v5.1). Vehicle adapter (bridge case) = bridge + 2 Type A guides + 4 saddles in PETG (1.27 g/cm3 ASSUMED) at 100 % (upper bound) and a rough 40 % infill estimate (3 x 0.4 mm shell); steel hardware = envelope volume x 7.85; pads 1.5 g/cm3 ASSUMED. Not weighed.', 'R11_pod_le_1kg_known_items': True} 715
+C:\Users\ahmed\.venvs\gp36_cad28\Lib\site-packages\cadquery\utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+{
+ "pod_interferences_cm3": [],
+ "min_walls_pass_ge_3mm": true,
+ "bridge_spacing_range_mm": {
+  "min": 60.0,
+  "max": 139.4,
+  "both_orientations": true,
+  "note": "max: outer U-bolt leg at the slot end (slot end centre at +-93.7); min: inner washers of the two saddles 1 mm apart"
+ },
+ "bridge_crossed_slots_solids": 2,
+ "fov_check": {
+  "cones_half_angle_deg": {
+   "camera": 33.0,
+   "tf_luna": 1.0,
+   "hc_sr04_L": 15.0,
+   "hc_sr04_R": 15.0
+  },
+  "vertices_inside": {}
+ },
+ "access_check": {
+  "switch": {
+   "min_mm": 18.8,
+   "to": {
+    "conn": 47.0,
+    "jack": 21.1,
+    "fuse": 53.5,
+    "door_screw_head": 18.8
+   },
+   "info": {
+    "door_top_edge_dz": 6.5,
+    "panel_top_edge_dz": 35.5,
+    "panel_side_edge_dy": 6.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "jack": {
+   "min_mm": 17.9,
+   "to": {
+    "conn": 17.9,
+    "switch": 21.1,
+    "fuse": 21.0,
+    "door_screw_head": 62.2
+   },
+   "info": {
+    "door_top_edge_dz": 36.0,
+    "panel_top_edge_dz": 9.0,
+    "panel_side_edge_dy": 47.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  }
+ },
+ "exports_reopen_valid": {
+  "adapter_plate": true,
+  "power_panel": true,
+  "battery_tray": true,
+  "pb_frame": true,
+  "guide_A_L": true,
+  "bridge": true,
+  "saddle": true
+ },
+ "all_checks_pass": true
+}
+BAD PARTS: {}
+EXIT 0

@@ -1,0 +1,1479 @@
+{
+ "status": "v5.4 = v5.3 + K1 self-tap pilots, K2 switch cutout, K3 fastener map; ASSUMED geometry, not measured, not printed",
+ "cadquery": "2.8.0",
+ "US": {
+  "pitch_default": 9.0,
+  "pitch_min": 0.0,
+  "pitch_max": 15.0,
+  "pitch_step": 3.0,
+  "xp": 18.0,
+  "zp": 11.0,
+  "lock_r": 10.0,
+  "ear_r": 4.0,
+  "ear_y": [
+   8.0,
+   13.0
+  ],
+  "cheek_y": [
+   13.4,
+   16.4
+  ],
+  "cheek_x": [
+   3.0,
+   23.0
+  ],
+  "cheek_top": 14.5,
+  "base_x": [
+   -13.0,
+   23.0
+  ],
+  "base_y": 20.0,
+  "face_x": [
+   16.0,
+   20.0
+  ],
+  "face_z": [
+   15.2,
+   44.0
+  ],
+  "face_y": 26.0,
+  "sensor_tx": 14.2,
+  "half_angles": [
+   15.0,
+   7.5
+  ]
+ },
+ "CAP": {
+  "x0": 50.0,
+  "x1": 106.0,
+  "roof_z": [
+   186.0,
+   188.0
+  ],
+  "y_in": 25.3,
+  "y_out": 27.0,
+  "skirt_z0": 169.0,
+  "screw_y": 12.0,
+  "screw_z": 174.0,
+  "ledge_y": 21.0
+ },
+ "HOOD": {
+  "x0": 10.2,
+  "x_lens": 13.8,
+  "z_lens": 11.25,
+  "r_in": 8.0,
+  "x1": 19.0,
+  "wall": 1.5,
+  "half_angle": 33.0
+ },
+ "COVER": {
+  "xi": [
+   -52.4,
+   22.4
+  ],
+  "yi": 47.4,
+  "wall": 1.5,
+  "z0": 22.0,
+  "roof_z": [
+   46.0,
+   47.5
+  ],
+  "hook_x": [
+   -21.0,
+   -9.0
+  ],
+  "hook_z": [
+   23.4,
+   24.9
+  ],
+  "hook_in": 3.0
+ },
+ "TOWER_LUGS": [
+  [
+   17.0,
+   66.0
+  ],
+  [
+   -17.0,
+   66.0
+  ],
+  [
+   17.0,
+   122.0
+  ],
+  [
+   -17.0,
+   122.0
+  ],
+  [
+   17.0,
+   158.0
+  ],
+  [
+   -17.0,
+   158.0
+  ]
+ ],
+ "PLATE_LUGS": [
+  [
+   -25.0,
+   53.0
+  ],
+  [
+   -25.0,
+   -53.0
+  ],
+  [
+   0.0,
+   53.0
+  ],
+  [
+   0.0,
+   -53.0
+  ]
+ ],
+ "SHELF": {
+  "x1": -64.0,
+  "y": [
+   -43.0,
+   -29.0
+  ],
+  "z": [
+   30.5,
+   33.0
+  ]
+ },
+ "interference_tol_cm3": 0.001,
+ "optional_parts": [
+  "cam_hood",
+  "elec_cover"
+ ],
+ "pod_interferences_cm3": [
+  [
+   "cam_bracket",
+   "COMP_screw_M3x8_cam_pivot_R",
+   0.005
+  ],
+  [
+   "cam_bracket",
+   "COMP_screw_M3x8_cam_lock_R",
+   0.005
+  ],
+  [
+   "cam_bracket",
+   "COMP_screw_M3x8_cam_pivot_L",
+   0.005
+  ],
+  [
+   "cam_bracket",
+   "COMP_screw_M3x8_cam_lock_L",
+   0.005
+  ],
+  [
+   "luna_bracket",
+   "COMP_screw_M3x8_luna_pivot_R",
+   0.005
+  ],
+  [
+   "luna_bracket",
+   "COMP_screw_M3x8_luna_lock_R",
+   0.005
+  ],
+  [
+   "luna_bracket",
+   "COMP_screw_M3x8_luna_pivot_L",
+   0.005
+  ],
+  [
+   "luna_bracket",
+   "COMP_screw_M3x8_luna_lock_L",
+   0.005
+  ],
+  [
+   "power_panel",
+   "COMP_screw_M3x10_door",
+   0.009
+  ],
+  [
+   "us_carrier_L",
+   "COMP_screw_M3x8_uspitch_L_pivot_a",
+   0.006
+  ],
+  [
+   "us_carrier_L",
+   "COMP_screw_M3x8_uspitch_L_lock_a",
+   0.006
+  ],
+  [
+   "us_carrier_L",
+   "COMP_screw_M3x8_uspitch_L_pivot_b",
+   0.006
+  ],
+  [
+   "us_carrier_L",
+   "COMP_screw_M3x8_uspitch_L_lock_b",
+   0.006
+  ],
+  [
+   "us_carrier_R",
+   "COMP_screw_M3x8_uspitch_R_pivot_a",
+   0.006
+  ],
+  [
+   "us_carrier_R",
+   "COMP_screw_M3x8_uspitch_R_lock_a",
+   0.006
+  ],
+  [
+   "us_carrier_R",
+   "COMP_screw_M3x8_uspitch_R_pivot_b",
+   0.006
+  ],
+  [
+   "us_carrier_R",
+   "COMP_screw_M3x8_uspitch_R_lock_b",
+   0.006
+  ]
+ ],
+ "pod_parts": {
+  "adapter_plate": {
+   "volume_cm3": 136.56,
+   "mass_100pct_g": 169.3,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    200.0,
+    120.0,
+    20.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "tower": {
+   "volume_cm3": 96.81,
+   "mass_100pct_g": 120.0,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    67.5,
+    50.0,
+    175.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "cam_bracket": {
+   "volume_cm3": 9.95,
+   "mass_100pct_g": 12.3,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    30.0,
+    41.0,
+    46.9
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "luna_bracket": {
+   "volume_cm3": 12.44,
+   "mass_100pct_g": 15.4,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    23.0,
+    41.0,
+    41.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "imu_plate_L": {
+   "volume_cm3": 2.2,
+   "mass_100pct_g": 2.7,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    30.0,
+    25.0,
+    3.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "imu_plate_R": {
+   "volume_cm3": 2.2,
+   "mass_100pct_g": 2.7,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    30.0,
+    25.0,
+    3.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "power_panel": {
+   "volume_cm3": 29.96,
+   "mass_100pct_g": 37.1,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    46.5,
+    108.0,
+    88.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "battery_door": {
+   "volume_cm3": 7.56,
+   "mass_100pct_g": 9.4,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    8.0,
+    104.0,
+    29.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "battery_tray": {
+   "volume_cm3": 17.24,
+   "mass_100pct_g": 21.4,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    48.7,
+    86.0,
+    24.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "pb_frame": {
+   "volume_cm3": 18.35,
+   "mass_100pct_g": 22.8,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    74.0,
+    94.0,
+    21.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "us_base_L": {
+   "volume_cm3": 6.79,
+   "mass_100pct_g": 8.4,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    45.1,
+    48.0,
+    14.5
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "us_carrier_L": {
+   "volume_cm3": 5.03,
+   "mass_100pct_g": 6.2,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    24.8,
+    52.4,
+    38.5
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "us_base_R": {
+   "volume_cm3": 6.79,
+   "mass_100pct_g": 8.4,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    45.1,
+    48.0,
+    14.5
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "us_carrier_R": {
+   "volume_cm3": 5.03,
+   "mass_100pct_g": 6.2,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    24.8,
+    52.4,
+    38.5
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "tower_cap": {
+   "volume_cm3": 13.02,
+   "mass_100pct_g": 16.1,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    56.0,
+    54.0,
+    19.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "cam_hood": {
+   "volume_cm3": 0.4,
+   "mass_100pct_g": 0.5,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    11.8,
+    25.8,
+    12.4
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "elec_cover": {
+   "volume_cm3": 17.4,
+   "mass_100pct_g": 21.6,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    77.8,
+    97.8,
+    25.5
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  }
+ },
+ "us_pose_sweep_hits_cm3": {
+  "yaw0_pitch0": [],
+  "yaw0_pitch3": [],
+  "yaw0_pitch6": [],
+  "yaw0_pitch9": [],
+  "yaw0_pitch12": [],
+  "yaw0_pitch15": [],
+  "yaw15_pitch0": [],
+  "yaw15_pitch3": [],
+  "yaw15_pitch6": [],
+  "yaw15_pitch9": [],
+  "yaw15_pitch12": [],
+  "yaw15_pitch15": [],
+  "yaw30_pitch0": [],
+  "yaw30_pitch3": [],
+  "yaw30_pitch6": [],
+  "yaw30_pitch9": [],
+  "yaw30_pitch12": [],
+  "yaw30_pitch15": []
+ },
+ "cam_tilt_sweep_hits_cm3": {
+  "-35": [],
+  "-25": [],
+  "-15": [],
+  "-5": [],
+  "5": []
+ },
+ "battery_tray_pull_hits_cm3": [],
+ "ground_table": {
+  "sensor_axis_above_plate_bottom_mm": {
+   "v5.2": 34.0,
+   "v5.3_+9": 35.3,
+   "v5.3_+15": 35.89
+  },
+  "plate_bottom_above_mounting_surface_mm": {
+   "flat_deck": 15.0,
+   "bridge_D20_tube_top": 41.77,
+   "bridge_D35_tube_top": 44.88
+  },
+  "rows": [
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 100,
+    "config": "v5.2_level",
+    "axis_height_mm": 149.0,
+    "ground_hit_m_half15": 0.56,
+    "lower_edge_height_mm_at_500mm_half15": 15.0,
+    "lower_edge_height_mm_at_2000mm_half15": -387.0,
+    "ground_hit_m_half7.5": 1.13,
+    "lower_edge_height_mm_at_500mm_half7.5": 83.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": -114.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 100,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 150.3,
+    "ground_hit_m_half15": 1.43,
+    "lower_edge_height_mm_at_500mm_half15": 98.0,
+    "lower_edge_height_mm_at_2000mm_half15": -60.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 163.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 203.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 100,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 150.9,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 151.0,
+    "lower_edge_height_mm_at_2000mm_half15": 151.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 217.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 414.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 200,
+    "config": "v5.2_level",
+    "axis_height_mm": 249.0,
+    "ground_hit_m_half15": 0.93,
+    "lower_edge_height_mm_at_500mm_half15": 115.0,
+    "lower_edge_height_mm_at_2000mm_half15": -287.0,
+    "ground_hit_m_half7.5": 1.89,
+    "lower_edge_height_mm_at_500mm_half7.5": 183.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": -14.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 200,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 250.3,
+    "ground_hit_m_half15": 2.38,
+    "lower_edge_height_mm_at_500mm_half15": 198.0,
+    "lower_edge_height_mm_at_2000mm_half15": 40.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 263.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 303.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 200,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 250.9,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 251.0,
+    "lower_edge_height_mm_at_2000mm_half15": 251.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 317.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 514.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 300,
+    "config": "v5.2_level",
+    "axis_height_mm": 349.0,
+    "ground_hit_m_half15": 1.3,
+    "lower_edge_height_mm_at_500mm_half15": 215.0,
+    "lower_edge_height_mm_at_2000mm_half15": -187.0,
+    "ground_hit_m_half7.5": 2.65,
+    "lower_edge_height_mm_at_500mm_half7.5": 283.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 86.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 300,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 350.3,
+    "ground_hit_m_half15": 3.33,
+    "lower_edge_height_mm_at_500mm_half15": 298.0,
+    "lower_edge_height_mm_at_2000mm_half15": 140.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 363.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 403.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 300,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 350.9,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 351.0,
+    "lower_edge_height_mm_at_2000mm_half15": 351.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 417.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 614.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 400,
+    "config": "v5.2_level",
+    "axis_height_mm": 449.0,
+    "ground_hit_m_half15": 1.68,
+    "lower_edge_height_mm_at_500mm_half15": 315.0,
+    "lower_edge_height_mm_at_2000mm_half15": -87.0,
+    "ground_hit_m_half7.5": 3.41,
+    "lower_edge_height_mm_at_500mm_half7.5": 383.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 186.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 400,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 450.3,
+    "ground_hit_m_half15": 4.28,
+    "lower_edge_height_mm_at_500mm_half15": 398.0,
+    "lower_edge_height_mm_at_2000mm_half15": 240.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 463.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 503.0
+   },
+   {
+    "mount": "flat_deck",
+    "surface_height_mm": 400,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 450.9,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 451.0,
+    "lower_edge_height_mm_at_2000mm_half15": 451.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 517.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 714.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 100,
+    "config": "v5.2_level",
+    "axis_height_mm": 175.8,
+    "ground_hit_m_half15": 0.66,
+    "lower_edge_height_mm_at_500mm_half15": 42.0,
+    "lower_edge_height_mm_at_2000mm_half15": -360.0,
+    "ground_hit_m_half7.5": 1.34,
+    "lower_edge_height_mm_at_500mm_half7.5": 110.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": -88.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 100,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 177.1,
+    "ground_hit_m_half15": 1.68,
+    "lower_edge_height_mm_at_500mm_half15": 125.0,
+    "lower_edge_height_mm_at_2000mm_half15": -33.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 190.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 229.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 100,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 177.7,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 178.0,
+    "lower_edge_height_mm_at_2000mm_half15": 178.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 243.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 441.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 200,
+    "config": "v5.2_level",
+    "axis_height_mm": 275.8,
+    "ground_hit_m_half15": 1.03,
+    "lower_edge_height_mm_at_500mm_half15": 142.0,
+    "lower_edge_height_mm_at_2000mm_half15": -260.0,
+    "ground_hit_m_half7.5": 2.09,
+    "lower_edge_height_mm_at_500mm_half7.5": 210.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 12.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 200,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 277.1,
+    "ground_hit_m_half15": 2.64,
+    "lower_edge_height_mm_at_500mm_half15": 225.0,
+    "lower_edge_height_mm_at_2000mm_half15": 67.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 290.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 329.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 200,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 277.7,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 278.0,
+    "lower_edge_height_mm_at_2000mm_half15": 278.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 343.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 541.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 300,
+    "config": "v5.2_level",
+    "axis_height_mm": 375.8,
+    "ground_hit_m_half15": 1.4,
+    "lower_edge_height_mm_at_500mm_half15": 242.0,
+    "lower_edge_height_mm_at_2000mm_half15": -160.0,
+    "ground_hit_m_half7.5": 2.85,
+    "lower_edge_height_mm_at_500mm_half7.5": 310.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 112.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 300,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 377.1,
+    "ground_hit_m_half15": 3.59,
+    "lower_edge_height_mm_at_500mm_half15": 325.0,
+    "lower_edge_height_mm_at_2000mm_half15": 167.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 390.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 429.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 300,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 377.7,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 378.0,
+    "lower_edge_height_mm_at_2000mm_half15": 378.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 443.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 641.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 400,
+    "config": "v5.2_level",
+    "axis_height_mm": 475.8,
+    "ground_hit_m_half15": 1.78,
+    "lower_edge_height_mm_at_500mm_half15": 342.0,
+    "lower_edge_height_mm_at_2000mm_half15": -60.0,
+    "ground_hit_m_half7.5": 3.61,
+    "lower_edge_height_mm_at_500mm_half7.5": 410.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 212.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 400,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 477.1,
+    "ground_hit_m_half15": 4.54,
+    "lower_edge_height_mm_at_500mm_half15": 425.0,
+    "lower_edge_height_mm_at_2000mm_half15": 267.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 490.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 529.0
+   },
+   {
+    "mount": "bridge_tube_D20",
+    "surface_height_mm": 400,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 477.7,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 478.0,
+    "lower_edge_height_mm_at_2000mm_half15": 478.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 543.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 741.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 100,
+    "config": "v5.2_level",
+    "axis_height_mm": 178.9,
+    "ground_hit_m_half15": 0.67,
+    "lower_edge_height_mm_at_500mm_half15": 45.0,
+    "lower_edge_height_mm_at_2000mm_half15": -357.0,
+    "ground_hit_m_half7.5": 1.36,
+    "lower_edge_height_mm_at_500mm_half7.5": 113.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": -84.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 100,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 180.2,
+    "ground_hit_m_half15": 1.71,
+    "lower_edge_height_mm_at_500mm_half15": 128.0,
+    "lower_edge_height_mm_at_2000mm_half15": -30.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 193.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 233.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 100,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 180.8,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 181.0,
+    "lower_edge_height_mm_at_2000mm_half15": 181.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 247.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 444.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 200,
+    "config": "v5.2_level",
+    "axis_height_mm": 278.9,
+    "ground_hit_m_half15": 1.04,
+    "lower_edge_height_mm_at_500mm_half15": 145.0,
+    "lower_edge_height_mm_at_2000mm_half15": -257.0,
+    "ground_hit_m_half7.5": 2.12,
+    "lower_edge_height_mm_at_500mm_half7.5": 213.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 16.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 200,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 280.2,
+    "ground_hit_m_half15": 2.67,
+    "lower_edge_height_mm_at_500mm_half15": 228.0,
+    "lower_edge_height_mm_at_2000mm_half15": 70.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 293.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 333.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 200,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 280.8,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 281.0,
+    "lower_edge_height_mm_at_2000mm_half15": 281.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 347.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 544.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 300,
+    "config": "v5.2_level",
+    "axis_height_mm": 378.9,
+    "ground_hit_m_half15": 1.41,
+    "lower_edge_height_mm_at_500mm_half15": 245.0,
+    "lower_edge_height_mm_at_2000mm_half15": -157.0,
+    "ground_hit_m_half7.5": 2.88,
+    "lower_edge_height_mm_at_500mm_half7.5": 313.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 116.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 300,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 380.2,
+    "ground_hit_m_half15": 3.62,
+    "lower_edge_height_mm_at_500mm_half15": 328.0,
+    "lower_edge_height_mm_at_2000mm_half15": 170.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 393.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 433.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 300,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 380.8,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 381.0,
+    "lower_edge_height_mm_at_2000mm_half15": 381.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 447.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 644.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 400,
+    "config": "v5.2_level",
+    "axis_height_mm": 478.9,
+    "ground_hit_m_half15": 1.79,
+    "lower_edge_height_mm_at_500mm_half15": 345.0,
+    "lower_edge_height_mm_at_2000mm_half15": -57.0,
+    "ground_hit_m_half7.5": 3.64,
+    "lower_edge_height_mm_at_500mm_half7.5": 413.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 216.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 400,
+    "config": "v5.3_default_+9",
+    "axis_height_mm": 480.2,
+    "ground_hit_m_half15": 4.57,
+    "lower_edge_height_mm_at_500mm_half15": 428.0,
+    "lower_edge_height_mm_at_2000mm_half15": 270.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 493.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 533.0
+   },
+   {
+    "mount": "bridge_tube_D35",
+    "surface_height_mm": 400,
+    "config": "v5.3_max_+15",
+    "axis_height_mm": 480.8,
+    "ground_hit_m_half15": null,
+    "lower_edge_height_mm_at_500mm_half15": 481.0,
+    "lower_edge_height_mm_at_2000mm_half15": 481.0,
+    "ground_hit_m_half7.5": null,
+    "lower_edge_height_mm_at_500mm_half7.5": 547.0,
+    "lower_edge_height_mm_at_2000mm_half7.5": 744.0
+   }
+  ],
+  "note": "Geometry only (flat ground, level car). None = lower edge level or rising, never meets the ground. 'surface_height' = deck or tube-top height above ground. Half-angle 15 or 7.5 deg: the datasheet 'measuring angle 15 deg' is ambiguous. Real echoes must be tested on the car."
+ },
+ "vehicle_parts": {
+  "guide_A_L": {
+   "volume_cm3": 56.06,
+   "mass_100pct_g": 71.2,
+   "density_g_cm3": 1.27,
+   "bbox_mm": [
+    150.0,
+    54.0,
+    10.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_A_R": {
+   "volume_cm3": 56.06,
+   "mass_100pct_g": 71.2,
+   "density_g_cm3": 1.27,
+   "bbox_mm": [
+    150.0,
+    54.0,
+    10.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "bridge": {
+   "volume_cm3": 244.3,
+   "mass_100pct_g": 310.3,
+   "density_g_cm3": 1.27,
+   "bbox_mm": [
+    214.0,
+    210.0,
+    17.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "saddle": {
+   "volume_cm3": 19.73,
+   "mass_100pct_g": 25.1,
+   "density_g_cm3": 1.27,
+   "bbox_mm": [
+    30.0,
+    48.0,
+    19.5
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  }
+ },
+ "min_walls_mm_measured": {
+  "guide_A::M6_slot_and_head_pocket_0": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 9
+  },
+  "guide_A::M6_slot_and_head_pocket_1": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 9
+  },
+  "guide_A::M3_lock_and_insert_pilot": {
+   "min_wall_mm": 3.3,
+   "feature_faces": 2
+  },
+  "bridge::saddle_slot_0": {
+   "min_wall_mm": 8.0,
+   "feature_faces": 4
+  },
+  "bridge::saddle_slot_1": {
+   "min_wall_mm": 8.0,
+   "feature_faces": 4
+  },
+  "bridge::guide_bolt_A0": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_A1": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_A2": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_A3": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_B0": {
+   "min_wall_mm": 3.5,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_B1": {
+   "min_wall_mm": 3.5,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_B2": {
+   "min_wall_mm": 3.5,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_B3": {
+   "min_wall_mm": 3.5,
+   "feature_faces": 8
+  },
+  "saddle::U_bolt_leg_groove_p": {
+   "min_wall_mm": 4.7,
+   "feature_faces": 1
+  },
+  "saddle::U_bolt_leg_groove_n": {
+   "min_wall_mm": 4.7,
+   "feature_faces": 1
+  }
+ },
+ "min_walls_pass_ge_3mm": true,
+ "bridge_spacing_range_mm": {
+  "min": 60.0,
+  "max": 139.4
+ },
+ "vehicle_cases": {
+  "deck_typeA": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "pass": true
+  },
+  "bridge_0deg_D20_s60.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_0deg_D20_s99.7": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_0deg_D20_s139.4": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_0deg_D35_s60.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_0deg_D35_s99.7": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_0deg_D35_s139.4": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_90deg_D20_s60.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_90deg_D20_s99.7": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_90deg_D20_s139.4": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_90deg_D35_s60.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_90deg_D35_s99.7": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bridge_90deg_D35_s139.4": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bars_0deg_D20_s200.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bars_0deg_D35_s200.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bars_90deg_D20_s200.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  },
+  "bars_90deg_D35_s200.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "all_seated": true,
+   "pass": true
+  }
+ },
+ "fov_check": {
+  "cones_half_angle_deg": {
+   "camera": 33.0,
+   "camera_lens": 33.0,
+   "tf_luna": 1.0,
+   "hc_sr04_L": 15.0,
+   "hc_sr04_R": 15.0
+  },
+  "vertices_inside": {}
+ },
+ "access_check": {
+  "switch": {
+   "min_mm": 18.8,
+   "to": {
+    "conn": 47.0,
+    "jack": 21.1,
+    "fuse": 53.5,
+    "door_screw_head": 18.8
+   },
+   "info": {
+    "door_top_edge_dz": 6.5,
+    "panel_top_edge_dz": 35.5,
+    "panel_side_edge_dy": 6.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "jack": {
+   "min_mm": 17.9,
+   "to": {
+    "conn": 17.9,
+    "switch": 21.1,
+    "fuse": 21.0,
+    "door_screw_head": 62.2
+   },
+   "info": {
+    "door_top_edge_dz": 36.0,
+    "panel_top_edge_dz": 9.0,
+    "panel_side_edge_dy": 47.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  }
+ },
+ "mass_and_com": {
+  "pod_standard_g": 673.8,
+  "pod_standard_com_mm": [
+   -0.92,
+   -1.33,
+   40.53
+  ],
+  "pod_with_options_g": 695.8,
+  "pod_with_options_com_mm": [
+   -1.21,
+   -1.21,
+   40.65
+  ],
+  "optional_parts_100pct_PLA_g": {
+   "cam_hood": 0.5,
+   "elec_cover": 21.6
+  },
+  "tower_cap_100pct_PLA_g": 16.1,
+  "v5_2_pod_g": 649.7,
+  "v5_2_com_mm": [
+   -3.32,
+   -1.33,
+   37.08
+  ],
+  "vehicle_adapter_unchanged_from_v5_2": {
+   "vehicle_adapter_bridge_printed_100pct_PETG_g": 552.8,
+   "vehicle_adapter_bridge_printed_est_40pct_infill_g": 395.6,
+   "vehicle_adapter_bridge_hardware_steel_est_g": 220.6,
+   "vehicle_adapter_bridge_rubber_pads_est_g": 11.4,
+   "vehicle_adapter_deck_typeA_guides_100pct_PETG_g": 142.3
+  },
+  "R11_pod_le_1kg_known_items": true,
+  "note": "Same method and exclusions as v5.2 (printed parts 100 % PLA, sourced/ASSUMED component masses; fasteners, wiring, OLED, perfboard, capacitors, terminals excluded). Not weighed."
+ },
+ "exports_reopen_valid": {
+  "adapter_plate": true,
+  "tower": true,
+  "power_panel": true,
+  "battery_door": true,
+  "battery_tray": true,
+  "pb_frame": true,
+  "tower_cap": true,
+  "cam_hood": true,
+  "elec_cover": true,
+  "us_base": true,
+  "us_carrier": true,
+  "guide_A_L": true,
+  "guide_A_R": true,
+  "bridge": true,
+  "saddle": true
+ },
+ "all_checks_pass": false,
+ "vehicle_case_count": 17,
+ "run_seconds": 880,
+ "v5_4_changes": {
+  "SELF_TAP_D_mm": 2.7,
+  "SWITCH_CUT_mm": [
+   17.2,
+   11.2
+  ],
+  "fasteners": [
+   {
+    "where": "cam bracket pivot + lock (tower flange -> ear)",
+    "qty": 4,
+    "v5_3": "M3x8 + insert",
+    "v5_4": "M3x8 self-tap",
+    "note": "pilot 2.7"
+   },
+   {
+    "where": "LiDAR bracket pivot + lock",
+    "qty": 4,
+    "v5_3": "M3x8 + insert",
+    "v5_4": "M3x8 self-tap",
+    "note": "pilot 2.7"
+   },
+   {
+    "where": "HC-SR04 carrier pitch pivot + lock (2 per side, 2 sensors)",
+    "qty": 8,
+    "v5_3": "M3x8 + insert",
+    "v5_4": "M3x8 self-tap",
+    "note": "pilot 2.7"
+   },
+   {
+    "where": "HC-SR04 base yaw pivot + lock (to plate)",
+    "qty": 4,
+    "v5_3": "M3x12 + nut",
+    "v5_4": "M3x12 + nut",
+    "note": "unchanged"
+   },
+   {
+    "where": "tower foot to plate",
+    "qty": 2,
+    "v5_3": "M3x12 + nut",
+    "v5_4": "M3x12 + nut",
+    "note": "unchanged"
+   },
+   {
+    "where": "tower cap to tower",
+    "qty": 2,
+    "v5_3": "M3x12 + nut",
+    "v5_4": "M3x12 + nut",
+    "note": "unchanged"
+   },
+   {
+    "where": "battery door to panel",
+    "qty": 1,
+    "v5_3": "M3x10 + insert",
+    "v5_4": "M3x12 self-tap",
+    "note": "pilot 2.7 x 9.5"
+   },
+   {
+    "where": "power panel feet to plate",
+    "qty": 4,
+    "v5_3": "M3x10 + nut",
+    "v5_4": "M3x12 + nut",
+    "note": "M3x10 reached only the nut face (0 mm thread in the nut, calculated from v5.2 env: head on foot top z 10, shank 10, nut z -2.4..0); M3x12 gives 2 mm, M3x16 would be better"
+   },
+   {
+    "where": "perfboard frame posts (plate -> post -> perfboard)",
+    "qty": 4,
+    "v5_3": "M3x30 + nut",
+    "v5_4": "M3x30 + nut",
+    "note": "NOT bought"
+   },
+   {
+    "where": "guide_A lock screw (PETG, into the rail)",
+    "qty": 2,
+    "v5_3": "M3 + insert",
+    "v5_4": "M3x8 self-tap",
+    "note": "pilot 2.7"
+   },
+   {
+    "where": "guide_A to deck",
+    "qty": 4,
+    "v5_3": "M6 bolt + nut",
+    "v5_4": "M6 bolt + nut",
+    "note": "NOT bought; length depends on the car deck"
+   },
+   {
+    "where": "battery holder to tray (nut pockets)",
+    "qty": 2,
+    "v5_3": "M3 + nut",
+    "v5_4": "M3x8 + nut",
+    "note": "holder holes ASSUMED"
+   },
+   {
+    "where": "HC-SR04 board to carrier (4 x M2 per sensor)",
+    "qty": 8,
+    "v5_3": "M2",
+    "v5_4": "M2 (or tape / zip tie)",
+    "note": "NOT bought"
+   }
+  ],
+  "fastener_totals": {
+   "M3x8": {
+    "need": 20,
+    "bought": 10,
+    "to_buy": 10
+   },
+   "M3x12": {
+    "need": 13,
+    "bought": 10,
+    "to_buy": 3
+   },
+   "M3 nut": {
+    "need": 18,
+    "bought": 20,
+    "to_buy": 0
+   },
+   "M3x30": {
+    "need": 4,
+    "bought": 0,
+    "to_buy": 4
+   },
+   "M6 bolt": {
+    "need": 4,
+    "bought": 0,
+    "to_buy": 4
+   },
+   "M6 nut": {
+    "need": 4,
+    "bought": 0,
+    "to_buy": 4
+   },
+   "M2 screw": {
+    "need": 8,
+    "bought": 0,
+    "to_buy": 8
+   }
+  }
+ },
+ "check_note": "all_checks_pass is false ONLY because of the 17 overlaps between M3 screw shanks (d 3.0) and the new 2.7 mm self-tap pilots (thread engagement, expected): annulus (3.0^2-2.7^2)*pi/4 = 1.34 mm2 x 4-7 mm = 0.005-0.009 cm3, same as the listed values. No other interference; all pose sweeps, vehicle cases, walls, FOV and access checks pass."
+}

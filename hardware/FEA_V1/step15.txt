@@ -1,0 +1,72 @@
+00:01:13  ################ step15 start, doc tower.SLDPRT
+00:01:19     *Top matrix: 1.00 0.00 0.00 | 0.00 0.00 1.00 | 0.00 -1.00 0.00 
+00:01:19     matrix convention = -1 (1 rows, -1 columns, 0 UNKNOWN)
+00:01:19     tower / LC1_bump_3g / label default: nodes 29159, elements 16350, ElementSize property 9.18609625444419E-03 
+00:01:19     orientation assign 
+00:01:19     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:01:23     screenshot MC_tower_default_01_mesh.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:01:23     solver start
+00:01:28     run ec=0, 4.8 s Object variable or With block variable not set
+00:01:28     RESULT tower LC2_braking_with_cap mesh default (29159 nodes): vonMises max 0.226827353239059 MPa | FOS 142.8 | URES max 2.97119338065386E-02 mm 
+00:01:28     orientation assign 
+00:01:28     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:01:31     screenshot MC_tower_default_02_stress.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:01:31     orientation assign 
+00:01:31     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:01:34     screenshot MC_tower_default_03_displacement.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:01:35     tower saved=True e=0 w=0 
+00:01:35  ################ step15 end
+00:05:16  ################ step15 start, doc tower.SLDPRT
+00:05:19     *Top matrix: 1.00 0.00 0.00 | 0.00 0.00 1.00 | 0.00 -1.00 0.00 
+00:05:19     matrix convention = -1 (1 rows, -1 columns, 0 UNKNOWN)
+00:05:19     tower / LC1_bump_3g / label default: nodes 29159, elements 16350, ElementSize property 9.18609625444419E-03 
+00:05:19     orientation assign 
+00:05:19     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:05:22     screenshot MC_tower_default_01_mesh.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:05:22     items in LC1_bump_3g: Fixed-1; Gravity-1; Force-3; Force-4; 
+00:05:22     cap load MISSING in LC1_bump_3g -> re-adding it (faces by geometry, as step13)
+00:05:22     faces scanned 178 (expect 178), top-face candidates 1 
+00:05:22     cap faces: top area 530.0 mm2 (expect 530), hole A 53.4 mm2, hole B 53.4 mm2 
+00:05:22     cap remote load OK ec=0 
+00:05:22     cap location read back 71.4, 0, 182.8 mm 
+00:05:22     items now: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1; 
+00:05:22     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+00:05:22     gravity (9.81, 0, -9.81) EndEdit=0 
+00:05:22     camera per face (0.1089, 0, -0.1089) N, EndEdit=0 
+00:05:22     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0 
+00:05:22     remote force (0.158, 0.000, -0.158) N, EndEdit=0 
+00:05:22     solver start
+00:05:27     run ec=0, 5.0 s 
+00:05:27     RESULT tower LC2_braking_with_cap mesh default (29159 nodes): vonMises max 0.583819687366486 MPa | FOS 55.5 | URES max 7.53212422132492E-02 mm 
+00:05:28     orientation assign 
+00:05:28     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:05:31     screenshot MC_tower_default_02_stress.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:05:31     orientation assign 
+00:05:31     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:05:34     screenshot MC_tower_default_03_displacement.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:05:35     tower saved=True e=0 w=0 
+00:05:35  ################ step15 end
+00:12:26  ################ step15 start, doc tower.SLDPRT
+00:12:32     *Top matrix: 1.00 0.00 0.00 | 0.00 0.00 1.00 | 0.00 -1.00 0.00 
+00:12:32     matrix convention = -1 (1 rows, -1 columns, 0 UNKNOWN)
+00:12:32     tower / LC1_bump_3g / label 4mm: nodes 46413, elements 26450, ElementSize property 0.004 
+00:12:32     orientation assign 
+00:12:32     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:12:36     screenshot MC_tower_4mm_01_mesh.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:12:36     items in LC1_bump_3g: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1; 
+00:12:36     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+00:12:36     gravity (9.81, 0, -9.81) EndEdit=0 
+00:12:36     camera per face (0.1089, 0, -0.1089) N, EndEdit=0 
+00:12:36     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0 
+00:12:36     remote force (0.158, 0.000, -0.158) N, EndEdit=0 
+00:12:36     solver start
+00:12:44     run ec=0, 8.6 s 
+00:12:45     RESULT tower LC2_braking_with_cap mesh 4mm (46413 nodes): vonMises max 0.603149473667145 MPa | FOS 53.7 | URES max 7.86877647042274E-02 mm 
+00:12:45     orientation assign 
+00:12:45     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:12:48     screenshot MC_tower_4mm_02_stress.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:12:48     orientation assign 
+00:12:48     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+00:12:51     screenshot MC_tower_4mm_03_displacement.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+00:12:52     tower saved=True e=0 w=0 
+00:12:52  ################ step15 end

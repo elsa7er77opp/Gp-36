@@ -1,0 +1,122 @@
+' GP36_capture_parts.catvbs - CATIA V5 macro (VBScript).
+' Takes one picture per part or small group: hides everything, shows only that part/group, fits it, saves a JPG,
+' and at the end shows everything again. READ-ONLY: nothing is saved in the model.
+' Output: hardware\cad_v4\catia_shots\parts\<date_time>_<shot>.jpg
+' Before running: open the STEP (or let the macro open it), press F3 to hide the tree, maximise the CATIA window.
+Option Explicit
+
+Const STEP_PATH = "C:\Users\ahmed\Desktop\GP36_AI\hardware\cad_v4\out\gp36_pod_preliminary_assembly.step"
+Const OUT_DIR = "C:\Users\ahmed\Desktop\GP36_AI\hardware\cad_v4\catia_shots\parts"
+Dim gDoc, gRoot, gViewer, gStamp, gCount
+
+Sub CATMain()
+    Dim fso, k, bg(2), gotBg
+    Set fso = CreateObject("Scripting.FileSystemObject")
+    If Not fso.FolderExists(fso.GetParentFolderName(OUT_DIR)) Then fso.CreateFolder fso.GetParentFolderName(OUT_DIR)
+    If Not fso.FolderExists(OUT_DIR) Then fso.CreateFolder OUT_DIR
+    gStamp = Year(Now) & Right("0" & Month(Now), 2) & Right("0" & Day(Now), 2) & "_" & Right("0" & Hour(Now), 2) & Right("0" & Minute(Now), 2)
+
+    Set gDoc = Nothing
+    For k = 1 To CATIA.Documents.Count
+        If InStr(1, LCase(CATIA.Documents.Item(k).Name), "gp36_pod_preliminary_assembly") > 0 Then Set gDoc = CATIA.Documents.Item(k)
+    Next
+    If gDoc Is Nothing Then Set gDoc = CATIA.Documents.Open(STEP_PATH)   ' 165 MB: can take a few minutes
+    gDoc.Activate
+    Set gRoot = gDoc.Product
+    CATIA.ActiveWindow.WindowState = 0
+    Set gViewer = CATIA.ActiveWindow.ActiveViewer
+    On Error Resume Next
+    gViewer.GetBackgroundColor bg
+    gotBg = (Err.Number = 0)
+    Err.Clear
+    On Error GoTo 0
+    gViewer.PutBackgroundColor Array(1, 1, 1)
+    gCount = 0
+
+    Shot "P1_adapter_plate", Array(-0.8,-1,-1.4), "adapter_plate"
+    Shot "P2_tower", Array(-1,-1,-0.6), "tower"
+    Shot "P3_cam_bracket", Array(-1,-1,-0.6), "cam_bracket"
+    Shot "P4_luna_bracket", Array(-1,-1,-0.6), "luna_bracket"
+    Shot "P5_us_bracket_L", Array(-1,-0.6,-0.6), "us_bracket_L"
+    Shot "P6_imu_plate_L", Array(-1,-1,-1.2), "imu_plate_L"
+    Shot "A1_tower_with_sensors", Array(-1,-1,-0.5), "tower|cam_bracket|luna_bracket|COMP_esp32_cam|COMP_tf_luna|COMP_oled_ssd1306|COMP_screw_M3x8"
+    Shot "A2_tower_back_oled", Array(1,0.7,-0.4), "tower|COMP_oled_ssd1306|cam_bracket|luna_bracket"
+    Shot "A3_us_bracket_with_hcsr04", Array(-1,-0.5,-0.5), "us_bracket_L|COMP_hc_sr04_L|COMP_screw_M3x12_us_L|COMP_nut_M3_us_L"
+    Shot "A4_electronics_bay", Array(-0.7,-0.9,-1.3), "COMP_perfboard|COMP_devkit_headers|COMP_esp32_devkit_v1|COMP_cap_1000uF|COMP_screw_terminal|COMP_standoff|COMP_l298n|COMP_lm2596"
+    Shot "A5_imu_with_gy521", Array(-1,-1,-1), "imu_plate_L|COMP_mpu6050_L|COMP_spacer_6mm_imu_L"
+    Shot "C1_esp32_cam", Array(-1,-0.5,-0.3), "COMP_esp32_cam"
+    Shot "C2_tf_luna", Array(-1,-0.5,-0.3), "COMP_tf_luna"
+    Shot "C3_hc_sr04", Array(-1,-0.4,-0.3), "COMP_hc_sr04_L"
+    Shot "C4_devkit", Array(-0.6,-0.8,-1.2), "COMP_esp32_devkit_v1"
+    Shot "C5_perfboard_headers", Array(-0.6,-0.8,-1.2), "COMP_perfboard|COMP_devkit_headers|COMP_cap_1000uF|COMP_screw_terminal"
+    Shot "C6_l298n", Array(-0.6,-0.8,-1.0), "COMP_l298n"
+    Shot "C7_lm2596", Array(-0.6,-0.8,-1.0), "COMP_lm2596"
+    Shot "C8_gy521", Array(-0.6,-0.8,-1.2), "COMP_mpu6050_L"
+    Shot "C9_oled", Array(-0.6,-0.8,-1.2), "COMP_oled_ssd1306"
+    Shot "F1_fasteners_tower_joint", Array(-1,-1,-0.6), "cam_bracket|COMP_screw_M3x8_cam"
+
+    SetShowAll 0                                 ' show everything again
+    SetView Array(-1, -1, -0.7)
+    If gotBg Then gViewer.PutBackgroundColor bg
+    MsgBox "Saved " & gCount & " part pictures to" & vbCrLf & OUT_DIR, 64, "GP36"
+End Sub
+
+Function NameMatches(p, prefixes)
+    Dim pre, nm, pn, i
+    nm = p.Name: pn = p.PartNumber
+    NameMatches = False
+    pre = Split(prefixes, "|")
+    For i = 0 To UBound(pre)
+        If Left(nm, Len(pre(i))) = pre(i) Or Left(pn, Len(pre(i))) = pre(i) Then NameMatches = True
+    Next
+End Function
+
+Sub SetShowAll(state)                            ' 0 = show, 1 = hide
+    Dim sel, i
+    Set sel = gDoc.Selection
+    sel.Clear
+    For i = 1 To gRoot.Products.Count
+        sel.Add gRoot.Products.Item(i)
+    Next
+    sel.VisProperties.SetShow state
+    sel.Clear
+End Sub
+
+Sub Shot(name, sight, prefixes)
+    Dim sel, i, n
+    SetShowAll 1
+    Set sel = gDoc.Selection
+    sel.Clear
+    n = 0
+    For i = 1 To gRoot.Products.Count
+        If NameMatches(gRoot.Products.Item(i), prefixes) Then sel.Add gRoot.Products.Item(i): n = n + 1
+    Next
+    If n > 0 Then
+        sel.VisProperties.SetShow 0
+        sel.Clear
+        SetView sight
+        gViewer.CaptureToFile 5, OUT_DIR & "\" & gStamp & "_" & name & ".jpg"
+        gCount = gCount + 1
+    Else
+        sel.Clear
+    End If
+End Sub
+
+Sub SetView(s)
+    Dim vp, nn, sx, sy, sz, ux, uy, uz, m
+    Set vp = gViewer.Viewpoint3D
+    nn = Sqr(s(0) ^ 2 + s(1) ^ 2 + s(2) ^ 2)
+    sx = s(0) / nn: sy = s(1) / nn: sz = s(2) / nn
+    If Abs(sz) > 0.99 Then
+        ux = 1: uy = 0: uz = 0
+    Else
+        ux = -sz * sx: uy = -sz * sy: uz = 1 - sz * sz
+        m = Sqr(ux ^ 2 + uy ^ 2 + uz ^ 2): ux = ux / m: uy = uy / m: uz = uz / m
+    End If
+    vp.PutSightDirection Array(sx, sy, sz)
+    vp.PutUpDirection Array(ux, uy, uz)
+    vp.PutOrigin Array(-sx * 1000, -sy * 1000, -sz * 1000)
+    gViewer.Reframe
+    gViewer.Update
+    CATIA.RefreshDisplay = True
+End Sub

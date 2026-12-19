@@ -1,0 +1,572 @@
+{
+ "status": "software check of ASSUMED geometry; not measured, not FEA, not printed, not for manufacture",
+ "cadquery": "2.8.0",
+ "I51": {
+  "battery": {
+   "cx": -29.5,
+   "cy": 0.0,
+   "lx": 41.0,
+   "ly": 77.0,
+   "h": 21.0,
+   "fit": 0.3
+  },
+  "cradle_floor": 2.0,
+  "cradle_wall": 3.0,
+  "cradle_wall_h": 12.0,
+  "cradle_end_x": [
+   -43.0,
+   -15.0
+  ],
+  "perfboard_standoff": 30.0,
+  "lm2596": {
+   "cx": -62.0,
+   "cy": 30.0,
+   "rot": 90.0,
+   "standoff": 5.0
+  },
+  "bms_tray": {
+   "x0": -85.0,
+   "x1": -58.0,
+   "y0": -57.5,
+   "y1": -7.8,
+   "h": 6.0,
+   "wall": 1.5
+  },
+  "panel": {
+   "x0": -97.0,
+   "t": 3.0,
+   "y": 54.0,
+   "z1": 64.0,
+   "base_x1": -85.0,
+   "base_t": 3.0,
+   "screws": [
+    [
+     -91.0,
+     46.0
+    ],
+    [
+     -91.0,
+     -46.0
+    ]
+   ]
+  },
+  "conn": [
+   -36.0,
+   24.0
+  ],
+  "jack": [
+   -1.0,
+   20.0
+  ],
+  "switch": [
+   36.0,
+   20.0
+  ],
+  "fuse": [
+   14.0,
+   52.0
+  ]
+ },
+ "guides": {
+  "len": 150.0,
+  "fw": 10.0,
+  "half_in": 29.0,
+  "half_out": 29.0,
+  "v_apex": -11.2,
+  "v_depth": 13.4,
+  "pad": 1.5,
+  "ubolt_y": 21.0,
+  "ubolt_hole": 6.6,
+  "cb_d": 11.6,
+  "cb_depth": 8.0,
+  "ubolt_dx": 25.0,
+  "bore": 38.2,
+  "z_c": -28.0,
+  "gap": 1.0,
+  "clamp_len": 40.0,
+  "pin_y": 23.0,
+  "pin_dz": -9.0,
+  "pin_r": 5.0,
+  "b2_half_out": 31.0,
+  "bolt_y": 24.0,
+  "bolt_hole": 5.5,
+  "head_cb": 9.5,
+  "head_cb_depth": 6.0,
+  "nut_cb": 9.5,
+  "sleeves": [
+   20,
+   22,
+   25,
+   27,
+   30,
+   32,
+   35
+  ],
+  "sleeve_fit": 0.2,
+  "sleeve_slit": 2.0
+ },
+ "env_sources": {
+  "battery_holder_2x18650": {
+   "size": "77 x 41 x 21",
+   "mass_g": 20.0,
+   "src": "size: project BOM (pod_cad.py ASSUMPTIONS 'battery'); holder mass ASSUMED"
+  },
+  "cell_18650": {
+   "size": "dia 18.4 x 65",
+   "mass_g": 45.0,
+   "src": "Samsung ICR18650-26J spec v2.0: 45.0 g max, 18.4 x 65.0 mm max (copy on e2e.ti.com); rev 2020 says 46 g max -> 46 used in the upper bound"
+  },
+  "bms_2s": {
+   "size": "46.7 x 23 x 3.15",
+   "mass_g": 5.0,
+   "src": "HX-2S-JH20 2S 10A listing (largest common 2S board found; other HX-2S boards 18-41 mm); mass ASSUMED"
+  },
+  "rocker_switch": {
+   "size": "cutout 21.2 x 15.0, bezel 24 x 17 x 8, body depth 20",
+   "mass_g": 5.0,
+   "src": "cutout: LCSC KCD1 guide (secondary source, verify with the bought part); bezel/body/mass ASSUMED"
+  },
+  "fuse_holder_5x20": {
+   "size": "panel hole 12.5, cap dia 16 x 15, body dia 12 x 35",
+   "mass_g": 8.0,
+   "src": "ASSUMED generic 5x20 panel holder (no maker cutout found; Littelfuse 345 drawing not read)"
+  },
+  "dc_jack_5521": {
+   "size": "panel hole 11, nut dia 14 x 3, body dia 11 x 15",
+   "mass_g": 4.0,
+   "src": "ASSUMED (DC-022 class 5.5 x 2.1 jack; no maker cutout found)"
+  },
+  "connector_gx20_12": {
+   "size": "panel hole 20.2, flange/nut dia 26 x 4, body dia 20 x 25",
+   "mass_g": 25.0,
+   "src": "ASSUMED GX20 12-pin receptacle (shell size 20, Elecbee listing; thread 19-20 mm per Renhotec; no cutout drawing found)"
+  },
+  "lm2596": {
+   "size": "43 x 21 x 14",
+   "mass_g": 10.5,
+   "src": "v4 components.py / AZ-Delivery datasheet (checks.json)"
+  }
+ },
+ "interference_tol_cm3": 0.001,
+ "pod_interferences_cm3": [],
+ "pod_parts": {
+  "adapter_plate": {
+   "volume_cm3": 135.44,
+   "pla_100pct_g": 167.9,
+   "bbox_mm": [
+    200.0,
+    120.0,
+    15.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "tower": {
+   "volume_cm3": 95.82,
+   "pla_100pct_g": 118.8,
+   "bbox_mm": [
+    67.5,
+    50.0,
+    175.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "cam_bracket": {
+   "volume_cm3": 9.81,
+   "pla_100pct_g": 12.2,
+   "bbox_mm": [
+    30.0,
+    41.0,
+    46.9
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "luna_bracket": {
+   "volume_cm3": 12.3,
+   "pla_100pct_g": 15.3,
+   "bbox_mm": [
+    23.0,
+    41.0,
+    41.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "us_bracket_L": {
+   "volume_cm3": 10.44,
+   "pla_100pct_g": 12.9,
+   "bbox_mm": [
+    37.0,
+    51.3,
+    44.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "imu_plate_L": {
+   "volume_cm3": 2.2,
+   "pla_100pct_g": 2.7,
+   "bbox_mm": [
+    30.0,
+    25.0,
+    3.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "us_bracket_R": {
+   "volume_cm3": 10.44,
+   "pla_100pct_g": 12.9,
+   "bbox_mm": [
+    37.0,
+    51.3,
+    44.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "imu_plate_R": {
+   "volume_cm3": 2.2,
+   "pla_100pct_g": 2.7,
+   "bbox_mm": [
+    30.0,
+    25.0,
+    3.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "battery_cradle": {
+   "volume_cm3": 9.52,
+   "pla_100pct_g": 11.8,
+   "bbox_mm": [
+    44.8,
+    90.6,
+    14.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "bms_tray": {
+   "volume_cm3": 2.88,
+   "pla_100pct_g": 3.6,
+   "bbox_mm": [
+    27.0,
+    49.7,
+    6.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "power_panel": {
+   "volume_cm3": 20.95,
+   "pla_100pct_g": 26.0,
+   "bbox_mm": [
+    12.0,
+    108.0,
+    60.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  }
+ },
+ "guide_cases": {
+  "B1_D20": {
+   "interferences_cm3": [],
+   "tube_centre_z_mm": -30.34,
+   "contact_below_apex_mm": 7.07,
+   "v_depth_mm": 13.4,
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B2_D20": {
+   "interferences_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B1_D35": {
+   "interferences_cm3": [],
+   "tube_centre_z_mm": -40.95,
+   "contact_below_apex_mm": 12.37,
+   "v_depth_mm": 13.4,
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B2_D35": {
+   "interferences_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  }
+ },
+ "guide_parts": {
+  "guide_B1_L": {
+   "volume_cm3": 157.51,
+   "pla_100pct_g": 195.3,
+   "bbox_mm": [
+    150.0,
+    58.0,
+    24.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B1_R": {
+   "volume_cm3": 157.51,
+   "pla_100pct_g": 195.3,
+   "bbox_mm": [
+    150.0,
+    58.0,
+    24.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B2_upper_L": {
+   "volume_cm3": 89.92,
+   "pla_100pct_g": 111.5,
+   "bbox_mm": [
+    150.0,
+    60.0,
+    42.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B2_cap_L": {
+   "volume_cm3": 21.94,
+   "pla_100pct_g": 27.2,
+   "bbox_mm": [
+    40.0,
+    60.0,
+    21.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B2_upper_R": {
+   "volume_cm3": 89.92,
+   "pla_100pct_g": 111.5,
+   "bbox_mm": [
+    150.0,
+    60.0,
+    42.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B2_cap_R": {
+   "volume_cm3": 21.94,
+   "pla_100pct_g": 27.2,
+   "bbox_mm": [
+    40.0,
+    60.0,
+    21.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "sleeve_20": {
+   "volume_cm3": 32.3,
+   "pla_100pct_g": 40.1,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 9.0
+  },
+  "sleeve_22": {
+   "volume_cm3": 29.72,
+   "pla_100pct_g": 36.9,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 8.0
+  },
+  "sleeve_25": {
+   "volume_cm3": 25.37,
+   "pla_100pct_g": 31.5,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 6.5
+  },
+  "sleeve_27": {
+   "volume_cm3": 22.16,
+   "pla_100pct_g": 27.5,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 5.5
+  },
+  "sleeve_30": {
+   "volume_cm3": 16.87,
+   "pla_100pct_g": 20.9,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 4.0
+  },
+  "sleeve_32": {
+   "volume_cm3": 13.03,
+   "pla_100pct_g": 16.2,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 3.0
+  },
+  "sleeve_35": {
+   "volume_cm3": 6.8,
+   "pla_100pct_g": 8.4,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 1.5
+  }
+ },
+ "guides_below_plate": {
+  "guide_B1_L": -5.0,
+  "guide_B1_R": -5.0,
+  "guide_B2_upper_L": -5.0,
+  "guide_B2_cap_L": -33.5,
+  "guide_B2_upper_R": -5.0,
+  "guide_B2_cap_R": -33.5
+ },
+ "guide_inner_gap_mm": 2.0,
+ "min_walls_mm": {
+  "B1_ubolt_hole_to_outer_face": 4.7,
+  "B1_counterbore_to_side_face": 2.2,
+  "B1_ubolt_hole_to_pad_recess_at_bottom": 2.18,
+  "B1_groove_floor_to_pad_recess_apex": 2.78,
+  "B2_bore_to_groove_floor": 2.6,
+  "B2_bolt_hole_to_bore": 2.15,
+  "B2_head_pocket_to_outer_face": 2.25,
+  "B2_pin_hole_to_bore": 2.85,
+  "B2_pin_knuckle_wall": 2.25,
+  "B2_knuckle_edge_to_inner_face_info_only": 1.0,
+  "sleeve_wall_at_35": 1.5
+ },
+ "fov_check": {
+  "cones_half_angle_deg": {
+   "camera": 33.0,
+   "tf_luna": 1.0,
+   "hc_sr04_L": 15.0,
+   "hc_sr04_R": 15.0
+  },
+  "vertices_inside": {}
+ },
+ "access_check": {
+  "switch": {
+   "min_mm": 15.6,
+   "to": {
+    "conn": 47.0,
+    "jack": 18.0,
+    "fuse": 15.6,
+    "panel_top_edge_z": 35.5,
+    "panel_side_edge_y": 6.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "jack": {
+   "min_mm": 15.0,
+   "to": {
+    "conn": 15.0,
+    "switch": 18.0,
+    "fuse": 17.0,
+    "panel_top_edge_z": 37.0,
+    "panel_side_edge_y": 46.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "note": "Distances on the rear face between protruding outlines (circles taken as their square boxes). Panel edges are open space (nothing behind the pod's rear edge), listed for information."
+ },
+ "mass_and_com": {
+  "before_v5_known_items_g": 432.1,
+  "before_com_mm": [
+   30.98,
+   -1.18,
+   42.35
+  ],
+  "after_v5_1_known_items_g": 602.0,
+  "after_com_mm": [
+   9.07,
+   -0.95,
+   35.87
+  ],
+  "com_height_change_mm": -6.48,
+  "guide_pair_mass_100pct_g": {
+   "B1": 390.6,
+   "B2_without_sleeves": 277.4
+  },
+  "note": "Upper bound: printed parts at 100 % PLA infill (1.24 g/cm3); components at sourced or ASSUMED masses (ENV_SRC, COMP_MASS_V5); cells at 46 g (2020 spec max). Excluded (not sourced): OLED, perfboard, capacitors, terminals, fasteners, wiring, U-bolts. CoM: each item uniform density over its envelope. Not weighed.",
+  "R11_pod_le_1kg_known_items": true
+ },
+ "exports_reopen_valid": {
+  "adapter_plate": true,
+  "power_panel": true,
+  "guide_B1_L": true,
+  "guide_B2_upper_L": true,
+  "guide_B2_cap_L": true
+ },
+ "all_checks_pass": true
+}

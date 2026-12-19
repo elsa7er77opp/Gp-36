@@ -1,0 +1,114 @@
+pod interference [] 149
+us sweep {} 493
+cam tilt {'-35': [], '-25': [], '-15': [], '-5': [], '5': []} 495
+deck_typeA True 511
+bridge_0deg_D20_s60.0 True 526
+bridge_0deg_D20_s99.7 True 540
+bridge_0deg_D20_s139.4 True 555
+bridge_0deg_D35_s60.0 True 569
+bridge_0deg_D35_s99.7 True 583
+bridge_0deg_D35_s139.4 True 598
+bridge_90deg_D20_s60.0 True 612
+bridge_90deg_D20_s99.7 True 627
+bridge_90deg_D20_s139.4 True 641
+bridge_90deg_D35_s60.0 True 656
+bridge_90deg_D35_s99.7 True 671
+bridge_90deg_D35_s139.4 True 685
+bars_0deg_D20_s200.0 True 698
+bars_0deg_D35_s200.0 True 712
+bars_90deg_D20_s200.0 True 725
+bars_90deg_D35_s200.0 True 739
+fov {}
+C:\Users\ahmed\.venvs\gp36_cad28\Lib\site-packages\cadquery\utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+{
+ "battery_tray_pull_hits_cm3": [],
+ "min_walls_pass_ge_3mm": true,
+ "access_check": {
+  "switch": {
+   "min_mm": 18.8,
+   "to": {
+    "conn": 47.0,
+    "jack": 21.1,
+    "fuse": 53.5,
+    "door_screw_head": 18.8
+   },
+   "info": {
+    "door_top_edge_dz": 6.5,
+    "panel_top_edge_dz": 35.5,
+    "panel_side_edge_dy": 6.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "jack": {
+   "min_mm": 17.9,
+   "to": {
+    "conn": 17.9,
+    "switch": 21.1,
+    "fuse": 21.0,
+    "door_screw_head": 62.2
+   },
+   "info": {
+    "door_top_edge_dz": 36.0,
+    "panel_top_edge_dz": 9.0,
+    "panel_side_edge_dy": 47.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  }
+ },
+ "mass_and_com": {
+  "pod_standard_g": 672.6,
+  "pod_standard_com_mm": [
+   -0.94,
+   -1.36,
+   40.49
+  ],
+  "pod_with_options_g": 694.7,
+  "pod_with_options_com_mm": [
+   -1.23,
+   -1.24,
+   40.62
+  ],
+  "optional_parts_100pct_PLA_g": {
+   "cam_hood": 0.5,
+   "elec_cover": 21.6
+  },
+  "tower_cap_100pct_PLA_g": 16.1,
+  "v5_2_pod_g": 649.7,
+  "v5_2_com_mm": [
+   -3.32,
+   -1.33,
+   37.08
+  ],
+  "vehicle_adapter_unchanged_from_v5_2": {
+   "vehicle_adapter_bridge_printed_100pct_PETG_g": 552.8,
+   "vehicle_adapter_bridge_printed_est_40pct_infill_g": 395.6,
+   "vehicle_adapter_bridge_hardware_steel_est_g": 220.6,
+   "vehicle_adapter_bridge_rubber_pads_est_g": 11.4,
+   "vehicle_adapter_deck_typeA_guides_100pct_PETG_g": 142.3
+  },
+  "R11_pod_le_1kg_known_items": true,
+  "note": "Same method and exclusions as v5.2 (printed parts 100 % PLA, sourced/ASSUMED component masses; fasteners, wiring, OLED, perfboard, capacitors, terminals excluded). Not weighed."
+ },
+ "exports_reopen_valid": {
+  "adapter_plate": true,
+  "tower": true,
+  "power_panel": true,
+  "battery_door": true,
+  "battery_tray": true,
+  "pb_frame": true,
+  "tower_cap": true,
+  "cam_hood": true,
+  "elec_cover": true,
+  "us_base": true,
+  "us_carrier": true,
+  "guide_A_L": true,
+  "guide_A_R": true,
+  "bridge": true,
+  "saddle": true
+ },
+ "vehicle_case_count": 17,
+ "all_checks_pass": true
+}
+BAD PARTS: {}
+EXIT 0

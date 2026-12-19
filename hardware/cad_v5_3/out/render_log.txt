@@ -1,0 +1,15 @@
+labelled_v5_3_front.png
+labelled_v5_3_rear.png
+labelled_v5_3_hcsr04_bracket.png
+labelled_v5_3_battery_tray_out.png
+exploded_v5_3_a_flat_deck.png
+exploded_v5_3_b_tubes_0deg.png
+exploded_v5_3_b_tubes_90deg.png
+side_dims_v5_3.png
+rear_dims_v5_3.png
+preview_v5_3_bridge_0deg_D35_s60.png
+preview_v5_3_bridge_0deg_D20_s139.png
+preview_v5_3_bridge_90deg_D35_s139.png
+bar_drawing_v5_3.png
+ok
+EXIT 0

@@ -1,0 +1,10 @@
+front
+rear
+top
+power_area
+guide_B1_tube20
+guide_B2_tube20
+guide_B1_tube35
+guide_B2_tube35
+ok
+EXIT 0

@@ -1,0 +1,1691 @@
+{
+ "status": "software check of ASSUMED geometry; not measured, not FEA, not printed, not for manufacture (PRELIMINARY)",
+ "cadquery": "2.8.0",
+ "P52": {
+  "panel": {
+   "x0": -100.0,
+   "t": 3.0,
+   "y": 54.0,
+   "z1": 92.0,
+   "open_y": 43.6,
+   "open_z1": 30.0,
+   "foot_x1": -53.5,
+   "foot_y": [
+    43.3,
+    53.0
+   ],
+   "foot_z1": 10.0,
+   "lip_y0": 41.3,
+   "lip_z": [
+    7.6,
+    9.6
+   ],
+   "foot_screws": [
+    [
+     -85.0,
+     48.3
+    ],
+    [
+     -65.0,
+     48.3
+    ],
+    [
+     -85.0,
+     -48.3
+    ],
+    [
+     -65.0,
+     -48.3
+    ]
+   ],
+   "door_screw": [
+    49.0,
+    18.0
+   ],
+   "door_pin": [
+    -49.0,
+    18.0
+   ],
+   "boss_r": 5.0
+  },
+  "conn": [
+   -36.0,
+   48.0
+  ],
+  "switch": [
+   36.0,
+   48.0
+  ],
+  "jack": [
+   0.0,
+   76.0
+  ],
+  "fuse": [
+   -36.0,
+   77.0
+  ],
+  "door": {
+   "x0": -103.0,
+   "y": 52.0,
+   "z1": 33.0
+  },
+  "tray": {
+   "x0": -99.7,
+   "x1": -53.0,
+   "x_tongue": -51.0,
+   "y_floor": 43.0,
+   "y_wall": [
+    38.8,
+    40.8
+   ],
+   "floor_t": 3.2,
+   "wall_h": 10.0,
+   "rear_z1": 28.0,
+   "tongue_y": 35.0,
+   "screw_y": 20.0
+  },
+  "holder": {
+   "x0": -94.3,
+   "x1": -53.3,
+   "y": 38.5,
+   "h": 21.0
+  },
+  "frame": {
+   "posts": [
+    [
+     -47.0,
+     -42.0
+    ],
+    [
+     -47.0,
+     42.0
+    ],
+    [
+     17.0,
+     -42.0
+    ],
+    [
+     17.0,
+     42.0
+    ]
+   ],
+   "post_r": 5.0,
+   "post_top": 25.0,
+   "floor": [
+    -50.0,
+    19.7,
+    -45.0,
+    45.0
+   ],
+   "floor_t": 2.0,
+   "front_flat_x": 19.7,
+   "front_flat_z": 7.5,
+   "pass_r": 8.0
+  },
+  "lm2596": {
+   "cx": -22.0,
+   "cy": 24.5,
+   "boss_h": 2.5
+  },
+  "bms": {
+   "tray": [
+    -45.0,
+    5.0,
+    -36.0,
+    -9.6
+   ],
+   "wall": 1.5,
+   "h": 4.0
+  }
+ },
+ "GA": {
+  "len": 150.0,
+  "fw": 10.0,
+  "h": 10.0,
+  "half_in": 25.0,
+  "half_out": 29.0,
+  "bolt_off": 19.0,
+  "slot_l": 18.0,
+  "slot_w": 6.6,
+  "pocket_w": 13.0,
+  "pocket_l": 24.0,
+  "pocket_d": 4.0,
+  "lock_x": 25.0,
+  "lock_z": -5.0,
+  "lock_d": 3.4,
+  "insert_d": 4.0,
+  "insert_depth": 6.0,
+  "slot_x_off": 15.0,
+  "bot_pocket_y": [
+   13.5,
+   25.5,
+   13.5,
+   21.5
+  ],
+  "bot_pocket_x": [
+   [
+    -20.0,
+    18.0
+   ],
+   [
+    32.0,
+    70.0
+   ]
+  ],
+  "bot_pocket_top": -5.5
+ },
+ "BR": {
+  "x0": -82.0,
+  "x1": 132.0,
+  "y": 105.0,
+  "top": -15.0,
+  "bot": -32.0,
+  "band_top": -24.0,
+  "band_x": [
+   -50.0,
+   100.0
+  ],
+  "slot_x": [
+   -66.0,
+   116.0
+  ],
+  "slot_w": 6.6,
+  "slot_end": 97.0,
+  "skin": 3.0,
+  "rim": 6.0,
+  "ribs_x": [
+   25.0
+  ],
+  "ribs_y": [
+   0.0,
+   30.0,
+   -30.0
+  ],
+  "rib_w": 4.0,
+  "rib_bot": -27.0,
+  "window_y": [
+   79.0,
+   99.0
+  ],
+  "boss_r": 9.5,
+  "boss_z0": -25.0,
+  "bolt_d": 6.6,
+  "hex_af": 10.4,
+  "hex_depth": 6.5,
+  "pose_centre": [
+   25.0,
+   0.0
+  ],
+  "fillet": 8.0
+ },
+ "SD": {
+  "L": 30.0,
+  "half_w": 24.0,
+  "H": 19.5,
+  "cut_apex": -3.5,
+  "pad": 1.5,
+  "groove_r": 3.3,
+  "leg_y": 24.0,
+  "leg_r": 3.0
+ },
+ "BAR": {
+  "w": 30.0,
+  "t": 5.0,
+  "edge": 9.0,
+  "x0_c": -35.0,
+  "x1_c": 85.0,
+  "guide_bolt_shift": -5.7,
+  "leg_shift": 6.0,
+  "y90_c": 55.0,
+  "y90_guide": 49.0,
+  "y90_leg": 61.0,
+  "clamp_w": 20.0,
+  "clamp_t": 5.0,
+  "clamp_len": 60.0
+ },
+ "src": {
+  "u_bolt_M6_square": "ASSUMED square-bend M6 U-bolt, leg centres 48 mm, flat bottom (inner width 42 mm); same envelope = 2 x M6 bolts + 5 mm steel bottom bar. Not sourced, buy to fit.",
+  "washer_M6": "DIN 433-like M6 washer OD 11, 1.6 thick (ASSUMED)",
+  "nut_M6": "ISO 4032 M6 nut AF 10, 5.2 thick (ASSUMED standard size)",
+  "guide_bolt_M6": "M6 low-head bolt, head D10 x 4 (ICD: head height <= 4 mm), ASSUMED",
+  "rubber_pad": "1.5 mm rubber strip in the V (density 1.5 g/cm3 ASSUMED)",
+  "battery_holder_screws": "2 x M3 through the holder bottom (holder holes ASSUMED 40 mm apart on its centre line - check the bought holder; backup: 15 mm hook-and-loop strap)",
+  "flat_bar": "6061 aluminium flat bar 30 x 5, length per car (ASSUMED stock size)",
+  "petg_density": "1.27 g/cm3 ASSUMED typical"
+ },
+ "env_sources_v5_1": {
+  "battery_holder_2x18650": {
+   "size": "77 x 41 x 21",
+   "mass_g": 20.0,
+   "src": "size: project BOM (pod_cad.py ASSUMPTIONS 'battery'); holder mass ASSUMED"
+  },
+  "cell_18650": {
+   "size": "dia 18.4 x 65",
+   "mass_g": 45.0,
+   "src": "Samsung ICR18650-26J spec v2.0: 45.0 g max, 18.4 x 65.0 mm max (copy on e2e.ti.com); rev 2020 says 46 g max -> 46 used in the upper bound"
+  },
+  "bms_2s": {
+   "size": "46.7 x 23 x 3.15",
+   "mass_g": 5.0,
+   "src": "HX-2S-JH20 2S 10A listing (largest common 2S board found; other HX-2S boards 18-41 mm); mass ASSUMED"
+  },
+  "rocker_switch": {
+   "size": "cutout 21.2 x 15.0, bezel 24 x 17 x 8, body depth 20",
+   "mass_g": 5.0,
+   "src": "cutout: LCSC KCD1 guide (secondary source, verify with the bought part); bezel/body/mass ASSUMED"
+  },
+  "fuse_holder_5x20": {
+   "size": "panel hole 12.5, cap dia 16 x 15, body dia 12 x 35",
+   "mass_g": 8.0,
+   "src": "ASSUMED generic 5x20 panel holder (no maker cutout found; Littelfuse 345 drawing not read)"
+  },
+  "dc_jack_5521": {
+   "size": "panel hole 11, nut dia 14 x 3, body dia 11 x 15",
+   "mass_g": 4.0,
+   "src": "ASSUMED (DC-022 class 5.5 x 2.1 jack; no maker cutout found)"
+  },
+  "connector_gx20_12": {
+   "size": "panel hole 20.2, flange/nut dia 26 x 4, body dia 20 x 25",
+   "mass_g": 25.0,
+   "src": "ASSUMED GX20 12-pin receptacle (shell size 20, Elecbee listing; thread 19-20 mm per Renhotec; no cutout drawing found)"
+  },
+  "lm2596": {
+   "size": "43 x 21 x 14",
+   "mass_g": 10.5,
+   "src": "v4 components.py / AZ-Delivery datasheet (checks.json)"
+  }
+ },
+ "interference_tol_cm3": 0.001,
+ "pod_interferences_cm3": [],
+ "pod_parts": {
+  "adapter_plate": {
+   "volume_cm3": 135.66,
+   "mass_100pct_g": 168.2,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    200.0,
+    120.0,
+    15.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "tower": {
+   "volume_cm3": 95.82,
+   "mass_100pct_g": 118.8,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    67.5,
+    50.0,
+    175.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "cam_bracket": {
+   "volume_cm3": 9.81,
+   "mass_100pct_g": 12.2,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    30.0,
+    41.0,
+    46.9
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "luna_bracket": {
+   "volume_cm3": 12.3,
+   "mass_100pct_g": 15.3,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    23.0,
+    41.0,
+    41.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "us_bracket_L": {
+   "volume_cm3": 10.44,
+   "mass_100pct_g": 12.9,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    37.0,
+    51.3,
+    44.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "imu_plate_L": {
+   "volume_cm3": 2.2,
+   "mass_100pct_g": 2.7,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    30.0,
+    25.0,
+    3.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "us_bracket_R": {
+   "volume_cm3": 10.44,
+   "mass_100pct_g": 12.9,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    37.0,
+    51.3,
+    44.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "imu_plate_R": {
+   "volume_cm3": 2.2,
+   "mass_100pct_g": 2.7,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    30.0,
+    25.0,
+    3.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "power_panel": {
+   "volume_cm3": 28.44,
+   "mass_100pct_g": 35.3,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    46.5,
+    108.0,
+    88.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "battery_door": {
+   "volume_cm3": 7.56,
+   "mass_100pct_g": 9.4,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    8.0,
+    104.0,
+    29.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "battery_tray": {
+   "volume_cm3": 17.24,
+   "mass_100pct_g": 21.4,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    48.7,
+    86.0,
+    24.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "pb_frame": {
+   "volume_cm3": 18.35,
+   "mass_100pct_g": 22.8,
+   "density_g_cm3": 1.24,
+   "bbox_mm": [
+    74.0,
+    94.0,
+    21.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  }
+ },
+ "vehicle_parts": {
+  "guide_A_L": {
+   "volume_cm3": 56.04,
+   "mass_100pct_g": 71.2,
+   "density_g_cm3": 1.27,
+   "bbox_mm": [
+    150.0,
+    54.0,
+    10.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "est_40pct_infill_g": 52.0
+  },
+  "guide_A_R": {
+   "volume_cm3": 56.04,
+   "mass_100pct_g": 71.2,
+   "density_g_cm3": 1.27,
+   "bbox_mm": [
+    150.0,
+    54.0,
+    10.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "est_40pct_infill_g": 52.0
+  },
+  "bridge": {
+   "volume_cm3": 244.3,
+   "mass_100pct_g": 310.3,
+   "density_g_cm3": 1.27,
+   "bbox_mm": [
+    214.0,
+    210.0,
+    17.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "est_40pct_infill_g": 230.0
+  },
+  "saddle": {
+   "volume_cm3": 19.73,
+   "mass_100pct_g": 25.1,
+   "density_g_cm3": 1.27,
+   "bbox_mm": [
+    30.0,
+    48.0,
+    19.5
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "est_40pct_infill_g": 15.4
+  }
+ },
+ "bridge_crossed_slots_solids": 2,
+ "bridge_spacing_range_mm": {
+  "min": 60.0,
+  "max": 139.4,
+  "both_orientations": true,
+  "note": "max: outer U-bolt leg at the slot end (slot end centre at +-93.7); min: inner washers of the two saddles 1 mm apart"
+ },
+ "min_walls_mm_measured": {
+  "guide_A::M6_slot_and_head_pocket_0": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 9
+  },
+  "guide_A::M6_slot_and_head_pocket_1": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 9
+  },
+  "guide_A::M3_lock_and_insert_pilot": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 4
+  },
+  "bridge::saddle_slot_0": {
+   "min_wall_mm": 8.0,
+   "feature_faces": 4
+  },
+  "bridge::saddle_slot_1": {
+   "min_wall_mm": 8.0,
+   "feature_faces": 4
+  },
+  "bridge::guide_bolt_A0": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_A1": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_A2": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_A3": {
+   "min_wall_mm": 3.0,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_B0": {
+   "min_wall_mm": 3.5,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_B1": {
+   "min_wall_mm": 3.5,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_B2": {
+   "min_wall_mm": 3.5,
+   "feature_faces": 8
+  },
+  "bridge::guide_bolt_B3": {
+   "min_wall_mm": 3.5,
+   "feature_faces": 8
+  },
+  "saddle::U_bolt_leg_groove_p": {
+   "min_wall_mm": 4.7,
+   "feature_faces": 1
+  },
+  "saddle::U_bolt_leg_groove_n": {
+   "min_wall_mm": 4.7,
+   "feature_faces": 1
+  }
+ },
+ "min_walls_pass_ge_3mm": true,
+ "min_walls_mm_formula": {
+  "guide_A_head_pocket_to_outer_face": 3.5,
+  "guide_A_head_pocket_to_groove_flank_perpendicular": 3.37,
+  "guide_A_insert_pilot_to_top_face": 3.0,
+  "guide_A_insert_pilot_to_bottom_face": 3.0,
+  "bridge_hex_pocket_to_boss_face": 3.5,
+  "bridge_hex_pocket_ceiling_to_top": 3.5,
+  "bridge_slot_to_band_edge": 12.7,
+  "bridge_slot_end_to_edge": 8.0,
+  "saddle_groove_to_V_face_perpendicular": 3.32,
+  "saddle_floor_above_V": 3.5,
+  "bar_hole_edge_distance": 5.7
+ },
+ "rail_vs_groove_cm3": {
+  "1": 0.0,
+  "-1": 0.0
+ },
+ "guides_below_plate_zmax": -5.0,
+ "vehicle_cases": {
+  "deck_typeA": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "pass": true
+  },
+  "bridge_0deg_D20_s60.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -41.77,
+   "camera_pivot_above_tube_top_mm": 201.8,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_0deg_D20_s99.7": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -41.77,
+   "camera_pivot_above_tube_top_mm": 201.8,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_0deg_D20_s139.4": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -41.77,
+   "camera_pivot_above_tube_top_mm": 201.8,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_0deg_D35_s60.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -44.88,
+   "camera_pivot_above_tube_top_mm": 204.9,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_0deg_D35_s99.7": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -44.88,
+   "camera_pivot_above_tube_top_mm": 204.9,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_0deg_D35_s139.4": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -44.88,
+   "camera_pivot_above_tube_top_mm": 204.9,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_90deg_D20_s60.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -41.77,
+   "camera_pivot_above_tube_top_mm": 201.8,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_90deg_D20_s99.7": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -41.77,
+   "camera_pivot_above_tube_top_mm": 201.8,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_90deg_D20_s139.4": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -41.77,
+   "camera_pivot_above_tube_top_mm": 201.8,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_90deg_D35_s60.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -44.88,
+   "camera_pivot_above_tube_top_mm": 204.9,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_90deg_D35_s99.7": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -44.88,
+   "camera_pivot_above_tube_top_mm": 204.9,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bridge_90deg_D35_s139.4": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -44.88,
+   "camera_pivot_above_tube_top_mm": 204.9,
+   "vehicle_items_zmax_outside_guides": -14.2,
+   "pass": true
+  },
+  "bars_0deg_D20_s200.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -29.77,
+   "camera_pivot_above_tube_top_mm": 189.8,
+   "vehicle_items_zmax_outside_guides": -15.0,
+   "pass": true
+  },
+  "bars_0deg_D35_s200.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -32.88,
+   "camera_pivot_above_tube_top_mm": 192.9,
+   "vehicle_items_zmax_outside_guides": -15.0,
+   "pass": true
+  },
+  "bars_90deg_D20_s200.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -29.77,
+   "camera_pivot_above_tube_top_mm": 189.8,
+   "vehicle_items_zmax_outside_guides": -15.0,
+   "pass": true
+  },
+  "bars_90deg_D35_s200.0": {
+   "vehicle_internal_hits_cm3": [],
+   "vehicle_vs_pod_hits_cm3": [],
+   "slide_in_sweep_hits_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   },
+   "seat": {
+    "saddle_00": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_01": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_10": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    },
+    "saddle_11": {
+     "tube_to_pad_mm": [
+      0.01,
+      0.01
+     ],
+     "saddle_top_to_carrier_mm": 0.0,
+     "clamp_to_tube_mm": 0.06,
+     "seated": true
+    }
+   },
+   "all_seated": true,
+   "tube_top_z_mm": -32.88,
+   "camera_pivot_above_tube_top_mm": 192.9,
+   "vehicle_items_zmax_outside_guides": -15.0,
+   "pass": true
+  }
+ },
+ "bar_layouts_example_s200": {
+  "0deg": [
+   {
+    "axis": "Y",
+    "c": -35.0,
+    "from": -133.0,
+    "to": 133.0,
+    "L": 266.0,
+    "leg_line": -29.0,
+    "holes": [
+     [
+      "M6_tapped_guide",
+      -40.7,
+      49.0
+     ],
+     [
+      "M6_tapped_guide",
+      -40.7,
+      -49.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      -29.0,
+      124.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      -29.0,
+      76.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      -29.0,
+      -76.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      -29.0,
+      -124.0
+     ]
+    ]
+   },
+   {
+    "axis": "Y",
+    "c": 85.0,
+    "from": -133.0,
+    "to": 133.0,
+    "L": 266.0,
+    "leg_line": 91.0,
+    "holes": [
+     [
+      "M6_tapped_guide",
+      79.3,
+      49.0
+     ],
+     [
+      "M6_tapped_guide",
+      79.3,
+      -49.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      91.0,
+      124.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      91.0,
+      76.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      91.0,
+      -76.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      91.0,
+      -124.0
+     ]
+    ]
+   }
+  ],
+  "90deg": [
+   {
+    "axis": "X",
+    "c": 55.0,
+    "from": -108.0,
+    "to": 158.0,
+    "L": 266.0,
+    "leg_line": 61.0,
+    "holes": [
+     [
+      "M6_tapped_guide",
+      -35.0,
+      49.0
+     ],
+     [
+      "M6_tapped_guide",
+      85.0,
+      49.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      -51.0,
+      61.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      -99.0,
+      61.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      149.0,
+      61.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      101.0,
+      61.0
+     ]
+    ]
+   },
+   {
+    "axis": "X",
+    "c": -55.0,
+    "from": -108.0,
+    "to": 158.0,
+    "L": 266.0,
+    "leg_line": -61.0,
+    "holes": [
+     [
+      "M6_tapped_guide",
+      -35.0,
+      -49.0
+     ],
+     [
+      "M6_tapped_guide",
+      85.0,
+      -49.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      -51.0,
+      -61.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      -99.0,
+      -61.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      149.0,
+      -61.0
+     ],
+     [
+      "M6_countersunk_saddle",
+      101.0,
+      -61.0
+     ]
+    ]
+   }
+  ]
+ },
+ "fov_check": {
+  "cones_half_angle_deg": {
+   "camera": 33.0,
+   "tf_luna": 1.0,
+   "hc_sr04_L": 15.0,
+   "hc_sr04_R": 15.0
+  },
+  "vertices_inside": {}
+ },
+ "access_check": {
+  "switch": {
+   "min_mm": 18.8,
+   "to": {
+    "conn": 47.0,
+    "jack": 21.1,
+    "fuse": 53.5,
+    "door_screw_head": 18.8
+   },
+   "info": {
+    "door_top_edge_dz": 6.5,
+    "panel_top_edge_dz": 35.5,
+    "panel_side_edge_dy": 6.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "jack": {
+   "min_mm": 17.9,
+   "to": {
+    "conn": 17.9,
+    "switch": 21.1,
+    "fuse": 21.0,
+    "door_screw_head": 62.2
+   },
+   "info": {
+    "door_top_edge_dz": 36.0,
+    "panel_top_edge_dz": 9.0,
+    "panel_side_edge_dy": 47.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  }
+ },
+ "mass_and_com": {
+  "pod_R11_known_items_g": 649.7,
+  "pod_com_mm": [
+   -3.32,
+   -1.33,
+   37.08
+  ],
+  "pod_printed_parts_100pct_PLA_g": 434.6,
+  "pod_components_g": 215.1,
+  "v5_1_pod_known_items_g": 602.0,
+  "v5_1_pod_com_mm": [
+   9.07,
+   -0.95,
+   35.87
+  ],
+  "v5_1_source": "hardware/cad_v5_1/out/v5_1_report.json",
+  "vehicle_adapter_bridge_printed_100pct_PETG_g": 552.8,
+  "vehicle_adapter_bridge_printed_est_40pct_infill_g": 395.6,
+  "vehicle_adapter_bridge_hardware_steel_est_g": 220.6,
+  "vehicle_adapter_bridge_rubber_pads_est_g": 11.4,
+  "vehicle_adapter_deck_typeA_guides_100pct_PETG_g": 142.3,
+  "v5_1_B1_pair_100pct_PLA_g": 390.6,
+  "note": "Pod (R11) = pod printed parts at 100 % PLA (1.24 g/cm3) + components at sourced or ASSUMED masses (v5.1 ENV_SRC/COMP_MASS_V5; cells 46 g); excludes OLED, perfboard, capacitors, terminals, fasteners, wiring (as v5.1). Vehicle adapter (bridge case) = bridge + 2 Type A guides + 4 saddles in PETG (1.27 g/cm3 ASSUMED) at 100 % (upper bound) and a rough 40 % infill estimate (3 x 0.4 mm shell); steel hardware = envelope volume x 7.85; pads 1.5 g/cm3 ASSUMED. Not weighed.",
+  "R11_pod_le_1kg_known_items": true
+ },
+ "exports_reopen_valid": {
+  "adapter_plate": true,
+  "power_panel": true,
+  "battery_tray": true,
+  "pb_frame": true,
+  "guide_A_L": true,
+  "bridge": true,
+  "saddle": true
+ },
+ "all_checks_pass": true,
+ "run_seconds": 782
+}

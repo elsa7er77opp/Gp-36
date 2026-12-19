@@ -1,0 +1,384 @@
+2026-12-07 23:31:06  probe: SW revision 33.1.2
+2026-12-07 23:31:24     open tower.SLDPRT: title tower.SLDPRT e=0 w=0
+2026-12-07 23:31:24     study LC1_bump_3g: nodes 29159 elements 16350 size 0.009186096254444187
+2026-12-07 23:31:24     items: Fixed-1; Gravity-1; Force-3; Force-4
+2026-12-07 23:31:56     meshinfo tower.SLDPRT/LC1_bump_3g: Unit=0 MesherType=2 MeshType=0 Quality=1 ElementSize=0.009186096254444187 Tolerance=0.0008419035515 MaxElementSize=0.009186096254444187 MinElementSize=0.0008419035515 MinElementsInCircle=8 GrowthRatio=1.4 MeshState=1 NodeCount=29159 ElementCount=16350 AutomaticTransition=False JacobianPoints=16
+2026-12-07 23:31:56     default max/min (unit 0): 9.18609625444419 / 1.8372192508888379
+2026-12-07 23:31:57     default size/tol (unit 0): 4.593048127222095 / 0.22965240636110473
+2026-12-07 23:31:57     default max/min (unit 2): 0.009186096254444187 / 0.0018372192508888377
+2026-12-07 23:31:57     default size/tol (unit 2): 0.004593048127222094 / 0.0002296524063611047
+2026-12-07 23:32:56  watch start 2.1 mesh tower 2mm: timeout 900 s, cmd mesh.py tower.SLDPRT LC1_bump_3g 2
+2026-12-07 23:32:57  mesh tower.SLDPRT/LC1_bump_3g: before nodes 29159; default max/min 9.1861/1.8372 mm; set blended curvature max 2.0000 min 0.4000 mm, 8 el/circle, growth 1.4, high quality
+2026-12-07 23:33:06     CreateMesh ec=0, 8.2 s: nodes 182255 elements 114090 MaxElementSize 0.002 MinElementSize 0.0004 MesherType 2 failed=False
+2026-12-07 23:33:07  watch end 2.1 mesh tower 2mm: rc=0, 10 s
+2026-12-07 23:33:45  watch start 2.1 solve tower 2mm: timeout 1800 s, cmd run_case.py tower 2mm
+2026-12-07 23:33:46  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label 2mm
+2026-12-07 23:33:46     tower / LC1_bump_3g / label 2mm: nodes 182255, elements 114090, ElementSize 0.002, MaxElementSize 0.002, MinElementSize 0.0004, MesherType 2
+2026-12-07 23:33:47     items: Fixed-1; Gravity-1; Force-3; Force-4
+2026-12-07 23:33:47     cap load MISSING -> re-adding by geometry (step13 logic)
+2026-12-07 23:33:49  watch end 2.1 solve tower 2mm: rc=1, 4 s
+2026-12-07 23:34:04  watch start 2.1 solve tower 2mm: timeout 1800 s, cmd run_case.py tower 2mm
+2026-12-07 23:34:04  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label 2mm
+2026-12-07 23:34:05     tower / LC1_bump_3g / label 2mm: nodes 182255, elements 114090, ElementSize 0.002, MaxElementSize 0.002, MinElementSize 0.0004, MesherType 2
+2026-12-07 23:34:05     items: Fixed-1; Gravity-1; Force-3; Force-4
+2026-12-07 23:34:06     cap load MISSING -> re-adding by geometry (step13 logic)
+2026-12-07 23:34:21     faces scanned 178 (expect 178), top candidates 1; top 530.0 mm2, hole A 53.4, hole B 53.4
+2026-12-07 23:36:03  watch end 2.1 solve tower 2mm: rc=1, 120 s
+2026-12-07 23:36:11  probe: SW revision 33.1.2
+2026-12-07 23:36:13     open tower.SLDPRT: title tower.SLDPRT e=0 w=128
+2026-12-07 23:36:14     study LC1_bump_3g: nodes 182255 elements 114090 size 0.002
+2026-12-07 23:36:14     items: Fixed-1; Gravity-1; Force-3; Force-4
+2026-12-07 23:36:28  watch start 2.1 solve tower 2mm: timeout 1800 s, cmd run_case.py tower 2mm
+2026-12-07 23:36:29  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label 2mm
+2026-12-07 23:36:29     tower / LC1_bump_3g / label 2mm: nodes 182255, elements 114090, ElementSize 0.002, MaxElementSize 0.002, MinElementSize 0.0004, MesherType 2
+2026-12-07 23:36:30     items: Fixed-1; Gravity-1; Force-3; Force-4
+2026-12-07 23:36:31     cap load MISSING -> re-adding by geometry (step13 logic)
+2026-12-07 23:36:45     faces scanned 178 (expect 178), top candidates 1; top 530.0 mm2, hole A 53.4, hole B 53.4
+2026-12-07 23:36:47     cap remote load OK ec=0
+2026-12-07 23:36:47     cap location read back 71.4, 0.0, 182.8 mm
+2026-12-07 23:36:48     items now: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:36:49     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:36:49     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:36:49     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:36:50     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:36:50     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:36:52     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:36:52     mesh_shot err SldWorks.Application.GetMathUtility
+2026-12-07 23:36:52     solver start
+2026-12-07 23:36:53  watch end 2.1 solve tower 2mm: rc=1, 24 s
+2026-12-07 23:37:14  watch start 2.1 solve tower 2mm: timeout 1800 s, cmd run_case.py tower 2mm
+2026-12-07 23:37:14  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label 2mm
+2026-12-07 23:37:14     tower / LC1_bump_3g / label 2mm: nodes 182255, elements 114090, ElementSize 0.002, MaxElementSize 0.002, MinElementSize 0.0004, MesherType 2
+2026-12-07 23:37:15     items: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:37:16     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:37:16     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:37:16     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:37:16     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:37:16     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:37:18     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:37:18     mesh_shot err (-2147220995, 'Object is not connected to server', None, None)
+2026-12-07 23:37:18     solver start
+2026-12-07 23:37:20  watch end 2.1 solve tower 2mm: rc=1, 6 s
+2026-12-07 23:37:30  watch start 2.1 solve tower 2mm: timeout 1800 s, cmd run_case.py tower 2mm
+2026-12-07 23:37:30  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label 2mm
+2026-12-07 23:37:31     tower / LC1_bump_3g / label 2mm: nodes 182255, elements 114090, ElementSize 0.002, MaxElementSize 0.002, MinElementSize 0.0004, MesherType 2
+2026-12-07 23:37:31     items: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:37:32     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:37:32     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:37:32     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:37:32     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:37:32     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:37:35     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:37:35     mesh_shot err (-2147220995, 'Object is not connected to server', None, None)
+2026-12-07 23:37:36  watch end 2.1 solve tower 2mm: rc=1, 6 s
+2026-12-07 23:37:59  watch start 2.1 solve tower 2mm: timeout 1800 s, cmd run_case.py tower 2mm
+2026-12-07 23:38:01  watch end 2.1 solve tower 2mm: rc=1, 2 s
+2026-12-07 23:38:07  watch start 2.1 solve tower 2mm: timeout 1800 s, cmd run_case.py tower 2mm
+2026-12-07 23:38:07  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label 2mm
+2026-12-07 23:38:08     tower / LC1_bump_3g / label 2mm: nodes 182255, elements 114090, ElementSize 0.002, MaxElementSize 0.002, MinElementSize 0.0004, MesherType 2
+2026-12-07 23:38:08     items: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:38:10     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:38:10     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:38:10     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:38:10     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:38:10     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:38:12     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:38:12     mesh_shot err (-2147352573, 'Member not found.', None, None)
+2026-12-07 23:38:13     before solve: doc tower.SLDPRT, study LC1_bump_3g, items Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:38:13     solver start
+2026-12-07 23:38:31     run ec=0, 18.8 s
+2026-12-07 23:38:33     RESULT tower LC2_braking_with_cap mesh 2mm (182255 nodes): vonMises max 0.73030686378479 MPa | FOS 44.4 | URES max 0.08056160807609558 mm (ec 0,0)
+2026-12-07 23:38:36     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:38:36     plot_shot err (-2147352573, 'Member not found.', None, None)
+2026-12-07 23:38:39     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:38:39     plot_shot err (-2147352573, 'Member not found.', None, None)
+2026-12-07 23:38:40     tower saved=True e=0 w=0
+2026-12-07 23:38:40     SUMMARY|tower|2mm|182255|114090|0.73030686378479|0.08056160807609558|OK
+2026-12-07 23:38:42  watch end 2.1 solve tower 2mm: rc=0, 35 s
+2026-12-07 23:39:25  watch start 2.1 re-mesh tower 2mm (pictures): timeout 900 s, cmd mesh.py tower.SLDPRT LC1_bump_3g 2 MC_tower_2mm_01_mesh
+2026-12-07 23:39:26  mesh tower.SLDPRT/LC1_bump_3g: before nodes 182255; default max/min 9.1861/1.8372 mm; set blended curvature max 2.0000 min 0.4000 mm, 8 el/circle, growth 1.4, high quality
+2026-12-07 23:39:35     CreateMesh ec=0, 8.5 s: nodes 182255 elements 114090 MaxElementSize 0.002 MinElementSize 0.0004 MesherType 2 failed=False
+2026-12-07 23:39:36     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:39:37     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:39:41     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_2mm_01_mesh.png
+2026-12-07 23:39:42  watch end 2.1 re-mesh tower 2mm (pictures): rc=0, 17 s
+2026-12-07 23:39:42  watch start 2.1 reproduce tower 2mm (pictures): timeout 1800 s, cmd run_case.py tower 2mm --nocsv
+2026-12-07 23:39:43  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label 2mm
+2026-12-07 23:39:43     tower / LC1_bump_3g / label 2mm: nodes 182255, elements 114090, ElementSize 0.002, MaxElementSize 0.002, MinElementSize 0.0004, MesherType 2
+2026-12-07 23:39:44     items: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:39:45     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:39:45     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:39:45     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:39:45     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:39:45     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:39:46     before solve: doc tower.SLDPRT, study LC1_bump_3g, items Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:39:46     solver start
+2026-12-07 23:40:04     run ec=0, 18.0 s
+2026-12-07 23:40:05     RESULT tower LC2_braking_with_cap mesh 2mm (182255 nodes): vonMises max 0.73030686378479 MPa | FOS 44.4 | URES max 0.08056160807609558 mm (ec 0,0)
+2026-12-07 23:40:05     (--nocsv: reproduction run, no CSV row)
+2026-12-07 23:40:08     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:40:09     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:40:09     dialog seen: '' text='Title | Description | Button1 | Button2 | Hyperlink Text 1 | Hyperlink Text 2' buttons=[]
+2026-12-07 23:40:13     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_2mm_02_stress.png
+2026-12-07 23:40:15     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:40:16     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:40:20     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_2mm_03_displacement.png
+2026-12-07 23:40:21     tower saved=True e=0 w=0
+2026-12-07 23:40:21     SUMMARY|tower|2mm|182255|114090|0.73030686378479|0.08056160807609558|OK
+2026-12-07 23:40:21  watch end 2.1 reproduce tower 2mm (pictures): rc=0, 39 s
+2026-12-07 23:41:59  watch start 2.2 mesh tower 1.5mm: timeout 900 s, cmd mesh.py tower.SLDPRT LC1_bump_3g 1.5
+2026-12-07 23:42:00  mesh tower.SLDPRT/LC1_bump_3g: before nodes 182255; default max/min 9.1861/1.8372 mm; set blended curvature max 1.5000 min 0.3000 mm, 8 el/circle, growth 1.4, high quality
+2026-12-07 23:42:12     CreateMesh ec=0, 12.7 s: nodes 372230 elements 240633 MaxElementSize 0.0015 MinElementSize 0.0003 MesherType 2 failed=False
+2026-12-07 23:42:13  watch end 2.2 mesh tower 1.5mm: rc=0, 14 s
+2026-12-07 23:42:14  watch start 2.2 solve tower 1.5mm: timeout 1800 s, cmd run_case.py tower 1.5mm
+2026-12-07 23:42:14  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label 1p5mm
+2026-12-07 23:42:15     tower / LC1_bump_3g / label 1p5mm: nodes 372230, elements 240633, ElementSize 0.0015, MaxElementSize 0.0015, MinElementSize 0.0003, MesherType 2
+2026-12-07 23:42:15     items: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:42:17     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:42:17     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:42:17     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:42:17     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:42:17     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:42:18     before solve: doc tower.SLDPRT, study LC1_bump_3g, items Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:42:18     solver start
+2026-12-07 23:42:54     run ec=0, 36.3 s
+2026-12-07 23:42:56     RESULT tower LC2_braking_with_cap mesh 1p5mm (372230 nodes): vonMises max 0.7919272184371948 MPa | FOS 40.9 | URES max 0.08094602078199387 mm (ec 0,0)
+2026-12-07 23:42:57     tower saved=True e=0 w=0
+2026-12-07 23:43:01     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:43:01     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:43:05     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_1p5mm_01_mesh.png
+2026-12-07 23:43:09     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:43:09     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:43:14     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_1p5mm_02_stress.png
+2026-12-07 23:43:17     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:43:17     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:43:22     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_1p5mm_03_displacement.png
+2026-12-07 23:43:22     SUMMARY|tower|1p5mm|372230|240633|0.7919272184371948|0.08094602078199387|OK
+2026-12-07 23:43:24  watch end 2.2 solve tower 1.5mm: rc=0, 70 s
+2026-12-07 23:43:41  probe: SW revision 33.1.2
+2026-12-07 23:43:46     open adapter_plate.SLDPRT: title adapter_plate.SLDPRT e=0 w=0
+2026-12-07 23:43:46     study PLATE_all_cases: nodes 34185 elements 18599 size 0.010302211065855105
+2026-12-07 23:43:47     items: Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:43:48     meshinfo adapter_plate.SLDPRT/PLATE_all_cases: Unit=0 MesherType=2 MeshType=0 Quality=1 ElementSize=0.010302211065855105 Tolerance=0.0013011236704999999 MaxElementSize=0.010302211065855105 MinElementSize=0.0013011236704999999 MinElementsInCircle=8 GrowthRatio=1.4 MeshState=1 NodeCount=34185 ElementCount=18599 AutomaticTransition=False JacobianPoints=16
+2026-12-07 23:43:48     default max/min (unit 0): 10.302211065855102 / 2.060442213171021
+2026-12-07 23:43:48     default size/tol (unit 0): 5.151105532927552 / 0.2575552766463776
+2026-12-07 23:43:48     default max/min (unit 2): 0.010302211065855105 / 0.002060442213171021
+2026-12-07 23:43:48     default size/tol (unit 2): 0.0051511055329275515 / 0.00025755527664637754
+2026-12-07 23:44:02  watch start 2.3 solve plate default: timeout 1800 s, cmd run_case.py plate default
+2026-12-07 23:44:03  ################ run_case start: doc adapter_plate.SLDPRT, part plate, study PLATE_all_cases, label default
+2026-12-07 23:44:03     plate / PLATE_all_cases / label default: nodes 34185, elements 18599, ElementSize 0.010302211065855105, MaxElementSize 0.010302211065855105, MinElementSize 0.0013011236704999999, MesherType 2
+2026-12-07 23:44:04     items: Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:44:04     plate loads: gravity Gravity-1, remote RemoteLoads/Mass-1
+2026-12-07 23:44:04     gravity (0.0, 0.0, -49.05) EndEdit=0
+2026-12-07 23:44:04     remote force (0.000, 0.000, -24.687) N, EndEdit=0
+2026-12-07 23:44:05     before solve: doc adapter_plate.SLDPRT, study PLATE_all_cases, items Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:44:05     solver start
+2026-12-07 23:44:10     run ec=0, 4.5 s
+2026-12-07 23:44:10     RESULT plate LC3_5g_down mesh default (34185 nodes): vonMises max 1.5225576162338257 MPa | FOS 21.3 | URES max 0.1124495416879654 mm (ec 0,0)
+2026-12-07 23:44:11     plate saved=True e=0 w=0
+2026-12-07 23:44:14     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:44:14     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:44:18     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_default_01_mesh.png
+2026-12-07 23:44:21     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:44:21     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:44:25     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_default_02_stress.png
+2026-12-07 23:44:28     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:44:28     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:44:32     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_default_03_displacement.png
+2026-12-07 23:44:32     SUMMARY|plate|default|34185|18599|1.5225576162338257|0.1124495416879654|OK
+2026-12-07 23:44:42  watch start 2.3 mesh plate 4mm: timeout 900 s, cmd mesh.py adapter_plate.SLDPRT PLATE_all_cases 4
+2026-12-07 23:44:43  mesh adapter_plate.SLDPRT/PLATE_all_cases: before nodes 34185; default max/min 10.3022/2.0604 mm; set blended curvature max 4.0000 min 0.8000 mm, 8 el/circle, growth 1.4, high quality
+2026-12-07 23:44:49     CreateMesh ec=0, 5.3 s: nodes 55205 elements 31168 MaxElementSize 0.004 MinElementSize 0.0008 MesherType 2 failed=False
+2026-12-07 23:44:51  watch end 2.3 mesh plate 4mm: rc=0, 8 s
+2026-12-07 23:44:51  watch start 2.3 solve plate 4mm: timeout 1800 s, cmd run_case.py plate 4mm
+2026-12-07 23:44:52  ################ run_case start: doc adapter_plate.SLDPRT, part plate, study PLATE_all_cases, label 4mm
+2026-12-07 23:44:52     plate / PLATE_all_cases / label 4mm: nodes 55205, elements 31168, ElementSize 0.004, MaxElementSize 0.004, MinElementSize 0.0008, MesherType 2
+2026-12-07 23:44:53     items: Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:44:53     plate loads: gravity Gravity-1, remote RemoteLoads/Mass-1
+2026-12-07 23:44:53     gravity (0.0, 0.0, -49.05) EndEdit=0
+2026-12-07 23:44:53     remote force (0.000, 0.000, -24.687) N, EndEdit=0
+2026-12-07 23:44:54     before solve: doc adapter_plate.SLDPRT, study PLATE_all_cases, items Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:44:54     solver start
+2026-12-07 23:45:00     run ec=0, 6.1 s
+2026-12-07 23:45:01     RESULT plate LC3_5g_down mesh 4mm (55205 nodes): vonMises max 1.531744122505188 MPa | FOS 21.2 | URES max 0.11388891190290451 mm (ec 0,0)
+2026-12-07 23:45:02     plate saved=True e=0 w=0
+2026-12-07 23:45:05     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:45:05     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:45:09     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_4mm_01_mesh.png
+2026-12-07 23:45:12     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:45:12     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:45:16     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_4mm_02_stress.png
+2026-12-07 23:45:19     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:45:19     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:45:23     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_4mm_03_displacement.png
+2026-12-07 23:45:23     SUMMARY|plate|4mm|55205|31168|1.531744122505188|0.11388891190290451|OK
+2026-12-07 23:45:24  watch end 2.3 solve plate 4mm: rc=0, 33 s
+2026-12-07 23:45:25  watch start 2.3 mesh plate 2mm: timeout 900 s, cmd mesh.py adapter_plate.SLDPRT PLATE_all_cases 2
+2026-12-07 23:45:26  mesh adapter_plate.SLDPRT/PLATE_all_cases: before nodes 55205; default max/min 10.3022/2.0604 mm; set blended curvature max 2.0000 min 0.4000 mm, 8 el/circle, growth 1.4, high quality
+2026-12-07 23:45:35     CreateMesh ec=0, 8.6 s: nodes 249142 elements 159183 MaxElementSize 0.002 MinElementSize 0.0004 MesherType 2 failed=False
+2026-12-07 23:45:35  watch end 2.3 mesh plate 2mm: rc=0, 10 s
+2026-12-07 23:45:36  watch start 2.3 solve plate 2mm: timeout 1800 s, cmd run_case.py plate 2mm
+2026-12-07 23:45:37  ################ run_case start: doc adapter_plate.SLDPRT, part plate, study PLATE_all_cases, label 2mm
+2026-12-07 23:45:37     plate / PLATE_all_cases / label 2mm: nodes 249142, elements 159183, ElementSize 0.002, MaxElementSize 0.002, MinElementSize 0.0004, MesherType 2
+2026-12-07 23:45:38     items: Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:45:38     plate loads: gravity Gravity-1, remote RemoteLoads/Mass-1
+2026-12-07 23:45:38     gravity (0.0, 0.0, -49.05) EndEdit=0
+2026-12-07 23:45:38     remote force (0.000, 0.000, -24.687) N, EndEdit=0
+2026-12-07 23:45:39     before solve: doc adapter_plate.SLDPRT, study PLATE_all_cases, items Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:45:39     solver start
+2026-12-07 23:46:01     run ec=0, 22.1 s
+2026-12-07 23:46:02     RESULT plate LC3_5g_down mesh 2mm (249142 nodes): vonMises max 1.5721582174301147 MPa | FOS 20.6 | URES max 0.11632022261619568 mm (ec 0,0)
+2026-12-07 23:46:03     plate saved=True e=0 w=0
+2026-12-07 23:46:07     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:46:07     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:46:11     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_2mm_01_mesh.png
+2026-12-07 23:46:14     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:46:15     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:46:19     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_2mm_02_stress.png
+2026-12-07 23:46:22     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT]')
+2026-12-07 23:46:23     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:46:27     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_plate_2mm_03_displacement.png
+2026-12-07 23:46:27     SUMMARY|plate|2mm|249142|159183|1.5721582174301147|0.11632022261619568|OK
+2026-12-07 23:46:27  watch end 2.3 solve plate 2mm: rc=0, 51 s
+2026-12-07 23:46:52  watch start 2.4 mesh tower default: timeout 900 s, cmd mesh.py tower.SLDPRT LC1_bump_3g 9.18609625444419 min=0.8419035515
+2026-12-07 23:46:55     open tower.SLDPRT: title tower.SLDPRT e=0 w=128
+2026-12-07 23:46:56  mesh tower.SLDPRT/LC1_bump_3g: before nodes 372230; default max/min 9.1861/1.8372 mm; set blended curvature max 9.1861 min 0.8419 mm, 8 el/circle, growth 1.4, high quality
+2026-12-07 23:47:01     CreateMesh ec=0, 5.1 s: nodes 29159 elements 16350 MaxElementSize 0.00918609625444419 MinElementSize 0.0008419035514999999 MesherType 2 failed=False
+2026-12-07 23:47:03     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:47:03     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:47:07     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\min=0.8419035515.png
+2026-12-07 23:47:08  watch end 2.4 mesh tower default: rc=0, 16 s
+2026-12-07 23:47:17  watch start 2.4 solve tower default_check: timeout 1800 s, cmd run_case.py tower default_check
+2026-12-07 23:47:17  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label default_check
+2026-12-07 23:47:18     tower / LC1_bump_3g / label default_check: nodes 29159, elements 16350, ElementSize 0.00918609625444419, MaxElementSize 0.00918609625444419, MinElementSize 0.0008419035514999999, MesherType 2
+2026-12-07 23:47:18     items: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:47:20     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:47:20     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:47:20     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:47:20     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:47:20     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:47:21     before solve: doc tower.SLDPRT, study LC1_bump_3g, items Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:47:21     solver start
+2026-12-07 23:47:25     run ec=0, 4.6 s
+2026-12-07 23:47:26     RESULT tower LC2_braking_with_cap mesh default_check (29159 nodes): vonMises max 0.5838196873664856 MPa | FOS 55.5 | URES max 0.0753212422132492 mm (ec 0,0)
+2026-12-07 23:47:27     tower saved=True e=0 w=0
+2026-12-07 23:47:30     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:47:30     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:47:34     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_default_check_01_mesh.png
+2026-12-07 23:47:37     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:47:37     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:47:41     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_default_check_02_stress.png
+2026-12-07 23:47:43     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:47:44     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:47:48     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_default_check_03_displacement.png
+2026-12-07 23:47:48     SUMMARY|tower|default_check|29159|16350|0.5838196873664856|0.0753212422132492|OK
+2026-12-07 23:47:50  watch end 2.4 solve tower default_check: rc=0, 33 s
+2026-12-07 23:48:35  watch start 2.5 tower frequency: timeout 1800 s, cmd freq.py
+2026-12-07 23:48:36  ################ freq start, doc tower.SLDPRT
+2026-12-07 23:48:36     studies: LC1_bump_3g, BC_VIEW
+2026-12-07 23:48:37  watch end 2.5 tower frequency: rc=1, 2 s
+2026-12-07 23:48:45  watch start 2.5 tower frequency: timeout 1800 s, cmd freq.py
+2026-12-07 23:48:45  ################ freq start, doc tower.SLDPRT
+2026-12-07 23:48:46     studies: LC1_bump_3g, BC_VIEW
+2026-12-07 23:48:46     LC1 material User Defined: {'EX': 2150000000.0, 'NUXY': 0.36, 'GXY': 790400000.0, 'DENS': 1240.0, 'SIGXT': 32400000.0, 'SIGYLD': 32400000.0}
+2026-12-07 23:48:47     CreateNewStudy3 TOWER_freq err=0
+2026-12-07 23:48:47     analysis type 1 (1 = frequency)
+2026-12-07 23:48:47     SetSolidBodyMaterial ec=0
+2026-12-07 23:48:57     fixture on foot bottom face 1481.8 mm2: OK ec=0
+2026-12-07 23:48:58     items: Fixed-1
+2026-12-07 23:48:58     NoOfFrequencies 5
+2026-12-07 23:49:02     CreateMesh ec=0 4.6 s: nodes 29159 elements 16350
+2026-12-07 23:49:09     run ec=0 6.8 s
+2026-12-07 23:49:10     GetResonantFrequencies ec=0: (1, 659.685791015625, 104.99225616455078, 0.009524512104690075, 2, 1001.1539916992188, 159.33860778808594, 0.006275943014770746, 3, 1609.193603515625, 256.1111145019531, 0.0039045552257448435, 4, 2815.99755859375, 448.179931640625, 0.002231246791779995, 5, 3400.8212890625, 541.2575073242188, 0.0018475494580343366)
+2026-12-07 23:49:10     GetTimeOrFrequencyAtEachStep2 ec=0: (104.99225616455078, 159.33860778808594, 256.1111145019531, 448.179931640625, 541.2575073242188)
+2026-12-07 23:49:10     plots: ('Quality1', 'Amplitude1', 'Amplitude2', 'Amplitude3', 'Amplitude4', 'Amplitude5')
+2026-12-07 23:49:11     wrote C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\tower_frequency.csv
+2026-12-07 23:49:11     saved=True e=0
+2026-12-07 23:49:13  watch end 2.5 tower frequency: rc=0, 29 s
+2026-12-07 23:49:27     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:49:28     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:49:32     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\FREQ_tower_mode1.png
+2026-12-07 23:49:35     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:49:35     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:49:39     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\FREQ_tower_mode2.png
+2026-12-07 23:56:38     open tower.SLDPRT: title tower.SLDPRT e=0 w=128
+2026-12-07 23:56:39  final state: tower.SLDPRT / LC1_bump_3g: nodes 29159
+2026-12-07 23:56:40     final Stress1 max 0.5838196873664856 MPa
+2026-12-07 23:56:41     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:56:42     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:56:46     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\FINAL_state_tower_LC2_default.png
+2026-12-07 23:57:00  watch start restore plate default mesh: timeout 900 s, cmd mesh.py adapter_plate.SLDPRT PLATE_all_cases 10.302211065855105 min=1.3011236705
+2026-12-07 23:57:03     open adapter_plate.SLDPRT: title adapter_plate.SLDPRT e=0 w=128
+2026-12-07 23:57:04  mesh adapter_plate.SLDPRT/PLATE_all_cases: before nodes 249142; default max/min 10.3022/2.0604 mm; set blended curvature max 10.3022 min 1.3011 mm, 8 el/circle, growth 1.4, high quality
+2026-12-07 23:57:10     CreateMesh ec=0, 5.7 s: nodes 34185 elements 18599 MaxElementSize 0.010302211065855105 MinElementSize 0.0013011236705 MesherType 2 failed=False
+2026-12-07 23:57:12     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [adapter_plate.SLDPRT *]')
+2026-12-07 23:57:12     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:57:16     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\min=1.3011236705.png
+2026-12-07 23:57:16  watch end restore plate default mesh: rc=0, 17 s
+2026-12-07 23:57:17  watch start plate default re-solve: timeout 1800 s, cmd run_case.py plate default --nocsv --noshot
+2026-12-07 23:57:18  ################ run_case start: doc adapter_plate.SLDPRT, part plate, study PLATE_all_cases, label default
+2026-12-07 23:57:18     plate / PLATE_all_cases / label default: nodes 34185, elements 18599, ElementSize 0.010302211065855105, MaxElementSize 0.010302211065855105, MinElementSize 0.0013011236705, MesherType 2
+2026-12-07 23:57:18     items: Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:57:19     plate loads: gravity Gravity-1, remote RemoteLoads/Mass-1
+2026-12-07 23:57:19     gravity (0.0, 0.0, -49.05) EndEdit=0
+2026-12-07 23:57:19     remote force (0.000, 0.000, -24.687) N, EndEdit=0
+2026-12-07 23:57:20     before solve: doc adapter_plate.SLDPRT, study PLATE_all_cases, items Fixed-1; Gravity-1; RemoteLoads/Mass-1
+2026-12-07 23:57:20     solver start
+2026-12-07 23:57:25     run ec=0, 5.0 s
+2026-12-07 23:57:26     RESULT plate LC3_5g_down mesh default (34185 nodes): vonMises max 1.5225576162338257 MPa | FOS 21.3 | URES max 0.1124495416879654 mm (ec 0,0)
+2026-12-07 23:57:26     (--nocsv: reproduction run, no CSV row)
+2026-12-07 23:57:27     plate saved=True e=0 w=0
+2026-12-07 23:57:27     SUMMARY|plate|default|34185|18599|1.5225576162338257|0.1124495416879654|OK
+2026-12-07 23:57:27  watch end plate default re-solve: rc=0, 10 s
+2026-12-07 23:57:31     open tower.SLDPRT: title tower.SLDPRT e=0 w=128
+2026-12-07 23:57:40     open tower.SLDPRT: title tower.SLDPRT e=0 w=128
+2026-12-07 23:58:02  watch start final tower default re-solve: timeout 1800 s, cmd run_case.py tower default_check --nocsv
+2026-12-07 23:58:02  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label default_check
+2026-12-07 23:58:03     tower / LC1_bump_3g / label default_check: nodes 372230, elements 240633, ElementSize 0.0015, MaxElementSize 0.0015, MinElementSize 0.0003, MesherType 2
+2026-12-07 23:58:03     items: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:58:05     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:58:05     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:58:05     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:58:05     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:58:05     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:58:05     before solve: doc tower.SLDPRT, study LC1_bump_3g, items Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:58:05     solver start
+2026-12-07 23:58:06     run ec=23, 0.0 s
+2026-12-07 23:58:06  watch end final tower default re-solve: rc=5, 4 s
+2026-12-07 23:58:18  watch start final tower default re-mesh: timeout 900 s, cmd mesh.py tower.SLDPRT LC1_bump_3g 9.18609625444419 min=0.8419035515
+2026-12-07 23:58:19  mesh tower.SLDPRT/LC1_bump_3g: before nodes 372230; default max/min 9.1861/1.8372 mm; set blended curvature max 9.1861 min 0.8419 mm, 8 el/circle, growth 1.4, high quality
+2026-12-07 23:58:24     CreateMesh ec=0, 4.8 s: nodes 29159 elements 16350 MaxElementSize 0.00918609625444419 MinElementSize 0.0008419035514999999 MesherType 2 failed=False
+2026-12-07 23:58:25     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT *]')
+2026-12-07 23:58:26     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:58:30     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\min=0.8419035515.png
+2026-12-07 23:58:30  watch end final tower default re-mesh: rc=0, 12 s
+2026-12-07 23:58:31  watch start final tower default re-solve: timeout 1800 s, cmd run_case.py tower default_check --nocsv
+2026-12-07 23:58:31  ################ run_case start: doc tower.SLDPRT, part tower, study LC1_bump_3g, label default_check
+2026-12-07 23:58:32     tower / LC1_bump_3g / label default_check: nodes 29159, elements 16350, ElementSize 0.00918609625444419, MaxElementSize 0.00918609625444419, MinElementSize 0.0008419035514999999, MesherType 2
+2026-12-07 23:58:33     items: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:58:34     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+2026-12-07 23:58:34     gravity (9.81, 0.0, -9.81) EndEdit=0
+2026-12-07 23:58:34     camera per face (0.1089, 0, -0.1089) N, EndEdit=0
+2026-12-07 23:58:34     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0
+2026-12-07 23:58:34     remote force (0.158, 0.000, -0.158) N, EndEdit=0
+2026-12-07 23:58:35     before solve: doc tower.SLDPRT, study LC1_bump_3g, items Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1
+2026-12-07 23:58:35     solver start
+2026-12-07 23:58:40     run ec=0, 4.8 s
+2026-12-07 23:58:41     RESULT tower LC2_braking_with_cap mesh default_check (29159 nodes): vonMises max 0.5838196873664856 MPa | FOS 55.5 | URES max 0.0753212422132492 mm (ec 0,0)
+2026-12-07 23:58:41     (--nocsv: reproduction run, no CSV row)
+2026-12-07 23:58:41     tower saved=True e=0 w=0
+2026-12-07 23:58:44     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:58:45     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:58:49     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_default_check_01_mesh.png
+2026-12-07 23:58:51     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:58:51     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:58:56     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_default_check_02_stress.png
+2026-12-07 23:58:58     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:58:58     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:59:02     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\MC_tower_default_check_03_displacement.png
+2026-12-07 23:59:02     SUMMARY|tower|default_check|29159|16350|0.5838196873664856|0.0753212422132492|OK
+2026-12-07 23:59:04  watch end final tower default re-solve: rc=0, 33 s
+2026-12-07 23:59:11  final doc tower.SLDPRT
+2026-12-07 23:59:13     SW foreground=True ('SOLIDWORKS Premium 2025 SP1.2 - [tower.SLDPRT]')
+2026-12-07 23:59:14     view read back: 0.71 -0.35 0.62 0.71 0.35 -0.62 0.00 0.87 0.49
+2026-12-07 23:59:18     screenshot C:\Users\ahmed\Desktop\GP36_AI\hardware\fea_v1\screens\FINAL_state_tower_LC2_default_stress.png

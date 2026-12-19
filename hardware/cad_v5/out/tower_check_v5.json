@@ -1,0 +1,67 @@
+{
+ "status": "CALCULATED, not FEA",
+ "source_sections": "hardware/cad_v5/out/v5_report.json (CadQuery 2.8.0)",
+ "base_moment_per_g_Nmm": 159.12,
+ "cases": {
+  "fore_aft": {
+   "weakest_section_z_mm": 150.0,
+   "I_min_mm4": 75529.1,
+   "sweep": [
+    {
+     "g": 1,
+     "sigma_bound_MPa": 0.059,
+     "safety_factor": 549.4,
+     "slope_at_camera_deg": 0.0035
+    },
+    {
+     "g": 2,
+     "sigma_bound_MPa": 0.118,
+     "safety_factor": 274.7,
+     "slope_at_camera_deg": 0.007
+    },
+    {
+     "g": 3,
+     "sigma_bound_MPa": 0.177,
+     "safety_factor": 183.1,
+     "slope_at_camera_deg": 0.0106
+    },
+    {
+     "g": 5,
+     "sigma_bound_MPa": 0.295,
+     "safety_factor": 109.9,
+     "slope_at_camera_deg": 0.0176
+    }
+   ]
+  },
+  "lateral": {
+   "weakest_section_z_mm": 150.0,
+   "I_min_mm4": 176345.9,
+   "sweep": [
+    {
+     "g": 1,
+     "sigma_bound_MPa": 0.023,
+     "safety_factor": 1436.3,
+     "slope_at_camera_deg": 0.0015
+    },
+    {
+     "g": 2,
+     "sigma_bound_MPa": 0.045,
+     "safety_factor": 718.1,
+     "slope_at_camera_deg": 0.003
+    },
+    {
+     "g": 3,
+     "sigma_bound_MPa": 0.068,
+     "safety_factor": 478.8,
+     "slope_at_camera_deg": 0.0045
+    },
+    {
+     "g": 5,
+     "sigma_bound_MPa": 0.113,
+     "safety_factor": 287.3,
+     "slope_at_camera_deg": 0.0075
+    }
+   ]
+  }
+ }
+}

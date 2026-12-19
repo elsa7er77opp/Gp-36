@@ -1,0 +1,15 @@
+Studies before: 0 
+1 study OK, ec=0
+2a solid body OK ec=0 
+2b default material object OK 
+2c properties set 
+2d SetSolidBodyMaterial ec=0 Automation error
+The object invoked has disconnected from its clients. 
+3a fixture face area 1481.8 mm2 at Z 4.00
+3b fixture FAILED ec=11 
+4a gravity OK ec=0
+4c default values: 0, 0, 1 
+4d after edit (ec=0): -29.43, 0, 0 
+Studies after: 1
+saved ec=0
+

@@ -1,0 +1,15 @@
+21:36:25  study LC1_bump_3g, loads/restraints 4
+21:36:25  V volume m3 = 9.6805844613881E-05  -> PLA mass g = 120.0 
+21:36:28  P screenshot LC1c_01_setup_loads_fixture.png 
+21:36:28  M skipping CreateMesh; mesh is made by RunAnalysis
+21:36:28  R starting solver ...
+21:36:34  R run ec=0 nodes=29159 elements=16350 
+21:36:34  S vonMises (unit code 3) ec=0: 377 | 3.582019E-05 | 28954 | 0.2268274 
+21:36:34  D URES (unit code 0) ec=0: 33 | 1E-30 | 236 | 2.971193E-02 
+21:36:34  D UZ (unit code 0) ec=0: 236 | -7.659328E-03 | 2542 | 8.247877E-04 
+21:36:34  D UX (unit code 0) ec=0: 2131 | -4.949017E-04 | 1488 | 2.871339E-02 
+21:36:35  P plot Stress1 activated 
+21:36:37  P screenshot LC1c_03_stress_vonMises.png 
+21:36:38  P plot Displacement1 activated 
+21:36:41  P screenshot LC1c_04_displacement.png 
+21:36:41  saved ec=0

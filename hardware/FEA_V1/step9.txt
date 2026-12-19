@@ -1,0 +1,33 @@
+22:18:48  ################ step9 start, doc adapter_plate.SLDPRT
+22:18:48  plate 169.3 g at (5.8, 0.0, -0.6) mm; rest of pod 503.3 g at (-3.2, -1.8, 54.3) mm 
+22:18:49  study created ec=0
+22:18:49  material ec=0 
+22:18:49  fixture faces: ABCD 
+22:18:49  fixture OK ec=0 
+22:18:49  gravity OK ec=0 
+22:18:49  top face area 22717 mm2 
+22:18:49  remote load OK ec=0 
+22:18:49  remote location read back: -3.21475216913181, -1.81955804311553, 54.3002775034373 (unit code 0), force unit code 0 
+22:18:49  === PL_LC1_bump_3g_down (ax 0 g, az -3 g)
+22:18:49     gravity EndEdit=0 
+22:18:49     remote force via Ex2
+22:18:49     remote force set (0.000, 0.000, -14.811) N, EndEdit=0 
+22:18:53     screenshot PL_LC1_bump_3g_down_01_setup.png 
+22:18:53     solver start
+22:18:53     run ec=23 nodes=0 elements=0 
+22:18:53  === PL_LC2_braking_1g_fwd_plus_1g_down (ax 1 g, az -1 g)
+22:18:53     gravity EndEdit=0 
+22:18:53     remote force via Ex2
+22:18:53     remote force set (4.937, 0.000, -4.937) N, EndEdit=0 
+22:18:56     screenshot PL_LC2_braking_1g_fwd_plus_1g_down_01_setup.png 
+22:18:56     solver start
+22:18:56     run ec=23 nodes=0 elements=0 
+22:18:56  === PL_LC3_severe_5g_down (ax 0 g, az -5 g)
+22:18:56     gravity EndEdit=0 
+22:18:56     remote force via Ex2
+22:18:56     remote force set (0.000, 0.000, -24.685) N, EndEdit=0 
+22:18:59     screenshot PL_LC3_severe_5g_down_01_setup.png 
+22:18:59     solver start
+22:18:59     run ec=23 nodes=0 elements=0 
+22:18:59  saved ec=0
+22:18:59  ################ step9 end

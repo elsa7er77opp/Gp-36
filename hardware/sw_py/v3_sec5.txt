@@ -1,0 +1,40 @@
+E += [PageBreak(), Paragraph("5. Mesh refinement", H2),
+      Paragraph("Same studies, fixtures and loads as sections 3-4; only the mesh changes. For every run the script logs the document, study, "
+                "node count and each load before solving, and refuses to solve if a load is missing (hardware/fea_v1/autorun_sw.txt, "
+                "mesh_convergence.csv). Differences are relative to the default mesh.", S),
+      Paragraph("5.1 Tower, LC2 braking with cap", H2),
+      tbl([["Mesh", "Nodes", "Elements", "Max von Mises (MPa)", "Diff.", "FOS", "URES max (mm)", "Diff.", "Solve (s)"]] +
+          [[lab, nodes(T[l]["nodes"]), nodes(T[l]["elements"]), f3(T[l]["vonMises_max_MPa"]), "-" if l == "default" else pct(T[l]["vonMises_max_MPa"], T["default"]["vonMises_max_MPa"]),
+            T[l]["FOS"], f4(T[l]["URES_max_mm"]), "-" if l == "default" else pct(T[l]["URES_max_mm"], T["default"]["URES_max_mm"]), T[l]["solve_s"]] for l, lab in TOWER_LABELS],
+          [44, 16, 16, 20, 15, 11, 18, 15, 13]), Spacer(1, 3),
+      Paragraph("The check row re-made the default mesh by script with the original settings (29 159 nodes again) and gave " +
+                f"{float(T['default_check']['vonMises_max_MPa']):.9f}" + " MPa, identical to the default-mesh result of 2026-11-30 - the setup is reproducible. "
+                "The 2 mm case was also meshed and solved twice with the same result. 2 mm and 1.5 mm meshes use minimum element = max / 5.", S), Spacer(1, 3)]
+E += plain(CHART, "Fig. 12 - Peak von Mises stress (left axis) and maximum displacement (right axis, grey dashed) against node count. Tower: stress rises, displacement settles. Plate: both settle.", w=175)
+E += img("MC_tower_1p5mm_02_stress.png", "Fig. 13 - Tower LC2 with cap on the 1.5 mm mesh (" + nodes(T["1p5mm"]["nodes"]) + " nodes): max " + f3(T["1p5mm"]["vonMises_max_MPa"]) + " MPa, at the same foot/gusset corner as on the default mesh.", w=140)
+E += img("MC_tower_1p5mm_01_mesh.png", "Fig. 14 - Tower 1.5 mm mesh (mesh quality plot showing the elements).", w=120)
+E += [Paragraph("Reading (tower): from the default to the 1.5 mm mesh the displacement changes by " + pct(T["1p5mm"]["URES_max_mm"], T["default"]["URES_max_mm"]) +
+                " and only " + pct(T["1p5mm"]["URES_max_mm"], T["2mm"]["URES_max_mm"]) + " between 2 mm and 1.5 mm, so the global stiffness has converged. "
+                "The peak stress does not converge: it rises by " + pct(T["1p5mm"]["vonMises_max_MPa"], T["default"]["vonMises_max_MPa"]) + " overall and still by " +
+                pct(T["1p5mm"]["vonMises_max_MPa"], T["2mm"]["vonMises_max_MPa"]) + " from 2 mm to 1.5 mm. It sits on a sharp re-entrant corner (gusset to foot, "
+                "no fillet in the CAD). In linear FE theory the stress at such a corner is a singularity: it grows without limit as the elements get smaller, "
+                "so this peak is a mesh artefact, not a real material stress. The nominal section stress from the hand calculation, 0.478 MPa (section 6), is the "
+                "reference there; the real printed corner is slightly rounded by the nozzle. Even taking the highest computed peak, FOS = " + T["1p5mm"]["FOS"] +
+                ". A 1-2 mm fillet at this corner in the CAD would remove the singularity and could be checked the same way.", B)]
+E += [Paragraph("5.2 Adapter plate, LC3 5 g down", H2),
+      tbl([["Mesh", "Nodes", "Elements", "Max von Mises (MPa)", "Diff.", "FOS", "URES max (mm)", "Diff.", "Solve (s)"]] +
+          [[lab, nodes(P[l]["nodes"]), nodes(P[l]["elements"]), f3(P[l]["vonMises_max_MPa"]), "-" if l == "default" else pct(P[l]["vonMises_max_MPa"], P["default"]["vonMises_max_MPa"]),
+            P[l]["FOS"], f4(P[l]["URES_max_mm"]), "-" if l == "default" else pct(P[l]["URES_max_mm"], P["default"]["URES_max_mm"]), P[l]["solve_s"]] for l, lab in PLATE_LABELS],
+          [44, 16, 16, 20, 15, 11, 18, 15, 13]), Spacer(1, 3),
+      Paragraph("The default-mesh plate result reproduces the v2 value exactly (" + f"{float(P['default']['vonMises_max_MPa']):.6f}" + " MPa). Stress and displacement change "
+                "by about 3 % over a 7x increase in nodes: the plate result is mesh-converged; its maximum is at the slot/notch holes (rounded edges, no singularity).", S)]
+E += img("MC_plate_2mm_02_stress.png", "Fig. 15 - Adapter plate LC3 on the 2 mm mesh (" + nodes(P["2mm"]["nodes"]) + " nodes): max " + f3(P["2mm"]["vonMises_max_MPa"]) + " MPa near the rail-end slots.", w=140)
+E += [Paragraph("5.3 Tower natural frequencies (new)", H2),
+      Paragraph("New frequency study TOWER_freq in tower.SLDPRT: same PLA material (copied from the static study), same fixture (foot bottom face 1481.8 mm2), "
+                "default mesh (29 159 nodes), first 5 modes. Bare tower only: the cap, camera and TF-Luna masses are NOT included, so the real "
+                "frequencies are lower (more mass at the top). Bolts are not modelled (fixed foot is stiffer than reality).", S),
+      tbl([["Mode"] + [r[0] for r in FREQ], ["Frequency (Hz)"] + [f"{float(r[2]):.1f}" for r in FREQ]], [30] + [24] * len(FREQ)), Spacer(1, 3)]
+E += img("FREQ_tower_mode1.png", "Fig. 16 - Tower mode 1 (" + f"{float(FREQ[0][2]):.1f}" + " Hz): bending of the tower about the foot (relative amplitude, not a stress).", w=130)
+E += [Paragraph("Use: these values are to be compared with the vibration spectrum measured by the IMU on the vehicle; a road or motor excitation near "
+                "the first mode would amplify camera shake. Next: repeat with the cap and sensor masses added (remote masses).", S)]
+

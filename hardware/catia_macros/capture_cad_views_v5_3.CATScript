@@ -1,0 +1,67 @@
+Language="VBSCRIPT"
+' capture_cad_views_v5_3.CATScript - CATIA V5 macro: opens the pod v5.3 STEP files and saves 7 views of each as JPG
+' for the weekly review. HOW TO RUN: Tools > Macro > Macros... (Alt+F8) > Macro libraries... > Add existing library
+'   > folder C:\Users\ahmed\Desktop\GP36_AI\hardware\catia_macros > Close > select capture_cad_views_v5_3.CATScript > Run.
+' Axes of the model: X forward, Y left, Z up. Images: UPLOAD_DRIVE_2026-11-29\2_CAD_pod_v5_3\catia_screens\
+
+Sub CATMain()
+    Dim root, cadDir, outDir, files, i, report
+    root = "C:\Users\ahmed\Desktop\GP36_AI\"
+    cadDir = root & "hardware\cad_v5_3\out\"
+    outDir = root & "UPLOAD_DRIVE_2026-11-29\2_CAD_pod_v5_3\catia_screens\"
+    If Not CATIA.FileSystem.FolderExists(outDir) Then CATIA.FileSystem.CreateFolder outDir
+    files = Array("gp36_pod_v5_3_assembly.step", "vehicle_adapter_deck_typeA.step", _
+                  "vehicle_adapter_bridge_0deg_D35_mid.step", "vehicle_adapter_bridge_90deg_D20_mid.step", _
+                  "bridge.step", "battery_tray.step", "power_panel.step", _
+                  "guide_A_L.step", "saddle.step", "adapter_plate.step", _
+                  "tower.step", "tower_cap.step", "elec_cover.step", "us_base.step", "us_carrier.step")
+    report = ""
+    For i = 0 To UBound(files)
+        report = report & CaptureFile(cadDir & files(i), outDir) & vbCrLf
+    Next
+    MsgBox "Done. Images in:" & vbCrLf & outDir & vbCrLf & vbCrLf & report
+End Sub
+
+Function CaptureFile(path, outDir)
+    Dim doc, viewer, baseName, bg(2)
+    On Error Resume Next
+    If Not CATIA.FileSystem.FileExists(path) Then
+        CaptureFile = "MISSING: " & path
+        Exit Function
+    End If
+    Set doc = CATIA.Documents.Open(path)
+    If Err.Number <> 0 Then
+        CaptureFile = "COULD NOT OPEN: " & path & " (" & Err.Description & ")"
+        Err.Clear
+        Exit Function
+    End If
+    baseName = Mid(path, InStrRev(path, "\") + 1)
+    baseName = Replace(baseName, ".step", "")
+    Set viewer = CATIA.ActiveWindow.ActiveViewer
+    bg(0) = 1: bg(1) = 1: bg(2) = 1
+    viewer.PutBackgroundColor bg
+    ShotView viewer, Array(-1, -1, -1), Array(-1, -1, 2), outDir & baseName & "_iso_front_left.jpg"
+    ShotView viewer, Array(1, 1, -1), Array(1, 1, 2), outDir & baseName & "_iso_rear_right.jpg"
+    ShotView viewer, Array(-1, 0, 0), Array(0, 0, 1), outDir & baseName & "_front.jpg"
+    ShotView viewer, Array(1, 0, 0), Array(0, 0, 1), outDir & baseName & "_rear.jpg"
+    ShotView viewer, Array(0, -1, 0), Array(0, 0, 1), outDir & baseName & "_side_left.jpg"
+    ShotView viewer, Array(0, 0, -1), Array(1, 0, 0), outDir & baseName & "_top.jpg"
+    ShotView viewer, Array(0, 0, 1), Array(1, 0, 0), outDir & baseName & "_bottom.jpg"
+    doc.Close
+    If Err.Number <> 0 Then
+        CaptureFile = "PARTLY (" & Err.Description & "): " & baseName
+        Err.Clear
+    Else
+        CaptureFile = "OK: " & baseName
+    End If
+End Function
+
+Sub ShotView(viewer, sight, up, outFile)
+    Dim vp
+    Set vp = viewer.Viewpoint3D
+    vp.PutSightDirection sight
+    vp.PutUpDirection up
+    viewer.Reframe
+    viewer.Update
+    viewer.CaptureToFile catCaptureFormatJPEG, outFile
+End Sub

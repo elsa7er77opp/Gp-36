@@ -1,0 +1,15 @@
+study LC1_bump_3g, loads/restraints now 4 (fixture + gravity + old forces) 
+D Force-2 deleted, result=
+D Force-1 deleted, result=
+loads/restraints after cleanup 2
+C1 camera faces: r-face A ok / r-face B ok 
+C1 camera AddForce2(type 0) OK ec=0 
+C1 camera set (0,0,-0.3265) EndEdit=0 
+C1 camera ForceType now = 0 
+C2 TF-Luna faces: r-face A ok / r-face B ok 
+C2 TF-Luna AddForce2(type 0) OK ec=0 
+C2 TF-Luna set (0,0,-0.2985) EndEdit=0 
+C2 TF-Luna ForceType now = 0 
+loads/restraints after 4
+saved ec=0
+

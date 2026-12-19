@@ -1,0 +1,27796 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1024
+  9
+$ACADMAINTVER
+ 70
+6
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$EXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$REGENMODE
+ 70
+1
+  9
+$FILLMODE
+ 70
+1
+  9
+$QTEXTMODE
+ 70
+0
+  9
+$MIRRTEXT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$TEXTSTYLE
+  7
+OpenSans
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DISPSILH
+ 70
+0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+0.175
+  9
+$DIMEXO
+ 40
+0.125
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMEXE
+ 40
+0.375
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMTXT
+ 40
+0.25
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMZIN
+ 70
+12
+  9
+$DIMBLK
+  1
+ARCHTICK
+  9
+$DIMASO
+ 70
+1
+  9
+$DIMSHO
+ 70
+1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMLFAC
+ 40
+100.0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMSAH
+ 70
+0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+EZDXF
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFAC
+ 40
+0.5
+  9
+$DIMGAP
+ 40
+0.1
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMALTTZ
+ 70
+0
+  9
+$DIMUPT
+ 70
+1
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTTD
+ 70
+3
+  9
+$DIMTXSTY
+  7
+OpenSansCondensed-Light
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMADEC
+ 70
+2
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMAZIN
+ 70
+3
+  9
+$DIMDSEP
+ 70
+46
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMTMOVE
+ 70
+2
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMJOGANG
+ 40
+0.785398163397
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLTYPE
+  6
+
+  9
+$DIMLTEX1
+  6
+
+  9
+$DIMLTEX2
+  6
+
+  9
+$DIMTXTDIRECTION
+ 70
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$SKETCHINC
+ 40
+1.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$MENU
+  1
+.
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$CHAMFERC
+ 40
+0.0
+  9
+$CHAMFERD
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+0
+  9
+$TDCREATE
+ 40
+2461386.820127315
+  9
+$TDUCREATE
+ 40
+2458532.153996898
+  9
+$TDUPDATE
+ 40
+2461386.820138889
+  9
+$TDUUPDATE
+ 40
+2458532.1544311
+  9
+$TDINDWG
+ 40
+0.0
+  9
+$TDUSRTIMER
+ 40
+0.0
+  9
+$USRTIMER
+ 70
+1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$SPLFRAME
+ 70
+0
+  9
+$SPLINETYPE
+ 70
+6
+  9
+$SPLINESEGS
+ 70
+8
+  9
+$HANDSEED
+  5
+21C
+  9
+$SURFTAB1
+ 70
+6
+  9
+$SURFTAB2
+ 70
+6
+  9
+$SURFTYPE
+ 70
+6
+  9
+$SURFU
+ 70
+6
+  9
+$SURFV
+ 70
+6
+  9
+$UCSBASE
+  2
+
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$UCSORTHOREF
+  2
+
+  9
+$UCSORTHOVIEW
+ 70
+0
+  9
+$UCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSBASE
+  2
+
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSORTHOREF
+  2
+
+  9
+$PUCSORTHOVIEW
+ 70
+0
+  9
+$PUCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+0
+  9
+$USERI2
+ 70
+0
+  9
+$USERI3
+ 70
+0
+  9
+$USERI4
+ 70
+0
+  9
+$USERI5
+ 70
+0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+1
+  9
+$SHADEDGE
+ 70
+3
+  9
+$SHADEDIF
+ 70
+70
+  9
+$TILEMODE
+ 70
+1
+  9
+$MAXACTVP
+ 70
+64
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+0
+  9
+$PEXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$PEXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$UNITMODE
+ 70
+0
+  9
+$VISRETAIN
+ 70
+1
+  9
+$PLINEGEN
+ 70
+0
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$TREEDEPTH
+ 70
+3020
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$PROXYGRAPHICS
+ 70
+1
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$CELWEIGHT
+370
+-1
+  9
+$ENDCAPS
+280
+0
+  9
+$JOINSTYLE
+280
+0
+  9
+$LWDISPLAY
+290
+0
+  9
+$INSUNITS
+ 70
+4
+  9
+$HYPERLINKBASE
+  1
+
+  9
+$STYLESHEET
+  1
+
+  9
+$XEDIT
+290
+1
+  9
+$CEPSNTYPE
+380
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$FINGERPRINTGUID
+  2
+{3CB9785C-4607-4213-93EB-6832006FB66F}
+  9
+$VERSIONGUID
+  2
+{AFFADC1D-0302-4FF3-9A7C-FC7DCC9038A5}
+  9
+$EXTNAMES
+290
+1
+  9
+$PSVPSCALE
+ 40
+0.0
+  9
+$OLESTARTUP
+290
+0
+  9
+$SORTENTS
+280
+127
+  9
+$INDEXCTL
+280
+0
+  9
+$HIDETEXT
+280
+1
+  9
+$XCLIPFRAME
+280
+1
+  9
+$HALOGAP
+280
+0
+  9
+$OBSCOLOR
+ 70
+257
+  9
+$OBSLTYPE
+280
+0
+  9
+$INTERSECTIONDISPLAY
+280
+0
+  9
+$INTERSECTIONCOLOR
+ 70
+257
+  9
+$DIMASSOC
+280
+2
+  9
+$PROJECTNAME
+  1
+
+  9
+$CAMERADISPLAY
+290
+0
+  9
+$LENSLENGTH
+ 40
+50.0
+  9
+$CAMERAHEIGHT
+ 40
+0.0
+  9
+$STEPSPERSEC
+ 40
+24.0
+  9
+$STEPSIZE
+ 40
+100.0
+  9
+$3DDWFPREC
+ 40
+2.0
+  9
+$PSOLWIDTH
+ 40
+0.005
+  9
+$PSOLHEIGHT
+ 40
+0.08
+  9
+$LOFTANG1
+ 40
+1.570796326795
+  9
+$LOFTANG2
+ 40
+1.570796326795
+  9
+$LOFTMAG1
+ 40
+0.0
+  9
+$LOFTMAG2
+ 40
+0.0
+  9
+$LOFTPARAM
+ 70
+7
+  9
+$LOFTNORMALS
+280
+1
+  9
+$LATITUDE
+ 40
+37.795
+  9
+$LONGITUDE
+ 40
+-122.394
+  9
+$NORTHDIRECTION
+ 40
+0.0
+  9
+$TIMEZONE
+ 70
+-8000
+  9
+$LIGHTGLYPHDISPLAY
+280
+1
+  9
+$TILEMODELIGHTSYNCH
+280
+1
+  9
+$CMATERIAL
+347
+20
+  9
+$SOLIDHIST
+280
+0
+  9
+$SHOWHIST
+280
+1
+  9
+$DWFFRAME
+280
+2
+  9
+$DGNFRAME
+280
+2
+  9
+$REALWORLDSCALE
+290
+1
+  9
+$INTERFERECOLOR
+ 62
+256
+  9
+$CSHADOW
+280
+0
+  9
+$SHADOWPLANELOCATION
+ 40
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+RASTERVARIABLES
+  2
+AcDbRasterVariables
+  3
+ISM
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+8
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+23
+330
+8
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+0.0
+ 22
+0.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+1000.0
+ 41
+1.34
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+0
+ 72
+1000
+ 73
+1
+ 74
+3
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+281
+0
+ 65
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+2
+330
+0
+100
+AcDbSymbolTable
+ 70
+21
+  0
+LTYPE
+  5
+24
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+26
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+2F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER
+ 70
+0
+  3
+Center ____ _ ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+5.08
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+30
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTERX2
+ 70
+0
+  3
+Center (2x) ________  __  ________  __  ________
+ 72
+65
+ 73
+4
+ 40
+8.89
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+31
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER2
+ 70
+0
+  3
+Center (.5x) ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+2.54
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+32
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+Dashed __ __ __ __ __ __ __ __ __ __ __ __ __ _
+ 72
+65
+ 73
+2
+ 40
+1.524
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+33
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHEDX2
+ 70
+0
+  3
+Dashed (2x) ____  ____  ____  ____  ____  ____
+ 72
+65
+ 73
+2
+ 40
+3.048
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+34
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED2
+ 70
+0
+  3
+Dashed (.5x) _ _ _ _ _ _ _ _ _ _ _ _ _ _
+ 72
+65
+ 73
+2
+ 40
+0.762
+ 49
+0.635
+ 74
+0
+ 49
+-0.127
+ 74
+0
+  0
+LTYPE
+  5
+35
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM
+ 70
+0
+  3
+Phantom ______  __  __  ______  __  __  ______
+ 72
+65
+ 73
+6
+ 40
+6.35
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+36
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOMX2
+ 70
+0
+  3
+Phantom (2x)____________    ____    ____    ____________
+ 72
+65
+ 73
+6
+ 40
+10.795
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+37
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM2
+ 70
+0
+  3
+Phantom (.5x) ___ _ _ ___ _ _ ___ _ _ ___ _ _ ___
+ 72
+65
+ 73
+6
+ 40
+3.175
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+38
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT
+ 70
+0
+  3
+Dash dot __ . __ . __ . __ . __ . __ . __ . __
+ 72
+65
+ 73
+4
+ 40
+3.556
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+39
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOTX2
+ 70
+0
+  3
+Dash dot (2x) ____  .  ____  .  ____  .  ____
+ 72
+65
+ 73
+4
+ 40
+6.096
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3A
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT2
+ 70
+0
+  3
+Dash dot (.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+4
+ 40
+1.778
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3B
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT
+ 70
+0
+  3
+Dot .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+ 72
+65
+ 73
+2
+ 40
+0.508
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3C
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOTX2
+ 70
+0
+  3
+Dot (2x) .    .    .    .    .    .    .    . 
+ 72
+65
+ 73
+2
+ 40
+1.016
+ 49
+0.0
+ 74
+0
+ 49
+-1.016
+ 74
+0
+  0
+LTYPE
+  5
+3D
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT2
+ 70
+0
+  3
+Dot (.5) . . . . . . . . . . . . . . . . . . . 
+ 72
+65
+ 73
+2
+ 40
+0.254
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3E
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE
+ 70
+0
+  3
+Divide __ . . __ . . __ . . __ . . __ . . __
+ 72
+65
+ 73
+6
+ 40
+4.064
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDEX2
+ 70
+0
+  3
+Divide (2x) ____  . .  ____  . .  ____  . .  ____
+ 72
+65
+ 73
+6
+ 40
+6.604
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+40
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE2
+ 70
+0
+  3
+Divide(.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+6
+ 40
+2.032
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+6
+  0
+LAYER
+  5
+27
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+28
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8A
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+VISIBLE
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8B
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HIDDEN
+ 70
+0
+ 62
+8
+  6
+DASHED
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8C
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+DIM
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8D
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TEXT
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+5
+330
+0
+100
+AcDbSymbolTable
+ 70
+26
+  0
+STYLE
+  5
+29
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+STYLE
+  5
+41
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Light.ttf
+  4
+
+  0
+STYLE
+  5
+42
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+43
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+44
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+45
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBold.ttf
+  4
+
+  0
+STYLE
+  5
+46
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+47
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+48
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+49
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBold.ttf
+  4
+
+  0
+STYLE
+  5
+4A
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4B
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+4C
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Light.ttf
+  4
+
+  0
+STYLE
+  5
+4D
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4E
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+4F
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+50
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+51
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+52
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+53
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+54
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+55
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+56
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+57
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+58
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+59
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Italic.ttf
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+APPID
+  5
+2A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+219
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+HATCHBACKGROUNDCOLOR
+ 70
+0
+  0
+APPID
+  5
+21A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+EZDXF
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+4
+330
+0
+100
+AcDbSymbolTable
+ 70
+12
+100
+AcDbDimStyleTable
+  0
+DIMSTYLE
+105
+2B
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+73
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZDXF
+ 70
+0
+ 40
+1.0
+ 41
+0.175
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+74
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7C
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_100_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7D
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_50_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.125
+ 42
+0.0625
+ 43
+3.75
+ 44
+0.1875
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.125
+141
+2.5
+142
+0.0625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.05
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7E
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_25_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0625
+ 42
+0.03125
+ 43
+3.75
+ 44
+0.09375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0625
+141
+2.5
+142
+0.03125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.025
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7F
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_20_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.05
+ 42
+0.025
+ 43
+3.75
+ 44
+0.07500000000000001
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.05
+141
+2.5
+142
+0.025
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.020000000000000004
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+80
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_10_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.025
+ 42
+0.0125
+ 43
+3.75
+ 44
+0.037500000000000006
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.025
+141
+2.5
+142
+0.0125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.010000000000000002
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+81
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_5_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0125
+ 42
+0.00625
+ 43
+3.75
+ 44
+0.018750000000000003
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0125
+141
+2.5
+142
+0.00625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.005000000000000001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+82
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_1_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0025
+ 42
+0.00125
+ 43
+3.75
+ 44
+0.00375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0025
+141
+2.5
+142
+0.00125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+83
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+1
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+88
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS_INSIDE
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+1
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+0
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+89
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_CURVED
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+2
+ 90
+2
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+9
+330
+0
+100
+AcDbSymbolTable
+ 70
+11
+  0
+BLOCK_RECORD
+  5
+17
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1A
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+74
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_ARCHTICK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+78
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDFILLED
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+84
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDBLANK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+104
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D1
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+113
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D2
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+187
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D3
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+196
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D4
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1F6
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D5
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+205
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D6
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+18
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+19
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+1D
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+75
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_ARCHTICK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_ARCHTICK
+  1
+
+  0
+LWPOLYLINE
+  5
+77
+330
+74
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+0.15
+ 10
+-0.5
+ 20
+-0.5
+ 10
+0.5
+ 20
+0.5
+  0
+ENDBLK
+  5
+76
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+79
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDFILLED
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDFILLED
+  1
+
+  0
+SOLID
+  5
+7B
+330
+78
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbTrace
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 30
+0.0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
+ 12
+-1.0
+ 22
+-0.16439898372402537
+ 32
+0.0
+ 13
+-1.0
+ 23
+-0.16439898372402537
+ 33
+0.0
+  0
+ENDBLK
+  5
+7A
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+85
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDBLANK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDBLANK
+  1
+
+  0
+LWPOLYLINE
+  5
+87
+330
+84
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+3
+ 70
+1
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 10
+0.0
+ 20
+0.0
+ 10
+-1.0
+ 20
+-0.16439898372402537
+  0
+ENDBLK
+  5
+86
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+105
+330
+104
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D1
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D1
+  1
+
+  0
+LINE
+  5
+107
+330
+104
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0.0
+ 20
+75.0
+ 30
+0.0
+ 11
+0.0
+ 21
+68.0
+ 31
+0.0
+  0
+LINE
+  5
+108
+330
+104
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+41.0
+ 20
+75.0
+ 30
+0.0
+ 11
+41.0
+ 21
+68.0
+ 31
+0.0
+  0
+INSERT
+  5
+109
+330
+104
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+0.0
+ 20
+69.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+180.0
+  0
+INSERT
+  5
+10B
+330
+104
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+41.0
+ 20
+69.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+  0
+LINE
+  5
+10D
+330
+104
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0.0
+ 20
+69.0
+ 30
+0.0
+ 11
+41.0
+ 21
+69.0
+ 31
+0.0
+  0
+MTEXT
+  5
+10E
+330
+104
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbMText
+ 10
+20.5
+ 20
+70.6
+ 30
+0.0
+ 40
+3.0
+ 71
+5
+  1
+41
+  7
+OpenSansCondensed-Light
+  0
+POINT
+  5
+10F
+330
+104
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+0.0
+ 20
+69.0
+ 30
+0.0
+  0
+POINT
+  5
+110
+330
+104
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+0.0
+ 20
+76.0
+ 30
+0.0
+  0
+POINT
+  5
+111
+330
+104
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+41.0
+ 20
+76.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+106
+330
+104
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+114
+330
+113
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D2
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D2
+  1
+
+  0
+LINE
+  5
+116
+330
+113
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-1.0
+ 20
+76.0
+ 30
+0.0
+ 11
+-8.0
+ 21
+76.0
+ 31
+0.0
+  0
+LINE
+  5
+117
+330
+113
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-1.0
+ 20
+122.3
+ 30
+0.0
+ 11
+-8.0
+ 21
+122.3
+ 31
+0.0
+  0
+INSERT
+  5
+118
+330
+113
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+-7.0
+ 20
+76.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+270.0
+  0
+INSERT
+  5
+11A
+330
+113
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+-7.0
+ 20
+122.3
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+90.0
+  0
+LINE
+  5
+11C
+330
+113
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-7.0
+ 20
+76.0
+ 30
+0.0
+ 11
+-7.0
+ 21
+122.3
+ 31
+0.0
+  0
+MTEXT
+  5
+11D
+330
+113
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbMText
+ 10
+-8.6
+ 20
+99.15
+ 30
+0.0
+ 40
+3.0
+ 71
+5
+  1
+46.3
+  7
+OpenSansCondensed-Light
+ 50
+90.0
+  0
+POINT
+  5
+11E
+330
+113
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+-7.0
+ 20
+76.0
+ 30
+0.0
+  0
+POINT
+  5
+11F
+330
+113
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+0.0
+ 20
+76.0
+ 30
+0.0
+  0
+POINT
+  5
+120
+330
+113
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+0.0
+ 20
+122.3
+ 30
+0.0
+  0
+ENDBLK
+  5
+115
+330
+113
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+188
+330
+187
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D3
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D3
+  1
+
+  0
+LINE
+  5
+18A
+330
+187
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0.0
+ 20
+-1.0
+ 30
+0.0
+ 11
+0.0
+ 21
+-8.0
+ 31
+0.0
+  0
+LINE
+  5
+18B
+330
+187
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+22.0
+ 20
+-1.0
+ 30
+0.0
+ 11
+22.0
+ 21
+-8.0
+ 31
+0.0
+  0
+INSERT
+  5
+18C
+330
+187
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+0.0
+ 20
+-7.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+180.0
+  0
+INSERT
+  5
+18E
+330
+187
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+22.0
+ 20
+-7.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+  0
+LINE
+  5
+190
+330
+187
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0.0
+ 20
+-7.0
+ 30
+0.0
+ 11
+22.0
+ 21
+-7.0
+ 31
+0.0
+  0
+MTEXT
+  5
+191
+330
+187
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbMText
+ 10
+11.0
+ 20
+-5.4
+ 30
+0.0
+ 40
+3.0
+ 71
+5
+  1
+22
+  7
+OpenSansCondensed-Light
+  0
+POINT
+  5
+192
+330
+187
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+0.0
+ 20
+-7.0
+ 30
+0.0
+  0
+POINT
+  5
+193
+330
+187
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  0
+POINT
+  5
+194
+330
+187
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+22.0
+ 20
+0.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+189
+330
+187
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+197
+330
+196
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D4
+  1
+
+  0
+LINE
+  5
+199
+330
+196
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-1.0
+ 20
+0.0
+ 30
+0.0
+ 11
+-8.0
+ 21
+0.0
+ 31
+0.0
+  0
+LINE
+  5
+19A
+330
+196
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-1.0
+ 20
+41.0
+ 30
+0.0
+ 11
+-8.0
+ 21
+41.0
+ 31
+0.0
+  0
+INSERT
+  5
+19B
+330
+196
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+-7.0
+ 20
+0.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+270.0
+  0
+INSERT
+  5
+19D
+330
+196
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+-7.0
+ 20
+41.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+90.0
+  0
+LINE
+  5
+19F
+330
+196
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-7.0
+ 20
+0.0
+ 30
+0.0
+ 11
+-7.0
+ 21
+41.0
+ 31
+0.0
+  0
+MTEXT
+  5
+1A0
+330
+196
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbMText
+ 10
+-8.6
+ 20
+20.5
+ 30
+0.0
+ 40
+3.0
+ 71
+5
+  1
+41
+  7
+OpenSansCondensed-Light
+ 50
+90.0
+  0
+POINT
+  5
+1A1
+330
+196
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+-7.0
+ 20
+0.0
+ 30
+0.0
+  0
+POINT
+  5
+1A2
+330
+196
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  0
+POINT
+  5
+1A3
+330
+196
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+0.0
+ 20
+41.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+198
+330
+196
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1F7
+330
+1F6
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D5
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D5
+  1
+
+  0
+LINE
+  5
+1F9
+330
+1F6
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+76.0
+ 20
+75.0
+ 30
+0.0
+ 11
+76.0
+ 21
+68.0
+ 31
+0.0
+  0
+LINE
+  5
+1FA
+330
+1F6
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+98.0
+ 20
+75.0
+ 30
+0.0
+ 11
+98.0
+ 21
+68.0
+ 31
+0.0
+  0
+INSERT
+  5
+1FB
+330
+1F6
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+76.0
+ 20
+69.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+180.0
+  0
+INSERT
+  5
+1FD
+330
+1F6
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+98.0
+ 20
+69.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+  0
+LINE
+  5
+1FF
+330
+1F6
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+76.0
+ 20
+69.0
+ 30
+0.0
+ 11
+98.0
+ 21
+69.0
+ 31
+0.0
+  0
+MTEXT
+  5
+200
+330
+1F6
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbMText
+ 10
+87.0
+ 20
+70.6
+ 30
+0.0
+ 40
+3.0
+ 71
+5
+  1
+22
+  7
+OpenSansCondensed-Light
+  0
+POINT
+  5
+201
+330
+1F6
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+76.0
+ 20
+69.0
+ 30
+0.0
+  0
+POINT
+  5
+202
+330
+1F6
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+76.0
+ 20
+76.0
+ 30
+0.0
+  0
+POINT
+  5
+203
+330
+1F6
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+98.0
+ 20
+76.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+1F8
+330
+1F6
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+206
+330
+205
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D6
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D6
+  1
+
+  0
+LINE
+  5
+208
+330
+205
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+75.0
+ 20
+76.0
+ 30
+0.0
+ 11
+68.0
+ 21
+76.0
+ 31
+0.0
+  0
+LINE
+  5
+209
+330
+205
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+75.0
+ 20
+122.3
+ 30
+0.0
+ 11
+68.0
+ 21
+122.3
+ 31
+0.0
+  0
+INSERT
+  5
+20A
+330
+205
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+69.0
+ 20
+76.0
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+270.0
+  0
+INSERT
+  5
+20C
+330
+205
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbBlockReference
+  2
+_ARCHTICK
+ 10
+69.0
+ 20
+122.3
+ 30
+0.0
+ 41
+2.5
+ 42
+2.5
+ 50
+90.0
+  0
+LINE
+  5
+20E
+330
+205
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+69.0
+ 20
+76.0
+ 30
+0.0
+ 11
+69.0
+ 21
+122.3
+ 31
+0.0
+  0
+MTEXT
+  5
+20F
+330
+205
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbMText
+ 10
+67.4
+ 20
+99.15
+ 30
+0.0
+ 40
+3.0
+ 71
+5
+  1
+46.3
+  7
+OpenSansCondensed-Light
+ 50
+90.0
+  0
+POINT
+  5
+210
+330
+205
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+69.0
+ 20
+76.0
+ 30
+0.0
+  0
+POINT
+  5
+211
+330
+205
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+76.0
+ 20
+76.0
+ 30
+0.0
+  0
+POINT
+  5
+212
+330
+205
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+76.0
+ 20
+122.3
+ 30
+0.0
+  0
+ENDBLK
+  5
+207
+330
+205
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+8E
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+4.100000000000001
+ 20
+76.0
+ 10
+4.100000000000001
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+8F
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+4.100000000000001
+ 20
+76.0
+ 10
+36.9
+ 20
+76.0
+  0
+LWPOLYLINE
+  5
+90
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.9
+ 20
+76.0
+ 10
+36.9
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+91
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.9
+ 20
+78.15
+ 10
+36.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+92
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+86.278220211292
+ 10
+36.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+93
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.9
+ 20
+86.278220211292
+ 10
+36.0
+ 20
+86.278220211292
+  0
+LWPOLYLINE
+  5
+94
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.9
+ 20
+88.021779788708
+ 10
+35.9
+ 20
+86.278220211292
+  0
+LWPOLYLINE
+  5
+95
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.9
+ 20
+88.021779788708
+ 10
+36.0
+ 20
+88.021779788708
+  0
+LWPOLYLINE
+  5
+96
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+98.278220211292
+ 10
+36.0
+ 20
+88.021779788708
+  0
+LWPOLYLINE
+  5
+97
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.9
+ 20
+98.278220211292
+ 10
+36.0
+ 20
+98.278220211292
+  0
+LWPOLYLINE
+  5
+98
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.9
+ 20
+100.021779788708
+ 10
+35.9
+ 20
+98.278220211292
+  0
+LWPOLYLINE
+  5
+99
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.9
+ 20
+100.021779788708
+ 10
+36.0
+ 20
+100.021779788708
+  0
+LWPOLYLINE
+  5
+9A
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+108.15
+ 10
+36.0
+ 20
+100.021779788708
+  0
+LWPOLYLINE
+  5
+9B
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.9
+ 20
+108.15
+ 10
+36.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+9C
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.9
+ 20
+108.15
+ 10
+36.9
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+9D
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+4.100000000000001
+ 20
+122.3
+ 10
+36.9
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+9E
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+4.100000000000001
+ 20
+108.15
+ 10
+4.100000000000001
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+9F
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+108.15
+ 10
+4.100000000000001
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+A0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+100.021779788708
+ 10
+5.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.1
+ 20
+100.021779788708
+ 10
+5.0
+ 20
+100.021779788708
+  0
+LWPOLYLINE
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.1
+ 20
+100.021779788708
+ 10
+5.1
+ 20
+98.278220211292
+  0
+LWPOLYLINE
+  5
+A3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.1
+ 20
+98.278220211292
+ 10
+5.0
+ 20
+98.278220211292
+  0
+LWPOLYLINE
+  5
+A4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+88.021779788708
+ 10
+5.0
+ 20
+98.278220211292
+  0
+LWPOLYLINE
+  5
+A5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.1
+ 20
+88.021779788708
+ 10
+5.0
+ 20
+88.021779788708
+  0
+LWPOLYLINE
+  5
+A6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.1
+ 20
+88.021779788708
+ 10
+5.1
+ 20
+86.278220211292
+  0
+LWPOLYLINE
+  5
+A7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.1
+ 20
+86.278220211292
+ 10
+5.0
+ 20
+86.278220211292
+  0
+LWPOLYLINE
+  5
+A8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+78.15
+ 10
+5.0
+ 20
+86.278220211292
+  0
+LWPOLYLINE
+  5
+A9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+78.15
+ 10
+4.100000000000001
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+AA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+34.5
+ 20
+78.4
+ 10
+6.5
+ 20
+78.4
+  0
+LWPOLYLINE
+  5
+AB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+6.5
+ 20
+78.4
+ 10
+6.5
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+AC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+34.5
+ 20
+119.9
+ 10
+6.5
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+AD
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+34.5
+ 20
+78.4
+ 10
+34.5
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+AE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+78.15
+ 10
+5.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+AF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+78.15
+ 10
+4.100000000000001
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+B0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+78.15
+ 10
+5.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+B1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.0
+ 20
+100.02177978870802
+ 10
+5.0
+ 20
+100.04998529399032
+ 10
+5.0
+ 20
+100.07819079927262
+ 10
+5.0
+ 20
+100.10639630455492
+ 10
+5.0
+ 20
+100.13460180983722
+ 10
+5.0
+ 20
+100.16280731511952
+ 10
+5.0
+ 20
+100.19101282040182
+ 10
+5.0
+ 20
+100.21921832568412
+ 10
+5.0
+ 20
+100.24742383096643
+ 10
+5.0
+ 20
+100.27562933624871
+ 10
+5.0
+ 20
+100.30383484153101
+ 10
+5.0
+ 20
+100.33204034681332
+ 10
+5.0
+ 20
+100.36024585209562
+ 10
+5.0
+ 20
+100.38845135737792
+ 10
+5.0
+ 20
+100.41665686266022
+ 10
+5.0
+ 20
+100.4448623679425
+ 10
+5.0
+ 20
+100.4730678732248
+ 10
+5.0
+ 20
+100.50127337850711
+ 10
+5.0
+ 20
+100.52947888378941
+ 10
+5.0
+ 20
+100.55768438907171
+ 10
+5.0
+ 20
+100.58588989435401
+ 10
+5.0
+ 20
+100.61409539963631
+ 10
+5.0
+ 20
+100.64230090491861
+ 10
+5.0
+ 20
+100.67050641020091
+ 10
+5.0
+ 20
+100.69871191548322
+ 10
+5.0
+ 20
+100.7269174207655
+ 10
+5.0
+ 20
+100.7551229260478
+ 10
+5.0
+ 20
+100.7833284313301
+ 10
+5.0
+ 20
+100.8115339366124
+ 10
+5.0
+ 20
+100.83973944189471
+ 10
+5.0
+ 20
+100.86794494717701
+ 10
+5.0
+ 20
+100.8961504524593
+ 10
+5.0
+ 20
+100.9243559577416
+ 10
+5.0
+ 20
+100.9525614630239
+ 10
+5.0
+ 20
+100.9807669683062
+ 10
+5.0
+ 20
+101.0089724735885
+ 10
+5.0
+ 20
+101.0371779788708
+ 10
+5.0
+ 20
+101.0653834841531
+ 10
+5.0
+ 20
+101.0935889894354
+ 10
+5.0
+ 20
+101.1217944947177
+ 10
+5.0
+ 20
+101.15
+  0
+LWPOLYLINE
+  5
+B2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.0
+ 20
+101.15
+ 10
+5.0
+ 20
+101.05
+ 10
+5.0
+ 20
+100.95
+ 10
+5.0
+ 20
+100.85
+ 10
+5.0
+ 20
+100.75
+ 10
+5.0
+ 20
+100.65
+ 10
+5.0
+ 20
+100.55
+ 10
+5.0
+ 20
+100.45
+ 10
+5.0
+ 20
+100.35
+ 10
+5.0
+ 20
+100.25
+ 10
+5.0
+ 20
+100.15
+ 10
+5.0
+ 20
+100.05
+ 10
+5.0
+ 20
+99.95
+ 10
+5.0
+ 20
+99.85
+ 10
+5.0
+ 20
+99.75
+ 10
+5.0
+ 20
+99.65
+ 10
+5.0
+ 20
+99.55
+ 10
+5.0
+ 20
+99.45
+ 10
+5.0
+ 20
+99.35
+ 10
+5.0
+ 20
+99.25
+ 10
+5.0
+ 20
+99.15
+ 10
+5.0
+ 20
+99.05
+ 10
+5.0
+ 20
+98.95
+ 10
+5.0
+ 20
+98.85
+ 10
+5.0
+ 20
+98.75
+ 10
+5.0
+ 20
+98.65
+ 10
+5.0
+ 20
+98.55
+ 10
+5.0
+ 20
+98.45
+ 10
+5.0
+ 20
+98.35
+ 10
+5.0
+ 20
+98.25
+ 10
+5.0
+ 20
+98.15
+ 10
+5.0
+ 20
+98.05
+ 10
+5.0
+ 20
+97.95
+ 10
+5.0
+ 20
+97.85
+ 10
+5.0
+ 20
+97.75
+ 10
+5.0
+ 20
+97.65
+ 10
+5.0
+ 20
+97.55
+ 10
+5.0
+ 20
+97.45
+ 10
+5.0
+ 20
+97.35
+ 10
+5.0
+ 20
+97.25
+ 10
+5.0
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+B3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.0
+ 20
+97.15
+ 10
+5.0
+ 20
+97.17820550528229
+ 10
+5.0
+ 20
+97.2064110105646
+ 10
+5.0
+ 20
+97.2346165158469
+ 10
+5.0
+ 20
+97.2628220211292
+ 10
+5.0
+ 20
+97.2910275264115
+ 10
+5.0
+ 20
+97.3192330316938
+ 10
+5.0
+ 20
+97.34743853697609
+ 10
+5.0
+ 20
+97.37564404225839
+ 10
+5.0
+ 20
+97.40384954754069
+ 10
+5.0
+ 20
+97.43205505282299
+ 10
+5.0
+ 20
+97.46026055810529
+ 10
+5.0
+ 20
+97.48846606338759
+ 10
+5.0
+ 20
+97.51667156866989
+ 10
+5.0
+ 20
+97.5448770739522
+ 10
+5.0
+ 20
+97.5730825792345
+ 10
+5.0
+ 20
+97.6012880845168
+ 10
+5.0
+ 20
+97.62949358979908
+ 10
+5.0
+ 20
+97.65769909508138
+ 10
+5.0
+ 20
+97.68590460036368
+ 10
+5.0
+ 20
+97.71411010564599
+ 10
+5.0
+ 20
+97.74231561092829
+ 10
+5.0
+ 20
+97.77052111621057
+ 10
+5.0
+ 20
+97.79872662149288
+ 10
+5.0
+ 20
+97.82693212677518
+ 10
+5.0
+ 20
+97.85513763205748
+ 10
+5.0
+ 20
+97.88334313733978
+ 10
+5.0
+ 20
+97.91154864262208
+ 10
+5.0
+ 20
+97.93975414790438
+ 10
+5.0
+ 20
+97.96795965318668
+ 10
+5.0
+ 20
+97.99616515846898
+ 10
+5.0
+ 20
+98.02437066375128
+ 10
+5.0
+ 20
+98.05257616903357
+ 10
+5.0
+ 20
+98.08078167431587
+ 10
+5.0
+ 20
+98.10898717959817
+ 10
+5.0
+ 20
+98.13719268488047
+ 10
+5.0
+ 20
+98.16539819016278
+ 10
+5.0
+ 20
+98.19360369544508
+ 10
+5.0
+ 20
+98.22180920072736
+ 10
+5.0
+ 20
+98.25001470600967
+ 10
+5.0
+ 20
+98.27822021129197
+  0
+LWPOLYLINE
+  5
+B4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.0
+ 20
+88.02177978870803
+ 10
+5.0
+ 20
+88.04998529399032
+ 10
+5.0
+ 20
+88.07819079927262
+ 10
+5.0
+ 20
+88.10639630455492
+ 10
+5.0
+ 20
+88.13460180983722
+ 10
+5.0
+ 20
+88.16280731511952
+ 10
+5.0
+ 20
+88.19101282040182
+ 10
+5.0
+ 20
+88.21921832568412
+ 10
+5.0
+ 20
+88.24742383096643
+ 10
+5.0
+ 20
+88.27562933624873
+ 10
+5.0
+ 20
+88.30383484153101
+ 10
+5.0
+ 20
+88.33204034681332
+ 10
+5.0
+ 20
+88.36024585209562
+ 10
+5.0
+ 20
+88.38845135737792
+ 10
+5.0
+ 20
+88.41665686266022
+ 10
+5.0
+ 20
+88.44486236794252
+ 10
+5.0
+ 20
+88.47306787322482
+ 10
+5.0
+ 20
+88.50127337850711
+ 10
+5.0
+ 20
+88.52947888378941
+ 10
+5.0
+ 20
+88.55768438907171
+ 10
+5.0
+ 20
+88.58588989435401
+ 10
+5.0
+ 20
+88.61409539963631
+ 10
+5.0
+ 20
+88.64230090491861
+ 10
+5.0
+ 20
+88.67050641020091
+ 10
+5.0
+ 20
+88.69871191548322
+ 10
+5.0
+ 20
+88.72691742076552
+ 10
+5.0
+ 20
+88.7551229260478
+ 10
+5.0
+ 20
+88.7833284313301
+ 10
+5.0
+ 20
+88.8115339366124
+ 10
+5.0
+ 20
+88.83973944189471
+ 10
+5.0
+ 20
+88.86794494717701
+ 10
+5.0
+ 20
+88.89615045245931
+ 10
+5.0
+ 20
+88.92435595774161
+ 10
+5.0
+ 20
+88.9525614630239
+ 10
+5.0
+ 20
+88.9807669683062
+ 10
+5.0
+ 20
+89.0089724735885
+ 10
+5.0
+ 20
+89.0371779788708
+ 10
+5.0
+ 20
+89.0653834841531
+ 10
+5.0
+ 20
+89.0935889894354
+ 10
+5.0
+ 20
+89.1217944947177
+ 10
+5.0
+ 20
+89.15
+  0
+LWPOLYLINE
+  5
+B5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.0
+ 20
+89.15
+ 10
+5.0
+ 20
+89.05
+ 10
+5.0
+ 20
+88.95
+ 10
+5.0
+ 20
+88.85
+ 10
+5.0
+ 20
+88.75
+ 10
+5.0
+ 20
+88.65
+ 10
+5.0
+ 20
+88.55
+ 10
+5.0
+ 20
+88.45
+ 10
+5.0
+ 20
+88.35
+ 10
+5.0
+ 20
+88.25
+ 10
+5.0
+ 20
+88.15
+ 10
+5.0
+ 20
+88.05
+ 10
+5.0
+ 20
+87.95
+ 10
+5.0
+ 20
+87.85
+ 10
+5.0
+ 20
+87.75
+ 10
+5.0
+ 20
+87.65
+ 10
+5.0
+ 20
+87.55
+ 10
+5.0
+ 20
+87.45
+ 10
+5.0
+ 20
+87.35
+ 10
+5.0
+ 20
+87.25
+ 10
+5.0
+ 20
+87.15
+ 10
+5.0
+ 20
+87.05
+ 10
+5.0
+ 20
+86.95
+ 10
+5.0
+ 20
+86.85
+ 10
+5.0
+ 20
+86.75
+ 10
+5.0
+ 20
+86.65
+ 10
+5.0
+ 20
+86.55
+ 10
+5.0
+ 20
+86.45
+ 10
+5.0
+ 20
+86.35
+ 10
+5.0
+ 20
+86.25
+ 10
+5.0
+ 20
+86.15
+ 10
+5.0
+ 20
+86.05
+ 10
+5.0
+ 20
+85.95
+ 10
+5.0
+ 20
+85.85
+ 10
+5.0
+ 20
+85.75
+ 10
+5.0
+ 20
+85.65
+ 10
+5.0
+ 20
+85.55
+ 10
+5.0
+ 20
+85.45
+ 10
+5.0
+ 20
+85.35
+ 10
+5.0
+ 20
+85.25
+ 10
+5.0
+ 20
+85.15
+  0
+LWPOLYLINE
+  5
+B6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.0
+ 20
+85.15
+ 10
+5.0
+ 20
+85.1782055052823
+ 10
+5.0
+ 20
+85.2064110105646
+ 10
+5.0
+ 20
+85.2346165158469
+ 10
+5.0
+ 20
+85.2628220211292
+ 10
+5.0
+ 20
+85.2910275264115
+ 10
+5.0
+ 20
+85.3192330316938
+ 10
+5.0
+ 20
+85.3474385369761
+ 10
+5.0
+ 20
+85.3756440422584
+ 10
+5.0
+ 20
+85.40384954754069
+ 10
+5.0
+ 20
+85.43205505282299
+ 10
+5.0
+ 20
+85.46026055810529
+ 10
+5.0
+ 20
+85.48846606338759
+ 10
+5.0
+ 20
+85.51667156866989
+ 10
+5.0
+ 20
+85.5448770739522
+ 10
+5.0
+ 20
+85.5730825792345
+ 10
+5.0
+ 20
+85.6012880845168
+ 10
+5.0
+ 20
+85.6294935897991
+ 10
+5.0
+ 20
+85.65769909508138
+ 10
+5.0
+ 20
+85.68590460036368
+ 10
+5.0
+ 20
+85.71411010564599
+ 10
+5.0
+ 20
+85.74231561092829
+ 10
+5.0
+ 20
+85.77052111621059
+ 10
+5.0
+ 20
+85.79872662149289
+ 10
+5.0
+ 20
+85.82693212677518
+ 10
+5.0
+ 20
+85.85513763205748
+ 10
+5.0
+ 20
+85.88334313733978
+ 10
+5.0
+ 20
+85.91154864262208
+ 10
+5.0
+ 20
+85.93975414790438
+ 10
+5.0
+ 20
+85.96795965318668
+ 10
+5.0
+ 20
+85.99616515846898
+ 10
+5.0
+ 20
+86.02437066375128
+ 10
+5.0
+ 20
+86.05257616903359
+ 10
+5.0
+ 20
+86.08078167431587
+ 10
+5.0
+ 20
+86.10898717959817
+ 10
+5.0
+ 20
+86.13719268488047
+ 10
+5.0
+ 20
+86.16539819016278
+ 10
+5.0
+ 20
+86.19360369544508
+ 10
+5.0
+ 20
+86.22180920072738
+ 10
+5.0
+ 20
+86.25001470600968
+ 10
+5.0
+ 20
+86.27822021129197
+  0
+LWPOLYLINE
+  5
+B7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.1
+ 20
+87.15
+ 10
+5.1
+ 20
+87.1717944947177
+ 10
+5.1
+ 20
+87.1935889894354
+ 10
+5.1
+ 20
+87.21538348415311
+ 10
+5.1
+ 20
+87.2371779788708
+ 10
+5.1
+ 20
+87.2589724735885
+ 10
+5.1
+ 20
+87.28076696830621
+ 10
+5.1
+ 20
+87.3025614630239
+ 10
+5.1
+ 20
+87.3243559577416
+ 10
+5.1
+ 20
+87.34615045245931
+ 10
+5.1
+ 20
+87.36794494717701
+ 10
+5.1
+ 20
+87.3897394418947
+ 10
+5.1
+ 20
+87.41153393661241
+ 10
+5.1
+ 20
+87.43332843133011
+ 10
+5.1
+ 20
+87.4551229260478
+ 10
+5.1
+ 20
+87.47691742076552
+ 10
+5.1
+ 20
+87.49871191548321
+ 10
+5.1
+ 20
+87.52050641020091
+ 10
+5.1
+ 20
+87.54230090491862
+ 10
+5.1
+ 20
+87.56409539963632
+ 10
+5.1
+ 20
+87.58588989435401
+ 10
+5.1
+ 20
+87.60768438907172
+ 10
+5.1
+ 20
+87.62947888378942
+ 10
+5.1
+ 20
+87.65127337850711
+ 10
+5.1
+ 20
+87.67306787322481
+ 10
+5.1
+ 20
+87.69486236794252
+ 10
+5.1
+ 20
+87.71665686266022
+ 10
+5.1
+ 20
+87.73845135737791
+ 10
+5.1
+ 20
+87.76024585209562
+ 10
+5.1
+ 20
+87.78204034681332
+ 10
+5.1
+ 20
+87.80383484153101
+ 10
+5.1
+ 20
+87.82562933624872
+ 10
+5.1
+ 20
+87.84742383096642
+ 10
+5.1
+ 20
+87.86921832568412
+ 10
+5.1
+ 20
+87.89101282040183
+ 10
+5.1
+ 20
+87.91280731511952
+ 10
+5.1
+ 20
+87.93460180983722
+ 10
+5.1
+ 20
+87.95639630455493
+ 10
+5.1
+ 20
+87.97819079927262
+ 10
+5.1
+ 20
+87.99998529399032
+ 10
+5.1
+ 20
+88.02177978870803
+  0
+LWPOLYLINE
+  5
+B8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.1
+ 20
+86.27822021129197
+ 10
+5.1
+ 20
+86.30001470600968
+ 10
+5.1
+ 20
+86.32180920072737
+ 10
+5.1
+ 20
+86.34360369544507
+ 10
+5.1
+ 20
+86.36539819016278
+ 10
+5.1
+ 20
+86.38719268488047
+ 10
+5.1
+ 20
+86.40898717959817
+ 10
+5.1
+ 20
+86.43078167431588
+ 10
+5.1
+ 20
+86.45257616903358
+ 10
+5.1
+ 20
+86.47437066375127
+ 10
+5.1
+ 20
+86.49616515846898
+ 10
+5.1
+ 20
+86.51795965318668
+ 10
+5.1
+ 20
+86.53975414790438
+ 10
+5.1
+ 20
+86.56154864262209
+ 10
+5.1
+ 20
+86.58334313733978
+ 10
+5.1
+ 20
+86.60513763205748
+ 10
+5.1
+ 20
+86.62693212677519
+ 10
+5.1
+ 20
+86.64872662149288
+ 10
+5.1
+ 20
+86.67052111621058
+ 10
+5.1
+ 20
+86.69231561092829
+ 10
+5.1
+ 20
+86.71411010564599
+ 10
+5.1
+ 20
+86.73590460036368
+ 10
+5.1
+ 20
+86.75769909508139
+ 10
+5.1
+ 20
+86.77949358979909
+ 10
+5.1
+ 20
+86.80128808451678
+ 10
+5.1
+ 20
+86.8230825792345
+ 10
+5.1
+ 20
+86.84487707395219
+ 10
+5.1
+ 20
+86.86667156866989
+ 10
+5.1
+ 20
+86.8884660633876
+ 10
+5.1
+ 20
+86.91026055810529
+ 10
+5.1
+ 20
+86.93205505282299
+ 10
+5.1
+ 20
+86.9538495475407
+ 10
+5.1
+ 20
+86.9756440422584
+ 10
+5.1
+ 20
+86.99743853697609
+ 10
+5.1
+ 20
+87.0192330316938
+ 10
+5.1
+ 20
+87.0410275264115
+ 10
+5.1
+ 20
+87.0628220211292
+ 10
+5.1
+ 20
+87.0846165158469
+ 10
+5.1
+ 20
+87.1064110105646
+ 10
+5.1
+ 20
+87.1282055052823
+ 10
+5.1
+ 20
+87.15
+  0
+LWPOLYLINE
+  5
+B9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+0.0
+ 20
+87.15
+ 10
+0.0
+ 20
+87.1
+ 10
+0.0
+ 20
+87.05
+ 10
+0.0
+ 20
+87.0
+ 10
+0.0
+ 20
+86.95
+ 10
+0.0
+ 20
+86.9
+ 10
+0.0
+ 20
+86.85
+ 10
+0.0
+ 20
+86.8
+ 10
+0.0
+ 20
+86.75
+ 10
+0.0
+ 20
+86.7
+ 10
+0.0
+ 20
+86.65
+ 10
+0.0
+ 20
+86.6
+ 10
+0.0
+ 20
+86.55
+ 10
+0.0
+ 20
+86.5
+ 10
+0.0
+ 20
+86.45
+ 10
+0.0
+ 20
+86.4
+ 10
+0.0
+ 20
+86.35
+ 10
+0.0
+ 20
+86.3
+ 10
+0.0
+ 20
+86.25
+ 10
+0.0
+ 20
+86.2
+ 10
+0.0
+ 20
+86.15
+ 10
+0.0
+ 20
+86.1
+ 10
+0.0
+ 20
+86.05
+ 10
+0.0
+ 20
+86.0
+ 10
+0.0
+ 20
+85.95
+ 10
+0.0
+ 20
+85.9
+ 10
+0.0
+ 20
+85.85
+ 10
+0.0
+ 20
+85.8
+ 10
+0.0
+ 20
+85.75
+ 10
+0.0
+ 20
+85.7
+ 10
+0.0
+ 20
+85.65
+ 10
+0.0
+ 20
+85.6
+ 10
+0.0
+ 20
+85.55
+ 10
+0.0
+ 20
+85.5
+ 10
+0.0
+ 20
+85.45
+ 10
+0.0
+ 20
+85.4
+ 10
+0.0
+ 20
+85.35
+ 10
+0.0
+ 20
+85.3
+ 10
+0.0
+ 20
+85.25
+ 10
+0.0
+ 20
+85.2
+ 10
+0.0
+ 20
+85.15
+  0
+LWPOLYLINE
+  5
+BA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+0.0
+ 20
+85.15
+ 10
+0.0
+ 20
+85.25
+ 10
+0.0
+ 20
+85.35
+ 10
+0.0
+ 20
+85.45
+ 10
+0.0
+ 20
+85.55
+ 10
+0.0
+ 20
+85.65
+ 10
+0.0
+ 20
+85.75
+ 10
+0.0
+ 20
+85.85
+ 10
+0.0
+ 20
+85.95
+ 10
+0.0
+ 20
+86.05
+ 10
+0.0
+ 20
+86.15
+ 10
+0.0
+ 20
+86.25
+ 10
+0.0
+ 20
+86.35
+ 10
+0.0
+ 20
+86.45
+ 10
+0.0
+ 20
+86.55
+ 10
+0.0
+ 20
+86.65
+ 10
+0.0
+ 20
+86.75
+ 10
+0.0
+ 20
+86.85
+ 10
+0.0
+ 20
+86.95
+ 10
+0.0
+ 20
+87.05
+ 10
+0.0
+ 20
+87.15000000000083
+ 10
+0.0
+ 20
+87.25
+ 10
+0.0
+ 20
+87.35
+ 10
+0.0
+ 20
+87.45
+ 10
+0.0
+ 20
+87.55
+ 10
+0.0
+ 20
+87.65
+ 10
+0.0
+ 20
+87.75
+ 10
+0.0
+ 20
+87.85
+ 10
+0.0
+ 20
+87.95
+ 10
+0.0
+ 20
+88.05
+ 10
+0.0
+ 20
+88.15
+ 10
+0.0
+ 20
+88.25
+ 10
+0.0
+ 20
+88.35
+ 10
+0.0
+ 20
+88.45
+ 10
+0.0
+ 20
+88.55
+ 10
+0.0
+ 20
+88.65
+ 10
+0.0
+ 20
+88.75
+ 10
+0.0
+ 20
+88.85
+ 10
+0.0
+ 20
+88.95
+ 10
+0.0
+ 20
+89.05
+ 10
+0.0
+ 20
+89.15
+  0
+LWPOLYLINE
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+0.0
+ 20
+89.15
+ 10
+0.0
+ 20
+89.1
+ 10
+0.0
+ 20
+89.05
+ 10
+0.0
+ 20
+89.0
+ 10
+0.0
+ 20
+88.95
+ 10
+0.0
+ 20
+88.9
+ 10
+0.0
+ 20
+88.85
+ 10
+0.0
+ 20
+88.8
+ 10
+0.0
+ 20
+88.75
+ 10
+0.0
+ 20
+88.7
+ 10
+0.0
+ 20
+88.65
+ 10
+0.0
+ 20
+88.6
+ 10
+0.0
+ 20
+88.55
+ 10
+0.0
+ 20
+88.5
+ 10
+0.0
+ 20
+88.45
+ 10
+0.0
+ 20
+88.4
+ 10
+0.0
+ 20
+88.35
+ 10
+0.0
+ 20
+88.3
+ 10
+0.0
+ 20
+88.25
+ 10
+0.0
+ 20
+88.2
+ 10
+0.0
+ 20
+88.15
+ 10
+0.0
+ 20
+88.1
+ 10
+0.0
+ 20
+88.05
+ 10
+0.0
+ 20
+88.0
+ 10
+0.0
+ 20
+87.95
+ 10
+0.0
+ 20
+87.9
+ 10
+0.0
+ 20
+87.85
+ 10
+0.0
+ 20
+87.8
+ 10
+0.0
+ 20
+87.75
+ 10
+0.0
+ 20
+87.7
+ 10
+0.0
+ 20
+87.65
+ 10
+0.0
+ 20
+87.6
+ 10
+0.0
+ 20
+87.55
+ 10
+0.0
+ 20
+87.5
+ 10
+0.0
+ 20
+87.45
+ 10
+0.0
+ 20
+87.4
+ 10
+0.0
+ 20
+87.35
+ 10
+0.0
+ 20
+87.3
+ 10
+0.0
+ 20
+87.25
+ 10
+0.0
+ 20
+87.2
+ 10
+0.0
+ 20
+87.15
+  0
+LWPOLYLINE
+  5
+BC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.1
+ 20
+99.15
+ 10
+5.1
+ 20
+99.1717944947177
+ 10
+5.1
+ 20
+99.1935889894354
+ 10
+5.1
+ 20
+99.21538348415311
+ 10
+5.1
+ 20
+99.2371779788708
+ 10
+5.1
+ 20
+99.2589724735885
+ 10
+5.1
+ 20
+99.28076696830621
+ 10
+5.1
+ 20
+99.3025614630239
+ 10
+5.1
+ 20
+99.3243559577416
+ 10
+5.1
+ 20
+99.34615045245931
+ 10
+5.1
+ 20
+99.36794494717701
+ 10
+5.1
+ 20
+99.3897394418947
+ 10
+5.1
+ 20
+99.41153393661241
+ 10
+5.1
+ 20
+99.43332843133011
+ 10
+5.1
+ 20
+99.4551229260478
+ 10
+5.1
+ 20
+99.4769174207655
+ 10
+5.1
+ 20
+99.49871191548321
+ 10
+5.1
+ 20
+99.52050641020091
+ 10
+5.1
+ 20
+99.5423009049186
+ 10
+5.1
+ 20
+99.56409539963632
+ 10
+5.1
+ 20
+99.58588989435401
+ 10
+5.1
+ 20
+99.60768438907171
+ 10
+5.1
+ 20
+99.62947888378942
+ 10
+5.1
+ 20
+99.65127337850711
+ 10
+5.1
+ 20
+99.67306787322481
+ 10
+5.1
+ 20
+99.6948623679425
+ 10
+5.1
+ 20
+99.71665686266022
+ 10
+5.1
+ 20
+99.73845135737791
+ 10
+5.1
+ 20
+99.76024585209561
+ 10
+5.1
+ 20
+99.78204034681332
+ 10
+5.1
+ 20
+99.80383484153101
+ 10
+5.1
+ 20
+99.82562933624871
+ 10
+5.1
+ 20
+99.84742383096642
+ 10
+5.1
+ 20
+99.86921832568412
+ 10
+5.1
+ 20
+99.89101282040181
+ 10
+5.1
+ 20
+99.91280731511952
+ 10
+5.1
+ 20
+99.93460180983722
+ 10
+5.1
+ 20
+99.95639630455491
+ 10
+5.1
+ 20
+99.97819079927262
+ 10
+5.1
+ 20
+99.99998529399032
+ 10
+5.1
+ 20
+100.02177978870802
+  0
+LWPOLYLINE
+  5
+BD
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+5.1
+ 20
+98.27822021129197
+ 10
+5.1
+ 20
+98.30001470600968
+ 10
+5.1
+ 20
+98.32180920072737
+ 10
+5.1
+ 20
+98.34360369544507
+ 10
+5.1
+ 20
+98.36539819016278
+ 10
+5.1
+ 20
+98.38719268488047
+ 10
+5.1
+ 20
+98.40898717959817
+ 10
+5.1
+ 20
+98.43078167431588
+ 10
+5.1
+ 20
+98.45257616903358
+ 10
+5.1
+ 20
+98.47437066375127
+ 10
+5.1
+ 20
+98.49616515846898
+ 10
+5.1
+ 20
+98.51795965318668
+ 10
+5.1
+ 20
+98.53975414790438
+ 10
+5.1
+ 20
+98.56154864262209
+ 10
+5.1
+ 20
+98.58334313733978
+ 10
+5.1
+ 20
+98.60513763205748
+ 10
+5.1
+ 20
+98.62693212677519
+ 10
+5.1
+ 20
+98.64872662149288
+ 10
+5.1
+ 20
+98.67052111621058
+ 10
+5.1
+ 20
+98.69231561092829
+ 10
+5.1
+ 20
+98.71411010564599
+ 10
+5.1
+ 20
+98.73590460036368
+ 10
+5.1
+ 20
+98.75769909508139
+ 10
+5.1
+ 20
+98.77949358979909
+ 10
+5.1
+ 20
+98.80128808451678
+ 10
+5.1
+ 20
+98.8230825792345
+ 10
+5.1
+ 20
+98.84487707395219
+ 10
+5.1
+ 20
+98.86667156866989
+ 10
+5.1
+ 20
+98.8884660633876
+ 10
+5.1
+ 20
+98.91026055810529
+ 10
+5.1
+ 20
+98.93205505282299
+ 10
+5.1
+ 20
+98.9538495475407
+ 10
+5.1
+ 20
+98.9756440422584
+ 10
+5.1
+ 20
+98.99743853697609
+ 10
+5.1
+ 20
+99.0192330316938
+ 10
+5.1
+ 20
+99.0410275264115
+ 10
+5.1
+ 20
+99.0628220211292
+ 10
+5.1
+ 20
+99.0846165158469
+ 10
+5.1
+ 20
+99.1064110105646
+ 10
+5.1
+ 20
+99.1282055052823
+ 10
+5.1
+ 20
+99.15
+  0
+LWPOLYLINE
+  5
+BE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+0.0
+ 20
+99.15
+ 10
+0.0
+ 20
+99.1
+ 10
+0.0
+ 20
+99.05
+ 10
+0.0
+ 20
+99.0
+ 10
+0.0
+ 20
+98.95
+ 10
+0.0
+ 20
+98.9
+ 10
+0.0
+ 20
+98.85
+ 10
+0.0
+ 20
+98.8
+ 10
+0.0
+ 20
+98.75
+ 10
+0.0
+ 20
+98.7
+ 10
+0.0
+ 20
+98.65
+ 10
+0.0
+ 20
+98.6
+ 10
+0.0
+ 20
+98.55
+ 10
+0.0
+ 20
+98.5
+ 10
+0.0
+ 20
+98.45
+ 10
+0.0
+ 20
+98.4
+ 10
+0.0
+ 20
+98.35
+ 10
+0.0
+ 20
+98.3
+ 10
+0.0
+ 20
+98.25
+ 10
+0.0
+ 20
+98.2
+ 10
+0.0
+ 20
+98.15
+ 10
+0.0
+ 20
+98.1
+ 10
+0.0
+ 20
+98.05
+ 10
+0.0
+ 20
+98.0
+ 10
+0.0
+ 20
+97.95
+ 10
+0.0
+ 20
+97.9
+ 10
+0.0
+ 20
+97.85
+ 10
+0.0
+ 20
+97.8
+ 10
+0.0
+ 20
+97.75
+ 10
+0.0
+ 20
+97.7
+ 10
+0.0
+ 20
+97.65
+ 10
+0.0
+ 20
+97.6
+ 10
+0.0
+ 20
+97.55
+ 10
+0.0
+ 20
+97.5
+ 10
+0.0
+ 20
+97.45
+ 10
+0.0
+ 20
+97.4
+ 10
+0.0
+ 20
+97.35
+ 10
+0.0
+ 20
+97.3
+ 10
+0.0
+ 20
+97.25
+ 10
+0.0
+ 20
+97.2
+ 10
+0.0
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+BF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+0.0
+ 20
+97.15
+ 10
+0.0
+ 20
+97.25
+ 10
+0.0
+ 20
+97.35
+ 10
+0.0
+ 20
+97.45
+ 10
+0.0
+ 20
+97.55
+ 10
+0.0
+ 20
+97.65
+ 10
+0.0
+ 20
+97.75
+ 10
+0.0
+ 20
+97.85
+ 10
+0.0
+ 20
+97.95
+ 10
+0.0
+ 20
+98.05
+ 10
+0.0
+ 20
+98.15
+ 10
+0.0
+ 20
+98.25
+ 10
+0.0
+ 20
+98.35
+ 10
+0.0
+ 20
+98.45
+ 10
+0.0
+ 20
+98.55
+ 10
+0.0
+ 20
+98.65
+ 10
+0.0
+ 20
+98.75
+ 10
+0.0
+ 20
+98.85
+ 10
+0.0
+ 20
+98.95
+ 10
+0.0
+ 20
+99.05
+ 10
+0.0
+ 20
+99.15000000000083
+ 10
+0.0
+ 20
+99.25
+ 10
+0.0
+ 20
+99.35
+ 10
+0.0
+ 20
+99.45
+ 10
+0.0
+ 20
+99.55
+ 10
+0.0
+ 20
+99.65
+ 10
+0.0
+ 20
+99.75
+ 10
+0.0
+ 20
+99.85
+ 10
+0.0
+ 20
+99.95
+ 10
+0.0
+ 20
+100.05
+ 10
+0.0
+ 20
+100.15
+ 10
+0.0
+ 20
+100.25
+ 10
+0.0
+ 20
+100.35
+ 10
+0.0
+ 20
+100.45
+ 10
+0.0
+ 20
+100.55
+ 10
+0.0
+ 20
+100.65
+ 10
+0.0
+ 20
+100.75
+ 10
+0.0
+ 20
+100.85
+ 10
+0.0
+ 20
+100.95
+ 10
+0.0
+ 20
+101.05
+ 10
+0.0
+ 20
+101.15
+  0
+LWPOLYLINE
+  5
+C0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+0.0
+ 20
+101.15
+ 10
+0.0
+ 20
+101.1
+ 10
+0.0
+ 20
+101.05
+ 10
+0.0
+ 20
+101.0
+ 10
+0.0
+ 20
+100.95
+ 10
+0.0
+ 20
+100.9
+ 10
+0.0
+ 20
+100.85
+ 10
+0.0
+ 20
+100.8
+ 10
+0.0
+ 20
+100.75
+ 10
+0.0
+ 20
+100.7
+ 10
+0.0
+ 20
+100.65
+ 10
+0.0
+ 20
+100.6
+ 10
+0.0
+ 20
+100.55
+ 10
+0.0
+ 20
+100.5
+ 10
+0.0
+ 20
+100.45
+ 10
+0.0
+ 20
+100.4
+ 10
+0.0
+ 20
+100.35
+ 10
+0.0
+ 20
+100.3
+ 10
+0.0
+ 20
+100.25
+ 10
+0.0
+ 20
+100.2
+ 10
+0.0
+ 20
+100.15
+ 10
+0.0
+ 20
+100.1
+ 10
+0.0
+ 20
+100.05
+ 10
+0.0
+ 20
+100.0
+ 10
+0.0
+ 20
+99.95
+ 10
+0.0
+ 20
+99.9
+ 10
+0.0
+ 20
+99.85
+ 10
+0.0
+ 20
+99.8
+ 10
+0.0
+ 20
+99.75
+ 10
+0.0
+ 20
+99.7
+ 10
+0.0
+ 20
+99.65
+ 10
+0.0
+ 20
+99.6
+ 10
+0.0
+ 20
+99.55
+ 10
+0.0
+ 20
+99.5
+ 10
+0.0
+ 20
+99.45
+ 10
+0.0
+ 20
+99.4
+ 10
+0.0
+ 20
+99.35
+ 10
+0.0
+ 20
+99.3
+ 10
+0.0
+ 20
+99.25
+ 10
+0.0
+ 20
+99.2
+ 10
+0.0
+ 20
+99.15
+  0
+LWPOLYLINE
+  5
+C1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+108.15
+ 10
+5.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+C2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+108.15
+ 10
+4.100000000000001
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+C3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+108.15
+ 10
+41.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+C4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.9
+ 20
+108.15
+ 10
+36.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+C5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+78.15
+ 10
+36.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+C6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+36.0
+ 20
+98.27822021129197
+ 10
+36.0
+ 20
+98.25001470600968
+ 10
+36.0
+ 20
+98.22180920072738
+ 10
+36.0
+ 20
+98.19360369544508
+ 10
+36.0
+ 20
+98.16539819016278
+ 10
+36.0
+ 20
+98.13719268488047
+ 10
+36.0
+ 20
+98.10898717959817
+ 10
+36.0
+ 20
+98.08078167431589
+ 10
+36.0
+ 20
+98.05257616903359
+ 10
+36.0
+ 20
+98.02437066375128
+ 10
+36.0
+ 20
+97.99616515846898
+ 10
+36.0
+ 20
+97.96795965318668
+ 10
+36.0
+ 20
+97.93975414790438
+ 10
+36.0
+ 20
+97.91154864262208
+ 10
+36.0
+ 20
+97.88334313733978
+ 10
+36.0
+ 20
+97.85513763205748
+ 10
+36.0
+ 20
+97.82693212677518
+ 10
+36.0
+ 20
+97.79872662149288
+ 10
+36.0
+ 20
+97.77052111621059
+ 10
+36.0
+ 20
+97.74231561092829
+ 10
+36.0
+ 20
+97.71411010564599
+ 10
+36.0
+ 20
+97.68590460036368
+ 10
+36.0
+ 20
+97.65769909508138
+ 10
+36.0
+ 20
+97.6294935897991
+ 10
+36.0
+ 20
+97.6012880845168
+ 10
+36.0
+ 20
+97.5730825792345
+ 10
+36.0
+ 20
+97.5448770739522
+ 10
+36.0
+ 20
+97.51667156866989
+ 10
+36.0
+ 20
+97.48846606338759
+ 10
+36.0
+ 20
+97.46026055810529
+ 10
+36.0
+ 20
+97.43205505282299
+ 10
+36.0
+ 20
+97.40384954754069
+ 10
+36.0
+ 20
+97.37564404225839
+ 10
+36.0
+ 20
+97.3474385369761
+ 10
+36.0
+ 20
+97.3192330316938
+ 10
+36.0
+ 20
+97.2910275264115
+ 10
+36.0
+ 20
+97.2628220211292
+ 10
+36.0
+ 20
+97.2346165158469
+ 10
+36.0
+ 20
+97.2064110105646
+ 10
+36.0
+ 20
+97.17820550528229
+ 10
+36.0
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+36.0
+ 20
+97.15
+ 10
+36.0
+ 20
+97.25
+ 10
+36.0
+ 20
+97.35
+ 10
+36.0
+ 20
+97.45
+ 10
+36.0
+ 20
+97.55
+ 10
+36.0
+ 20
+97.65
+ 10
+36.0
+ 20
+97.75
+ 10
+36.0
+ 20
+97.85
+ 10
+36.0
+ 20
+97.95
+ 10
+36.0
+ 20
+98.05
+ 10
+36.0
+ 20
+98.15
+ 10
+36.0
+ 20
+98.25
+ 10
+36.0
+ 20
+98.35
+ 10
+36.0
+ 20
+98.45
+ 10
+36.0
+ 20
+98.55
+ 10
+36.0
+ 20
+98.65
+ 10
+36.0
+ 20
+98.75
+ 10
+36.0
+ 20
+98.85
+ 10
+36.0
+ 20
+98.95
+ 10
+36.0
+ 20
+99.05
+ 10
+36.0
+ 20
+99.15000000000083
+ 10
+36.0
+ 20
+99.25
+ 10
+36.0
+ 20
+99.35
+ 10
+36.0
+ 20
+99.45
+ 10
+36.0
+ 20
+99.55
+ 10
+36.0
+ 20
+99.65
+ 10
+36.0
+ 20
+99.75
+ 10
+36.0
+ 20
+99.85
+ 10
+36.0
+ 20
+99.95
+ 10
+36.0
+ 20
+100.05
+ 10
+36.0
+ 20
+100.15
+ 10
+36.0
+ 20
+100.25
+ 10
+36.0
+ 20
+100.35
+ 10
+36.0
+ 20
+100.45
+ 10
+36.0
+ 20
+100.55
+ 10
+36.0
+ 20
+100.65
+ 10
+36.0
+ 20
+100.75
+ 10
+36.0
+ 20
+100.85
+ 10
+36.0
+ 20
+100.95
+ 10
+36.0
+ 20
+101.05
+ 10
+36.0
+ 20
+101.15
+  0
+LWPOLYLINE
+  5
+C8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+36.0
+ 20
+101.15
+ 10
+36.0
+ 20
+101.1217944947177
+ 10
+36.0
+ 20
+101.0935889894354
+ 10
+36.0
+ 20
+101.0653834841531
+ 10
+36.0
+ 20
+101.0371779788708
+ 10
+36.0
+ 20
+101.0089724735885
+ 10
+36.0
+ 20
+100.9807669683062
+ 10
+36.0
+ 20
+100.9525614630239
+ 10
+36.0
+ 20
+100.9243559577416
+ 10
+36.0
+ 20
+100.89615045245931
+ 10
+36.0
+ 20
+100.86794494717701
+ 10
+36.0
+ 20
+100.83973944189471
+ 10
+36.0
+ 20
+100.8115339366124
+ 10
+36.0
+ 20
+100.7833284313301
+ 10
+36.0
+ 20
+100.7551229260478
+ 10
+36.0
+ 20
+100.72691742076552
+ 10
+36.0
+ 20
+100.69871191548322
+ 10
+36.0
+ 20
+100.67050641020091
+ 10
+36.0
+ 20
+100.64230090491861
+ 10
+36.0
+ 20
+100.61409539963631
+ 10
+36.0
+ 20
+100.58588989435401
+ 10
+36.0
+ 20
+100.55768438907171
+ 10
+36.0
+ 20
+100.52947888378941
+ 10
+36.0
+ 20
+100.50127337850711
+ 10
+36.0
+ 20
+100.4730678732248
+ 10
+36.0
+ 20
+100.44486236794252
+ 10
+36.0
+ 20
+100.41665686266022
+ 10
+36.0
+ 20
+100.38845135737792
+ 10
+36.0
+ 20
+100.36024585209562
+ 10
+36.0
+ 20
+100.33204034681332
+ 10
+36.0
+ 20
+100.30383484153103
+ 10
+36.0
+ 20
+100.27562933624873
+ 10
+36.0
+ 20
+100.24742383096643
+ 10
+36.0
+ 20
+100.21921832568412
+ 10
+36.0
+ 20
+100.19101282040182
+ 10
+36.0
+ 20
+100.16280731511952
+ 10
+36.0
+ 20
+100.13460180983722
+ 10
+36.0
+ 20
+100.10639630455492
+ 10
+36.0
+ 20
+100.07819079927262
+ 10
+36.0
+ 20
+100.04998529399033
+ 10
+36.0
+ 20
+100.02177978870803
+  0
+LWPOLYLINE
+  5
+C9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+36.0
+ 20
+86.27822021129198
+ 10
+36.0
+ 20
+86.25001470600968
+ 10
+36.0
+ 20
+86.22180920072738
+ 10
+36.0
+ 20
+86.19360369544508
+ 10
+36.0
+ 20
+86.16539819016278
+ 10
+36.0
+ 20
+86.13719268488047
+ 10
+36.0
+ 20
+86.10898717959817
+ 10
+36.0
+ 20
+86.08078167431589
+ 10
+36.0
+ 20
+86.05257616903359
+ 10
+36.0
+ 20
+86.02437066375128
+ 10
+36.0
+ 20
+85.99616515846898
+ 10
+36.0
+ 20
+85.96795965318668
+ 10
+36.0
+ 20
+85.93975414790438
+ 10
+36.0
+ 20
+85.91154864262208
+ 10
+36.0
+ 20
+85.88334313733978
+ 10
+36.0
+ 20
+85.85513763205748
+ 10
+36.0
+ 20
+85.82693212677519
+ 10
+36.0
+ 20
+85.79872662149289
+ 10
+36.0
+ 20
+85.77052111621059
+ 10
+36.0
+ 20
+85.74231561092829
+ 10
+36.0
+ 20
+85.71411010564599
+ 10
+36.0
+ 20
+85.68590460036368
+ 10
+36.0
+ 20
+85.65769909508138
+ 10
+36.0
+ 20
+85.6294935897991
+ 10
+36.0
+ 20
+85.6012880845168
+ 10
+36.0
+ 20
+85.5730825792345
+ 10
+36.0
+ 20
+85.5448770739522
+ 10
+36.0
+ 20
+85.51667156866989
+ 10
+36.0
+ 20
+85.48846606338759
+ 10
+36.0
+ 20
+85.46026055810529
+ 10
+36.0
+ 20
+85.43205505282299
+ 10
+36.0
+ 20
+85.40384954754069
+ 10
+36.0
+ 20
+85.3756440422584
+ 10
+36.0
+ 20
+85.3474385369761
+ 10
+36.0
+ 20
+85.3192330316938
+ 10
+36.0
+ 20
+85.2910275264115
+ 10
+36.0
+ 20
+85.2628220211292
+ 10
+36.0
+ 20
+85.2346165158469
+ 10
+36.0
+ 20
+85.2064110105646
+ 10
+36.0
+ 20
+85.1782055052823
+ 10
+36.0
+ 20
+85.15
+  0
+LWPOLYLINE
+  5
+CA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+36.0
+ 20
+85.15
+ 10
+36.0
+ 20
+85.25
+ 10
+36.0
+ 20
+85.35
+ 10
+36.0
+ 20
+85.45
+ 10
+36.0
+ 20
+85.55
+ 10
+36.0
+ 20
+85.65
+ 10
+36.0
+ 20
+85.75
+ 10
+36.0
+ 20
+85.85
+ 10
+36.0
+ 20
+85.95
+ 10
+36.0
+ 20
+86.05
+ 10
+36.0
+ 20
+86.15
+ 10
+36.0
+ 20
+86.25
+ 10
+36.0
+ 20
+86.35
+ 10
+36.0
+ 20
+86.45
+ 10
+36.0
+ 20
+86.55
+ 10
+36.0
+ 20
+86.65
+ 10
+36.0
+ 20
+86.75
+ 10
+36.0
+ 20
+86.85
+ 10
+36.0
+ 20
+86.95
+ 10
+36.0
+ 20
+87.05
+ 10
+36.0
+ 20
+87.15000000000083
+ 10
+36.0
+ 20
+87.25
+ 10
+36.0
+ 20
+87.35
+ 10
+36.0
+ 20
+87.45
+ 10
+36.0
+ 20
+87.55
+ 10
+36.0
+ 20
+87.65
+ 10
+36.0
+ 20
+87.75
+ 10
+36.0
+ 20
+87.85
+ 10
+36.0
+ 20
+87.95
+ 10
+36.0
+ 20
+88.05
+ 10
+36.0
+ 20
+88.15
+ 10
+36.0
+ 20
+88.25
+ 10
+36.0
+ 20
+88.35
+ 10
+36.0
+ 20
+88.45
+ 10
+36.0
+ 20
+88.55
+ 10
+36.0
+ 20
+88.65
+ 10
+36.0
+ 20
+88.75
+ 10
+36.0
+ 20
+88.85
+ 10
+36.0
+ 20
+88.95
+ 10
+36.0
+ 20
+89.05
+ 10
+36.0
+ 20
+89.15
+  0
+LWPOLYLINE
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+36.0
+ 20
+89.15
+ 10
+36.0
+ 20
+89.1217944947177
+ 10
+36.0
+ 20
+89.0935889894354
+ 10
+36.0
+ 20
+89.0653834841531
+ 10
+36.0
+ 20
+89.0371779788708
+ 10
+36.0
+ 20
+89.0089724735885
+ 10
+36.0
+ 20
+88.9807669683062
+ 10
+36.0
+ 20
+88.9525614630239
+ 10
+36.0
+ 20
+88.92435595774161
+ 10
+36.0
+ 20
+88.89615045245931
+ 10
+36.0
+ 20
+88.86794494717701
+ 10
+36.0
+ 20
+88.83973944189471
+ 10
+36.0
+ 20
+88.8115339366124
+ 10
+36.0
+ 20
+88.7833284313301
+ 10
+36.0
+ 20
+88.7551229260478
+ 10
+36.0
+ 20
+88.72691742076552
+ 10
+36.0
+ 20
+88.69871191548322
+ 10
+36.0
+ 20
+88.67050641020091
+ 10
+36.0
+ 20
+88.64230090491861
+ 10
+36.0
+ 20
+88.61409539963631
+ 10
+36.0
+ 20
+88.58588989435401
+ 10
+36.0
+ 20
+88.55768438907171
+ 10
+36.0
+ 20
+88.52947888378941
+ 10
+36.0
+ 20
+88.50127337850712
+ 10
+36.0
+ 20
+88.47306787322482
+ 10
+36.0
+ 20
+88.44486236794252
+ 10
+36.0
+ 20
+88.41665686266022
+ 10
+36.0
+ 20
+88.38845135737792
+ 10
+36.0
+ 20
+88.36024585209562
+ 10
+36.0
+ 20
+88.33204034681332
+ 10
+36.0
+ 20
+88.30383484153101
+ 10
+36.0
+ 20
+88.27562933624873
+ 10
+36.0
+ 20
+88.24742383096643
+ 10
+36.0
+ 20
+88.21921832568412
+ 10
+36.0
+ 20
+88.19101282040182
+ 10
+36.0
+ 20
+88.16280731511952
+ 10
+36.0
+ 20
+88.13460180983722
+ 10
+36.0
+ 20
+88.10639630455492
+ 10
+36.0
+ 20
+88.07819079927262
+ 10
+36.0
+ 20
+88.04998529399033
+ 10
+36.0
+ 20
+88.02177978870803
+  0
+LWPOLYLINE
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+35.9
+ 20
+98.27822021129197
+ 10
+35.9
+ 20
+98.30001470600968
+ 10
+35.9
+ 20
+98.32180920072737
+ 10
+35.9
+ 20
+98.34360369544507
+ 10
+35.9
+ 20
+98.36539819016278
+ 10
+35.9
+ 20
+98.38719268488047
+ 10
+35.9
+ 20
+98.40898717959817
+ 10
+35.9
+ 20
+98.43078167431588
+ 10
+35.9
+ 20
+98.45257616903358
+ 10
+35.9
+ 20
+98.47437066375127
+ 10
+35.9
+ 20
+98.49616515846898
+ 10
+35.9
+ 20
+98.51795965318668
+ 10
+35.9
+ 20
+98.53975414790438
+ 10
+35.9
+ 20
+98.56154864262209
+ 10
+35.9
+ 20
+98.58334313733978
+ 10
+35.9
+ 20
+98.60513763205748
+ 10
+35.9
+ 20
+98.62693212677519
+ 10
+35.9
+ 20
+98.64872662149288
+ 10
+35.9
+ 20
+98.67052111621058
+ 10
+35.9
+ 20
+98.69231561092829
+ 10
+35.9
+ 20
+98.71411010564599
+ 10
+35.9
+ 20
+98.73590460036368
+ 10
+35.9
+ 20
+98.75769909508139
+ 10
+35.9
+ 20
+98.77949358979909
+ 10
+35.9
+ 20
+98.80128808451678
+ 10
+35.9
+ 20
+98.8230825792345
+ 10
+35.9
+ 20
+98.84487707395219
+ 10
+35.9
+ 20
+98.86667156866989
+ 10
+35.9
+ 20
+98.8884660633876
+ 10
+35.9
+ 20
+98.91026055810529
+ 10
+35.9
+ 20
+98.93205505282299
+ 10
+35.9
+ 20
+98.9538495475407
+ 10
+35.9
+ 20
+98.9756440422584
+ 10
+35.9
+ 20
+98.99743853697609
+ 10
+35.9
+ 20
+99.0192330316938
+ 10
+35.9
+ 20
+99.0410275264115
+ 10
+35.9
+ 20
+99.0628220211292
+ 10
+35.9
+ 20
+99.0846165158469
+ 10
+35.9
+ 20
+99.1064110105646
+ 10
+35.9
+ 20
+99.1282055052823
+ 10
+35.9
+ 20
+99.15
+  0
+LWPOLYLINE
+  5
+CD
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+35.9
+ 20
+99.15
+ 10
+35.9
+ 20
+99.1717944947177
+ 10
+35.9
+ 20
+99.1935889894354
+ 10
+35.9
+ 20
+99.21538348415311
+ 10
+35.9
+ 20
+99.2371779788708
+ 10
+35.9
+ 20
+99.2589724735885
+ 10
+35.9
+ 20
+99.28076696830621
+ 10
+35.9
+ 20
+99.3025614630239
+ 10
+35.9
+ 20
+99.3243559577416
+ 10
+35.9
+ 20
+99.34615045245931
+ 10
+35.9
+ 20
+99.36794494717701
+ 10
+35.9
+ 20
+99.3897394418947
+ 10
+35.9
+ 20
+99.41153393661241
+ 10
+35.9
+ 20
+99.43332843133011
+ 10
+35.9
+ 20
+99.4551229260478
+ 10
+35.9
+ 20
+99.4769174207655
+ 10
+35.9
+ 20
+99.49871191548321
+ 10
+35.9
+ 20
+99.52050641020091
+ 10
+35.9
+ 20
+99.5423009049186
+ 10
+35.9
+ 20
+99.56409539963632
+ 10
+35.9
+ 20
+99.58588989435401
+ 10
+35.9
+ 20
+99.60768438907171
+ 10
+35.9
+ 20
+99.62947888378942
+ 10
+35.9
+ 20
+99.65127337850711
+ 10
+35.9
+ 20
+99.67306787322481
+ 10
+35.9
+ 20
+99.6948623679425
+ 10
+35.9
+ 20
+99.71665686266022
+ 10
+35.9
+ 20
+99.73845135737791
+ 10
+35.9
+ 20
+99.76024585209561
+ 10
+35.9
+ 20
+99.78204034681332
+ 10
+35.9
+ 20
+99.80383484153101
+ 10
+35.9
+ 20
+99.82562933624871
+ 10
+35.9
+ 20
+99.84742383096642
+ 10
+35.9
+ 20
+99.86921832568412
+ 10
+35.9
+ 20
+99.89101282040181
+ 10
+35.9
+ 20
+99.91280731511952
+ 10
+35.9
+ 20
+99.93460180983722
+ 10
+35.9
+ 20
+99.95639630455491
+ 10
+35.9
+ 20
+99.97819079927262
+ 10
+35.9
+ 20
+99.99998529399032
+ 10
+35.9
+ 20
+100.02177978870802
+  0
+LWPOLYLINE
+  5
+CE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+35.9
+ 20
+86.27822021129197
+ 10
+35.9
+ 20
+86.30001470600968
+ 10
+35.9
+ 20
+86.32180920072737
+ 10
+35.9
+ 20
+86.34360369544507
+ 10
+35.9
+ 20
+86.36539819016278
+ 10
+35.9
+ 20
+86.38719268488047
+ 10
+35.9
+ 20
+86.40898717959817
+ 10
+35.9
+ 20
+86.43078167431588
+ 10
+35.9
+ 20
+86.45257616903358
+ 10
+35.9
+ 20
+86.47437066375127
+ 10
+35.9
+ 20
+86.49616515846898
+ 10
+35.9
+ 20
+86.51795965318668
+ 10
+35.9
+ 20
+86.53975414790438
+ 10
+35.9
+ 20
+86.56154864262209
+ 10
+35.9
+ 20
+86.58334313733978
+ 10
+35.9
+ 20
+86.60513763205748
+ 10
+35.9
+ 20
+86.62693212677519
+ 10
+35.9
+ 20
+86.64872662149288
+ 10
+35.9
+ 20
+86.67052111621058
+ 10
+35.9
+ 20
+86.69231561092829
+ 10
+35.9
+ 20
+86.71411010564599
+ 10
+35.9
+ 20
+86.73590460036368
+ 10
+35.9
+ 20
+86.75769909508139
+ 10
+35.9
+ 20
+86.77949358979909
+ 10
+35.9
+ 20
+86.80128808451678
+ 10
+35.9
+ 20
+86.8230825792345
+ 10
+35.9
+ 20
+86.84487707395219
+ 10
+35.9
+ 20
+86.86667156866989
+ 10
+35.9
+ 20
+86.8884660633876
+ 10
+35.9
+ 20
+86.91026055810529
+ 10
+35.9
+ 20
+86.93205505282299
+ 10
+35.9
+ 20
+86.9538495475407
+ 10
+35.9
+ 20
+86.9756440422584
+ 10
+35.9
+ 20
+86.99743853697609
+ 10
+35.9
+ 20
+87.0192330316938
+ 10
+35.9
+ 20
+87.0410275264115
+ 10
+35.9
+ 20
+87.0628220211292
+ 10
+35.9
+ 20
+87.0846165158469
+ 10
+35.9
+ 20
+87.1064110105646
+ 10
+35.9
+ 20
+87.1282055052823
+ 10
+35.9
+ 20
+87.15
+  0
+LWPOLYLINE
+  5
+CF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+35.9
+ 20
+87.15
+ 10
+35.9
+ 20
+87.1717944947177
+ 10
+35.9
+ 20
+87.1935889894354
+ 10
+35.9
+ 20
+87.21538348415311
+ 10
+35.9
+ 20
+87.2371779788708
+ 10
+35.9
+ 20
+87.2589724735885
+ 10
+35.9
+ 20
+87.28076696830621
+ 10
+35.9
+ 20
+87.3025614630239
+ 10
+35.9
+ 20
+87.3243559577416
+ 10
+35.9
+ 20
+87.34615045245931
+ 10
+35.9
+ 20
+87.36794494717701
+ 10
+35.9
+ 20
+87.3897394418947
+ 10
+35.9
+ 20
+87.41153393661241
+ 10
+35.9
+ 20
+87.43332843133011
+ 10
+35.9
+ 20
+87.4551229260478
+ 10
+35.9
+ 20
+87.47691742076552
+ 10
+35.9
+ 20
+87.49871191548321
+ 10
+35.9
+ 20
+87.52050641020091
+ 10
+35.9
+ 20
+87.54230090491862
+ 10
+35.9
+ 20
+87.56409539963632
+ 10
+35.9
+ 20
+87.58588989435401
+ 10
+35.9
+ 20
+87.60768438907172
+ 10
+35.9
+ 20
+87.62947888378942
+ 10
+35.9
+ 20
+87.65127337850711
+ 10
+35.9
+ 20
+87.67306787322481
+ 10
+35.9
+ 20
+87.69486236794252
+ 10
+35.9
+ 20
+87.71665686266022
+ 10
+35.9
+ 20
+87.73845135737791
+ 10
+35.9
+ 20
+87.76024585209562
+ 10
+35.9
+ 20
+87.78204034681332
+ 10
+35.9
+ 20
+87.80383484153101
+ 10
+35.9
+ 20
+87.82562933624872
+ 10
+35.9
+ 20
+87.84742383096642
+ 10
+35.9
+ 20
+87.86921832568412
+ 10
+35.9
+ 20
+87.89101282040183
+ 10
+35.9
+ 20
+87.91280731511952
+ 10
+35.9
+ 20
+87.93460180983722
+ 10
+35.9
+ 20
+87.95639630455493
+ 10
+35.9
+ 20
+87.97819079927262
+ 10
+35.9
+ 20
+87.99998529399032
+ 10
+35.9
+ 20
+88.02177978870803
+  0
+LWPOLYLINE
+  5
+D0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+78.15
+ 10
+41.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+D1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.9
+ 20
+78.15
+ 10
+36.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+D2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+6.5
+ 20
+78.4
+ 10
+34.5
+ 20
+78.4
+  0
+LWPOLYLINE
+  5
+D3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+34.5
+ 20
+78.4
+ 10
+34.5
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+D4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+6.5
+ 20
+78.4
+ 10
+6.5
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+D5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+6.5
+ 20
+119.9
+ 10
+34.5
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+D6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+78.15
+ 10
+36.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+D7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+108.15
+ 10
+5.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+D8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+78.15
+ 10
+0.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+D9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+41.0
+ 20
+78.15
+ 10
+41.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+DA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+41.0
+ 20
+87.15
+ 10
+41.0
+ 20
+87.2
+ 10
+41.0
+ 20
+87.25
+ 10
+41.0
+ 20
+87.3
+ 10
+41.0
+ 20
+87.35
+ 10
+41.0
+ 20
+87.4
+ 10
+41.0
+ 20
+87.45
+ 10
+41.0
+ 20
+87.5
+ 10
+41.0
+ 20
+87.55
+ 10
+41.0
+ 20
+87.6
+ 10
+41.0
+ 20
+87.65
+ 10
+41.0
+ 20
+87.7
+ 10
+41.0
+ 20
+87.75
+ 10
+41.0
+ 20
+87.8
+ 10
+41.0
+ 20
+87.85
+ 10
+41.0
+ 20
+87.9
+ 10
+41.0
+ 20
+87.95
+ 10
+41.0
+ 20
+88.0
+ 10
+41.0
+ 20
+88.05
+ 10
+41.0
+ 20
+88.1
+ 10
+41.0
+ 20
+88.15
+ 10
+41.0
+ 20
+88.2
+ 10
+41.0
+ 20
+88.25
+ 10
+41.0
+ 20
+88.3
+ 10
+41.0
+ 20
+88.35
+ 10
+41.0
+ 20
+88.4
+ 10
+41.0
+ 20
+88.45
+ 10
+41.0
+ 20
+88.5
+ 10
+41.0
+ 20
+88.55
+ 10
+41.0
+ 20
+88.6
+ 10
+41.0
+ 20
+88.65
+ 10
+41.0
+ 20
+88.7
+ 10
+41.0
+ 20
+88.75
+ 10
+41.0
+ 20
+88.8
+ 10
+41.0
+ 20
+88.85
+ 10
+41.0
+ 20
+88.9
+ 10
+41.0
+ 20
+88.95
+ 10
+41.0
+ 20
+89.0
+ 10
+41.0
+ 20
+89.05
+ 10
+41.0
+ 20
+89.1
+ 10
+41.0
+ 20
+89.15
+  0
+LWPOLYLINE
+  5
+DB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+41.0
+ 20
+89.15
+ 10
+41.0
+ 20
+89.05
+ 10
+41.0
+ 20
+88.95
+ 10
+41.0
+ 20
+88.85
+ 10
+41.0
+ 20
+88.75
+ 10
+41.0
+ 20
+88.65
+ 10
+41.0
+ 20
+88.55
+ 10
+41.0
+ 20
+88.45
+ 10
+41.0
+ 20
+88.35
+ 10
+41.0
+ 20
+88.25
+ 10
+41.0
+ 20
+88.15
+ 10
+41.0
+ 20
+88.05
+ 10
+41.0
+ 20
+87.95
+ 10
+41.0
+ 20
+87.85
+ 10
+41.0
+ 20
+87.75
+ 10
+41.0
+ 20
+87.65
+ 10
+41.0
+ 20
+87.55
+ 10
+41.0
+ 20
+87.45
+ 10
+41.0
+ 20
+87.35
+ 10
+41.0
+ 20
+87.25
+ 10
+41.0
+ 20
+87.15
+ 10
+41.0
+ 20
+87.05
+ 10
+41.0
+ 20
+86.95
+ 10
+41.0
+ 20
+86.85
+ 10
+41.0
+ 20
+86.75
+ 10
+41.0
+ 20
+86.65
+ 10
+41.0
+ 20
+86.55
+ 10
+41.0
+ 20
+86.45
+ 10
+41.0
+ 20
+86.35
+ 10
+41.0
+ 20
+86.25
+ 10
+41.0
+ 20
+86.15
+ 10
+41.0
+ 20
+86.05
+ 10
+41.0
+ 20
+85.95
+ 10
+41.0
+ 20
+85.85
+ 10
+41.0
+ 20
+85.75
+ 10
+41.0
+ 20
+85.65
+ 10
+41.0
+ 20
+85.55
+ 10
+41.0
+ 20
+85.45
+ 10
+41.0
+ 20
+85.35
+ 10
+41.0
+ 20
+85.25
+ 10
+41.0
+ 20
+85.15
+  0
+LWPOLYLINE
+  5
+DC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+41.0
+ 20
+85.15
+ 10
+41.0
+ 20
+85.2
+ 10
+41.0
+ 20
+85.25
+ 10
+41.0
+ 20
+85.3
+ 10
+41.0
+ 20
+85.35
+ 10
+41.0
+ 20
+85.4
+ 10
+41.0
+ 20
+85.45
+ 10
+41.0
+ 20
+85.5
+ 10
+41.0
+ 20
+85.55
+ 10
+41.0
+ 20
+85.6
+ 10
+41.0
+ 20
+85.65
+ 10
+41.0
+ 20
+85.7
+ 10
+41.0
+ 20
+85.75
+ 10
+41.0
+ 20
+85.8
+ 10
+41.0
+ 20
+85.85
+ 10
+41.0
+ 20
+85.9
+ 10
+41.0
+ 20
+85.95
+ 10
+41.0
+ 20
+86.0
+ 10
+41.0
+ 20
+86.05
+ 10
+41.0
+ 20
+86.1
+ 10
+41.0
+ 20
+86.15
+ 10
+41.0
+ 20
+86.2
+ 10
+41.0
+ 20
+86.25
+ 10
+41.0
+ 20
+86.3
+ 10
+41.0
+ 20
+86.35
+ 10
+41.0
+ 20
+86.4
+ 10
+41.0
+ 20
+86.45
+ 10
+41.0
+ 20
+86.5
+ 10
+41.0
+ 20
+86.55
+ 10
+41.0
+ 20
+86.6
+ 10
+41.0
+ 20
+86.65
+ 10
+41.0
+ 20
+86.7
+ 10
+41.0
+ 20
+86.75
+ 10
+41.0
+ 20
+86.8
+ 10
+41.0
+ 20
+86.85
+ 10
+41.0
+ 20
+86.9
+ 10
+41.0
+ 20
+86.95
+ 10
+41.0
+ 20
+87.0
+ 10
+41.0
+ 20
+87.05
+ 10
+41.0
+ 20
+87.1
+ 10
+41.0
+ 20
+87.15
+  0
+LWPOLYLINE
+  5
+DD
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+41.0
+ 20
+99.15
+ 10
+41.0
+ 20
+99.2
+ 10
+41.0
+ 20
+99.25
+ 10
+41.0
+ 20
+99.3
+ 10
+41.0
+ 20
+99.35
+ 10
+41.0
+ 20
+99.4
+ 10
+41.0
+ 20
+99.45
+ 10
+41.0
+ 20
+99.5
+ 10
+41.0
+ 20
+99.55
+ 10
+41.0
+ 20
+99.6
+ 10
+41.0
+ 20
+99.65
+ 10
+41.0
+ 20
+99.7
+ 10
+41.0
+ 20
+99.75
+ 10
+41.0
+ 20
+99.8
+ 10
+41.0
+ 20
+99.85
+ 10
+41.0
+ 20
+99.9
+ 10
+41.0
+ 20
+99.95
+ 10
+41.0
+ 20
+100.0
+ 10
+41.0
+ 20
+100.05
+ 10
+41.0
+ 20
+100.1
+ 10
+41.0
+ 20
+100.15
+ 10
+41.0
+ 20
+100.2
+ 10
+41.0
+ 20
+100.25
+ 10
+41.0
+ 20
+100.3
+ 10
+41.0
+ 20
+100.35
+ 10
+41.0
+ 20
+100.4
+ 10
+41.0
+ 20
+100.45
+ 10
+41.0
+ 20
+100.5
+ 10
+41.0
+ 20
+100.55
+ 10
+41.0
+ 20
+100.6
+ 10
+41.0
+ 20
+100.65
+ 10
+41.0
+ 20
+100.7
+ 10
+41.0
+ 20
+100.75
+ 10
+41.0
+ 20
+100.8
+ 10
+41.0
+ 20
+100.85
+ 10
+41.0
+ 20
+100.9
+ 10
+41.0
+ 20
+100.95
+ 10
+41.0
+ 20
+101.0
+ 10
+41.0
+ 20
+101.05
+ 10
+41.0
+ 20
+101.1
+ 10
+41.0
+ 20
+101.15
+  0
+LWPOLYLINE
+  5
+DE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+41.0
+ 20
+101.15
+ 10
+41.0
+ 20
+101.05
+ 10
+41.0
+ 20
+100.95
+ 10
+41.0
+ 20
+100.85
+ 10
+41.0
+ 20
+100.75
+ 10
+41.0
+ 20
+100.65
+ 10
+41.0
+ 20
+100.55
+ 10
+41.0
+ 20
+100.45
+ 10
+41.0
+ 20
+100.35
+ 10
+41.0
+ 20
+100.25
+ 10
+41.0
+ 20
+100.15
+ 10
+41.0
+ 20
+100.05
+ 10
+41.0
+ 20
+99.95
+ 10
+41.0
+ 20
+99.85
+ 10
+41.0
+ 20
+99.75
+ 10
+41.0
+ 20
+99.65
+ 10
+41.0
+ 20
+99.55
+ 10
+41.0
+ 20
+99.45
+ 10
+41.0
+ 20
+99.35
+ 10
+41.0
+ 20
+99.25
+ 10
+41.0
+ 20
+99.15
+ 10
+41.0
+ 20
+99.05
+ 10
+41.0
+ 20
+98.95
+ 10
+41.0
+ 20
+98.85
+ 10
+41.0
+ 20
+98.75
+ 10
+41.0
+ 20
+98.65
+ 10
+41.0
+ 20
+98.55
+ 10
+41.0
+ 20
+98.45
+ 10
+41.0
+ 20
+98.35
+ 10
+41.0
+ 20
+98.25
+ 10
+41.0
+ 20
+98.15
+ 10
+41.0
+ 20
+98.05
+ 10
+41.0
+ 20
+97.95
+ 10
+41.0
+ 20
+97.85
+ 10
+41.0
+ 20
+97.75
+ 10
+41.0
+ 20
+97.65
+ 10
+41.0
+ 20
+97.55
+ 10
+41.0
+ 20
+97.45
+ 10
+41.0
+ 20
+97.35
+ 10
+41.0
+ 20
+97.25
+ 10
+41.0
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+DF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+41.0
+ 20
+97.15
+ 10
+41.0
+ 20
+97.2
+ 10
+41.0
+ 20
+97.25
+ 10
+41.0
+ 20
+97.3
+ 10
+41.0
+ 20
+97.35
+ 10
+41.0
+ 20
+97.4
+ 10
+41.0
+ 20
+97.45
+ 10
+41.0
+ 20
+97.5
+ 10
+41.0
+ 20
+97.55
+ 10
+41.0
+ 20
+97.6
+ 10
+41.0
+ 20
+97.65
+ 10
+41.0
+ 20
+97.7
+ 10
+41.0
+ 20
+97.75
+ 10
+41.0
+ 20
+97.8
+ 10
+41.0
+ 20
+97.85
+ 10
+41.0
+ 20
+97.9
+ 10
+41.0
+ 20
+97.95
+ 10
+41.0
+ 20
+98.0
+ 10
+41.0
+ 20
+98.05
+ 10
+41.0
+ 20
+98.1
+ 10
+41.0
+ 20
+98.15
+ 10
+41.0
+ 20
+98.2
+ 10
+41.0
+ 20
+98.25
+ 10
+41.0
+ 20
+98.3
+ 10
+41.0
+ 20
+98.35
+ 10
+41.0
+ 20
+98.4
+ 10
+41.0
+ 20
+98.45
+ 10
+41.0
+ 20
+98.5
+ 10
+41.0
+ 20
+98.55
+ 10
+41.0
+ 20
+98.6
+ 10
+41.0
+ 20
+98.65
+ 10
+41.0
+ 20
+98.7
+ 10
+41.0
+ 20
+98.75
+ 10
+41.0
+ 20
+98.8
+ 10
+41.0
+ 20
+98.85
+ 10
+41.0
+ 20
+98.9
+ 10
+41.0
+ 20
+98.95
+ 10
+41.0
+ 20
+99.0
+ 10
+41.0
+ 20
+99.05
+ 10
+41.0
+ 20
+99.1
+ 10
+41.0
+ 20
+99.15
+  0
+LWPOLYLINE
+  5
+E0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+31.5
+ 20
+81.4
+ 10
+9.5
+ 20
+81.4
+  0
+LWPOLYLINE
+  5
+E1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+9.5
+ 20
+81.4
+ 10
+9.5
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+E2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+31.5
+ 20
+116.9
+ 10
+9.5
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+E3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+31.5
+ 20
+81.4
+ 10
+31.5
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+E4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+89.15
+ 10
+0.0
+ 20
+89.15
+  0
+LWPOLYLINE
+  5
+E5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+85.15
+ 10
+0.0
+ 20
+85.15
+  0
+LWPOLYLINE
+  5
+E6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+101.15
+ 10
+0.0
+ 20
+101.15
+  0
+LWPOLYLINE
+  5
+E7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+97.15
+ 10
+0.0
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+E8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+97.15
+ 10
+38.5
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+E9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+101.15
+ 10
+38.5
+ 20
+101.15
+  0
+LWPOLYLINE
+  5
+EA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+85.15
+ 10
+38.5
+ 20
+85.15
+  0
+LWPOLYLINE
+  5
+EB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+89.15
+ 10
+38.5
+ 20
+89.15
+  0
+LWPOLYLINE
+  5
+EC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+41.0
+ 20
+101.15
+ 10
+38.5
+ 20
+101.15
+  0
+LWPOLYLINE
+  5
+ED
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+41.0
+ 20
+97.15
+ 10
+38.5
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+EE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+41.0
+ 20
+89.15
+ 10
+38.5
+ 20
+89.15
+  0
+LWPOLYLINE
+  5
+EF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+41.0
+ 20
+85.15
+ 10
+38.5
+ 20
+85.15
+  0
+LWPOLYLINE
+  5
+F0
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+4.100000000000001
+ 20
+76.0
+ 10
+4.100000000000001
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+F1
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+78.15
+ 10
+5.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+F2
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+108.15
+ 10
+5.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+F3
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+4.100000000000001
+ 20
+108.15
+ 10
+4.100000000000001
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+F4
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+4.100000000000001
+ 20
+122.3
+ 10
+36.9
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+F5
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.9
+ 20
+108.15
+ 10
+36.9
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+F6
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+108.15
+ 10
+41.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+F7
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+78.15
+ 10
+41.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+F8
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.9
+ 20
+76.0
+ 10
+36.9
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+F9
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+4.100000000000001
+ 20
+76.0
+ 10
+36.9
+ 20
+76.0
+  0
+LWPOLYLINE
+  5
+FA
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+31.5
+ 20
+81.4
+ 10
+9.5
+ 20
+81.4
+  0
+LWPOLYLINE
+  5
+FB
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+9.5
+ 20
+81.4
+ 10
+9.5
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+FC
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+31.5
+ 20
+116.9
+ 10
+9.5
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+FD
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+31.5
+ 20
+81.4
+ 10
+31.5
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+FE
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+5.0
+ 20
+78.15
+ 10
+5.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+FF
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+78.15
+ 10
+0.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+100
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+41.0
+ 20
+78.15
+ 10
+41.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+101
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+36.0
+ 20
+78.15
+ 10
+36.0
+ 20
+108.15
+  0
+TEXT
+  5
+102
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+0.0
+ 20
+62.0
+ 30
+0.0
+ 40
+3.5
+  1
+FRONT (from +X)
+ 11
+0.0
+ 21
+62.0
+ 31
+0.0
+100
+AcDbText
+  0
+DIMENSION
+  5
+103
+330
+17
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbDimension
+280
+0
+  2
+*D1
+  3
+EZDXF
+ 10
+0.0
+ 20
+69.0
+ 30
+0.0
+ 11
+20.5
+ 21
+70.6
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+41
+100
+AcDbAlignedDimension
+ 13
+0.0
+ 23
+76.0
+ 33
+0.0
+ 14
+41.0
+ 24
+76.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+140
+1040
+3.0
+1070
+41
+1040
+2.5
+1070
+44
+1040
+1.0
+1070
+42
+1040
+1.0
+1070
+271
+1070
+1
+1002
+}
+  0
+DIMENSION
+  5
+112
+330
+17
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbDimension
+280
+0
+  2
+*D2
+  3
+EZDXF
+ 10
+-7.0
+ 20
+76.0
+ 30
+0.0
+ 11
+-8.6
+ 21
+99.15
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+46.3
+100
+AcDbAlignedDimension
+ 13
+0.0
+ 23
+76.0
+ 33
+0.0
+ 14
+0.0
+ 24
+122.3
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+140
+1040
+3.0
+1070
+41
+1040
+2.5
+1070
+44
+1040
+1.0
+1070
+42
+1040
+1.0
+1070
+271
+1070
+1
+1002
+}
+  0
+LWPOLYLINE
+  5
+121
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+4.100000000000001
+ 10
+10.8
+ 20
+36.9
+  0
+LWPOLYLINE
+  5
+122
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+36.9
+ 10
+10.8
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+123
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+35.9
+ 10
+10.8
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+124
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+35.9
+ 10
+10.8
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+125
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+35.9
+ 10
+10.8
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+126
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+35.9
+ 10
+10.8
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+127
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+36.9
+ 10
+10.8
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+128
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+5.0
+ 10
+10.8
+ 20
+4.100000000000001
+  0
+LWPOLYLINE
+  5
+129
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+5.1
+ 10
+10.8
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+12A
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+5.1
+ 10
+10.8
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+12B
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+5.1
+ 10
+10.8
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+12C
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+5.1
+ 10
+10.8
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+12D
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+5.0
+ 10
+10.8
+ 20
+4.100000000000001
+  0
+LWPOLYLINE
+  5
+12E
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+34.5
+ 10
+10.8
+ 20
+6.5
+  0
+LWPOLYLINE
+  5
+12F
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+34.5
+ 10
+10.8
+ 20
+6.5
+  0
+LWPOLYLINE
+  5
+130
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+4.100000000000001
+ 10
+19.2
+ 20
+4.100000000000001
+  0
+LWPOLYLINE
+  5
+131
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+4.100000000000001
+ 10
+19.2
+ 20
+4.100000000000001
+  0
+LWPOLYLINE
+  5
+132
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+5.0
+ 10
+10.8
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+133
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 10
+0.0
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+134
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 10
+22.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+135
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+22.0
+ 20
+0.0
+ 10
+22.0
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+136
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+5.0
+ 10
+22.0
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+137
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+5.0
+ 10
+19.2
+ 20
+4.100000000000001
+  0
+LWPOLYLINE
+  5
+138
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+10.800000000000052
+ 20
+5.0
+ 10
+10.705000000000052
+ 20
+5.0
+ 10
+10.61000000000005
+ 20
+5.0
+ 10
+10.515000000000049
+ 20
+5.0
+ 10
+10.420000000000048
+ 20
+5.0
+ 10
+10.325000000000045
+ 20
+5.0
+ 10
+10.230000000000045
+ 20
+5.0
+ 10
+10.135000000000044
+ 20
+5.0
+ 10
+10.040000000000042
+ 20
+5.0
+ 10
+9.945000000000041
+ 20
+5.0
+ 10
+9.850000000000039
+ 20
+5.0
+ 10
+9.755000000000038
+ 20
+5.0
+ 10
+9.660000000000037
+ 20
+5.0
+ 10
+9.565000000000035
+ 20
+5.0
+ 10
+9.470000000000034
+ 20
+5.0
+ 10
+9.375000000000032
+ 20
+5.0
+ 10
+9.280000000000031
+ 20
+5.0
+ 10
+9.18500000000003
+ 20
+5.0
+ 10
+9.090000000000028
+ 20
+5.0
+ 10
+8.995000000000028
+ 20
+5.0
+ 10
+8.900000000000027
+ 20
+5.0
+ 10
+8.805000000000025
+ 20
+5.0
+ 10
+8.710000000000024
+ 20
+5.0
+ 10
+8.615000000000023
+ 20
+5.0
+ 10
+8.520000000000021
+ 20
+5.0
+ 10
+8.425000000000018
+ 20
+5.0
+ 10
+8.330000000000018
+ 20
+5.0
+ 10
+8.235000000000017
+ 20
+5.0
+ 10
+8.140000000000015
+ 20
+5.0
+ 10
+8.045000000000014
+ 20
+5.0
+ 10
+7.950000000000013
+ 20
+5.0
+ 10
+7.855000000000012
+ 20
+5.0
+ 10
+7.7600000000000104
+ 20
+5.0
+ 10
+7.665000000000009
+ 20
+5.0
+ 10
+7.570000000000007
+ 20
+5.0
+ 10
+7.475000000000007
+ 20
+5.0
+ 10
+7.380000000000005
+ 20
+5.0
+ 10
+7.285000000000004
+ 20
+5.0
+ 10
+7.190000000000002
+ 20
+5.0
+ 10
+7.0950000000000015
+ 20
+5.0
+ 10
+7.0
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+139
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+7.0
+ 20
+5.0
+ 10
+7.095000000000001
+ 20
+5.0
+ 10
+7.190000000000003
+ 20
+5.0
+ 10
+7.285000000000004
+ 20
+5.0
+ 10
+7.380000000000005
+ 20
+5.0
+ 10
+7.475000000000007
+ 20
+5.0
+ 10
+7.570000000000007
+ 20
+5.0
+ 10
+7.66500000000001
+ 20
+5.0
+ 10
+7.7600000000000104
+ 20
+5.0
+ 10
+7.855000000000011
+ 20
+5.0
+ 10
+7.9500000000000135
+ 20
+5.0
+ 10
+8.045000000000016
+ 20
+5.0
+ 10
+8.140000000000015
+ 20
+5.0
+ 10
+8.235000000000017
+ 20
+5.0
+ 10
+8.330000000000018
+ 20
+5.0
+ 10
+8.42500000000002
+ 20
+5.0
+ 10
+8.520000000000021
+ 20
+5.0
+ 10
+8.615000000000022
+ 20
+5.0
+ 10
+8.710000000000022
+ 20
+5.0
+ 10
+8.805000000000025
+ 20
+5.0
+ 10
+8.900000000000025
+ 20
+5.0
+ 10
+8.995000000000026
+ 20
+5.0
+ 10
+9.090000000000028
+ 20
+5.0
+ 10
+9.18500000000003
+ 20
+5.0
+ 10
+9.280000000000031
+ 20
+5.0
+ 10
+9.375000000000034
+ 20
+5.0
+ 10
+9.470000000000034
+ 20
+5.0
+ 10
+9.565000000000037
+ 20
+5.0
+ 10
+9.660000000000037
+ 20
+5.0
+ 10
+9.755000000000038
+ 20
+5.0
+ 10
+9.850000000000039
+ 20
+5.0
+ 10
+9.945000000000041
+ 20
+5.0
+ 10
+10.040000000000042
+ 20
+5.0
+ 10
+10.135000000000042
+ 20
+5.0
+ 10
+10.230000000000043
+ 20
+5.0
+ 10
+10.325000000000045
+ 20
+5.0
+ 10
+10.420000000000048
+ 20
+5.0
+ 10
+10.515000000000049
+ 20
+5.0
+ 10
+10.61000000000005
+ 20
+5.0
+ 10
+10.705000000000052
+ 20
+5.0
+ 10
+10.800000000000052
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+13A
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+10.800000000000052
+ 20
+5.0
+ 10
+10.705000000000052
+ 20
+5.0
+ 10
+10.61000000000005
+ 20
+5.0
+ 10
+10.515000000000049
+ 20
+5.0
+ 10
+10.420000000000048
+ 20
+5.0
+ 10
+10.325000000000045
+ 20
+5.0
+ 10
+10.230000000000045
+ 20
+5.0
+ 10
+10.135000000000044
+ 20
+5.0
+ 10
+10.040000000000042
+ 20
+5.0
+ 10
+9.945000000000041
+ 20
+5.0
+ 10
+9.850000000000039
+ 20
+5.0
+ 10
+9.755000000000038
+ 20
+5.0
+ 10
+9.660000000000037
+ 20
+5.0
+ 10
+9.565000000000035
+ 20
+5.0
+ 10
+9.470000000000034
+ 20
+5.0
+ 10
+9.375000000000032
+ 20
+5.0
+ 10
+9.280000000000031
+ 20
+5.0
+ 10
+9.18500000000003
+ 20
+5.0
+ 10
+9.090000000000028
+ 20
+5.0
+ 10
+8.995000000000028
+ 20
+5.0
+ 10
+8.900000000000027
+ 20
+5.0
+ 10
+8.805000000000025
+ 20
+5.0
+ 10
+8.710000000000024
+ 20
+5.0
+ 10
+8.615000000000023
+ 20
+5.0
+ 10
+8.520000000000021
+ 20
+5.0
+ 10
+8.425000000000018
+ 20
+5.0
+ 10
+8.330000000000018
+ 20
+5.0
+ 10
+8.235000000000017
+ 20
+5.0
+ 10
+8.140000000000015
+ 20
+5.0
+ 10
+8.045000000000014
+ 20
+5.0
+ 10
+7.950000000000013
+ 20
+5.0
+ 10
+7.855000000000012
+ 20
+5.0
+ 10
+7.7600000000000104
+ 20
+5.0
+ 10
+7.665000000000009
+ 20
+5.0
+ 10
+7.570000000000007
+ 20
+5.0
+ 10
+7.475000000000007
+ 20
+5.0
+ 10
+7.380000000000005
+ 20
+5.0
+ 10
+7.285000000000004
+ 20
+5.0
+ 10
+7.190000000000002
+ 20
+5.0
+ 10
+7.0950000000000015
+ 20
+5.0
+ 10
+7.0
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+13B
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+7.0
+ 20
+5.0
+ 10
+7.095000000000001
+ 20
+5.0
+ 10
+7.190000000000003
+ 20
+5.0
+ 10
+7.285000000000004
+ 20
+5.0
+ 10
+7.380000000000005
+ 20
+5.0
+ 10
+7.475000000000007
+ 20
+5.0
+ 10
+7.570000000000007
+ 20
+5.0
+ 10
+7.66500000000001
+ 20
+5.0
+ 10
+7.7600000000000104
+ 20
+5.0
+ 10
+7.855000000000011
+ 20
+5.0
+ 10
+7.9500000000000135
+ 20
+5.0
+ 10
+8.045000000000016
+ 20
+5.0
+ 10
+8.140000000000015
+ 20
+5.0
+ 10
+8.235000000000017
+ 20
+5.0
+ 10
+8.330000000000018
+ 20
+5.0
+ 10
+8.42500000000002
+ 20
+5.0
+ 10
+8.520000000000021
+ 20
+5.0
+ 10
+8.615000000000022
+ 20
+5.0
+ 10
+8.710000000000022
+ 20
+5.0
+ 10
+8.805000000000025
+ 20
+5.0
+ 10
+8.900000000000025
+ 20
+5.0
+ 10
+8.995000000000026
+ 20
+5.0
+ 10
+9.090000000000028
+ 20
+5.0
+ 10
+9.18500000000003
+ 20
+5.0
+ 10
+9.280000000000031
+ 20
+5.0
+ 10
+9.375000000000034
+ 20
+5.0
+ 10
+9.470000000000034
+ 20
+5.0
+ 10
+9.565000000000037
+ 20
+5.0
+ 10
+9.660000000000037
+ 20
+5.0
+ 10
+9.755000000000038
+ 20
+5.0
+ 10
+9.850000000000039
+ 20
+5.0
+ 10
+9.945000000000041
+ 20
+5.0
+ 10
+10.040000000000042
+ 20
+5.0
+ 10
+10.135000000000042
+ 20
+5.0
+ 10
+10.230000000000043
+ 20
+5.0
+ 10
+10.325000000000045
+ 20
+5.0
+ 10
+10.420000000000048
+ 20
+5.0
+ 10
+10.515000000000049
+ 20
+5.0
+ 10
+10.61000000000005
+ 20
+5.0
+ 10
+10.705000000000052
+ 20
+5.0
+ 10
+10.800000000000052
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+13C
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+11.0
+ 20
+5.1
+ 10
+10.995000000000001
+ 20
+5.1
+ 10
+10.990000000000002
+ 20
+5.1
+ 10
+10.985000000000005
+ 20
+5.1
+ 10
+10.980000000000006
+ 20
+5.1
+ 10
+10.975000000000007
+ 20
+5.1
+ 10
+10.970000000000008
+ 20
+5.1
+ 10
+10.965000000000009
+ 20
+5.1
+ 10
+10.96000000000001
+ 20
+5.1
+ 10
+10.955000000000013
+ 20
+5.1
+ 10
+10.950000000000014
+ 20
+5.1
+ 10
+10.945000000000014
+ 20
+5.1
+ 10
+10.940000000000015
+ 20
+5.1
+ 10
+10.935000000000016
+ 20
+5.1
+ 10
+10.93000000000002
+ 20
+5.1
+ 10
+10.92500000000002
+ 20
+5.1
+ 10
+10.920000000000021
+ 20
+5.1
+ 10
+10.915000000000022
+ 20
+5.1
+ 10
+10.910000000000023
+ 20
+5.1
+ 10
+10.905000000000024
+ 20
+5.1
+ 10
+10.900000000000027
+ 20
+5.1
+ 10
+10.895000000000028
+ 20
+5.1
+ 10
+10.890000000000029
+ 20
+5.1
+ 10
+10.88500000000003
+ 20
+5.1
+ 10
+10.880000000000031
+ 20
+5.1
+ 10
+10.875000000000034
+ 20
+5.1
+ 10
+10.870000000000035
+ 20
+5.1
+ 10
+10.865000000000036
+ 20
+5.1
+ 10
+10.860000000000037
+ 20
+5.1
+ 10
+10.855000000000038
+ 20
+5.1
+ 10
+10.850000000000039
+ 20
+5.1
+ 10
+10.845000000000041
+ 20
+5.1
+ 10
+10.840000000000042
+ 20
+5.1
+ 10
+10.835000000000043
+ 20
+5.1
+ 10
+10.830000000000044
+ 20
+5.1
+ 10
+10.825000000000045
+ 20
+5.1
+ 10
+10.820000000000048
+ 20
+5.1
+ 10
+10.81500000000005
+ 20
+5.1
+ 10
+10.81000000000005
+ 20
+5.1
+ 10
+10.805000000000051
+ 20
+5.1
+ 10
+10.800000000000052
+ 20
+5.1
+  0
+LWPOLYLINE
+  5
+13D
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+10.800000000000052
+ 20
+5.1
+ 10
+10.805000000000051
+ 20
+5.1
+ 10
+10.81000000000005
+ 20
+5.1
+ 10
+10.815000000000047
+ 20
+5.1
+ 10
+10.820000000000046
+ 20
+5.1
+ 10
+10.825000000000045
+ 20
+5.1
+ 10
+10.830000000000044
+ 20
+5.1
+ 10
+10.835000000000043
+ 20
+5.1
+ 10
+10.84000000000004
+ 20
+5.1
+ 10
+10.84500000000004
+ 20
+5.1
+ 10
+10.850000000000039
+ 20
+5.1
+ 10
+10.855000000000038
+ 20
+5.1
+ 10
+10.860000000000037
+ 20
+5.1
+ 10
+10.865000000000036
+ 20
+5.1
+ 10
+10.870000000000033
+ 20
+5.1
+ 10
+10.875000000000032
+ 20
+5.1
+ 10
+10.880000000000031
+ 20
+5.1
+ 10
+10.88500000000003
+ 20
+5.1
+ 10
+10.890000000000029
+ 20
+5.1
+ 10
+10.895000000000028
+ 20
+5.1
+ 10
+10.900000000000025
+ 20
+5.1
+ 10
+10.905000000000024
+ 20
+5.1
+ 10
+10.910000000000023
+ 20
+5.1
+ 10
+10.915000000000022
+ 20
+5.1
+ 10
+10.920000000000021
+ 20
+5.1
+ 10
+10.92500000000002
+ 20
+5.1
+ 10
+10.930000000000017
+ 20
+5.1
+ 10
+10.935000000000016
+ 20
+5.1
+ 10
+10.940000000000015
+ 20
+5.1
+ 10
+10.945000000000014
+ 20
+5.1
+ 10
+10.950000000000014
+ 20
+5.1
+ 10
+10.95500000000001
+ 20
+5.1
+ 10
+10.96000000000001
+ 20
+5.1
+ 10
+10.965000000000009
+ 20
+5.1
+ 10
+10.970000000000008
+ 20
+5.1
+ 10
+10.975000000000007
+ 20
+5.1
+ 10
+10.980000000000006
+ 20
+5.1
+ 10
+10.985000000000005
+ 20
+5.1
+ 10
+10.990000000000002
+ 20
+5.1
+ 10
+10.995000000000001
+ 20
+5.1
+ 10
+11.0
+ 20
+5.1
+  0
+LWPOLYLINE
+  5
+13E
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+11.0
+ 20
+0.0
+ 10
+11.0
+ 20
+5.1
+  0
+LWPOLYLINE
+  5
+13F
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+11.0
+ 20
+0.0
+ 10
+10.9
+ 20
+0.0
+ 10
+10.8
+ 20
+0.0
+ 10
+10.7
+ 20
+0.0
+ 10
+10.6
+ 20
+0.0
+ 10
+10.5
+ 20
+0.0
+ 10
+10.4
+ 20
+0.0
+ 10
+10.3
+ 20
+0.0
+ 10
+10.2
+ 20
+0.0
+ 10
+10.1
+ 20
+0.0
+ 10
+10.0
+ 20
+0.0
+ 10
+9.9
+ 20
+0.0
+ 10
+9.8
+ 20
+0.0
+ 10
+9.7
+ 20
+0.0
+ 10
+9.6
+ 20
+0.0
+ 10
+9.5
+ 20
+0.0
+ 10
+9.4
+ 20
+0.0
+ 10
+9.3
+ 20
+0.0
+ 10
+9.2
+ 20
+0.0
+ 10
+9.1
+ 20
+0.0
+ 10
+8.999999999999586
+ 20
+0.0
+ 10
+8.899999999999999
+ 20
+0.0
+ 10
+8.8
+ 20
+0.0
+ 10
+8.7
+ 20
+0.0
+ 10
+8.6
+ 20
+0.0
+ 10
+8.5
+ 20
+0.0
+ 10
+8.399999999999999
+ 20
+0.0
+ 10
+8.299999999999999
+ 20
+0.0
+ 10
+8.2
+ 20
+0.0
+ 10
+8.1
+ 20
+0.0
+ 10
+7.999999999999999
+ 20
+0.0
+ 10
+7.9
+ 20
+0.0
+ 10
+7.799999999999999
+ 20
+0.0
+ 10
+7.699999999999999
+ 20
+0.0
+ 10
+7.6
+ 20
+0.0
+ 10
+7.499999999999999
+ 20
+0.0
+ 10
+7.4
+ 20
+0.0
+ 10
+7.299999999999999
+ 20
+0.0
+ 10
+7.2
+ 20
+0.0
+ 10
+7.1
+ 20
+0.0
+ 10
+7.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+140
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+7.0
+ 20
+0.0
+ 10
+7.1
+ 20
+0.0
+ 10
+7.199999999999999
+ 20
+0.0
+ 10
+7.3
+ 20
+0.0
+ 10
+7.4
+ 20
+0.0
+ 10
+7.5
+ 20
+0.0
+ 10
+7.6
+ 20
+0.0
+ 10
+7.699999999999999
+ 20
+0.0
+ 10
+7.800000000000001
+ 20
+0.0
+ 10
+7.9
+ 20
+0.0
+ 10
+8.0
+ 20
+0.0
+ 10
+8.100000000000001
+ 20
+0.0
+ 10
+8.200000000000001
+ 20
+0.0
+ 10
+8.299999999999999
+ 20
+0.0
+ 10
+8.399999999999999
+ 20
+0.0
+ 10
+8.5
+ 20
+0.0
+ 10
+8.6
+ 20
+0.0
+ 10
+8.7
+ 20
+0.0
+ 10
+8.8
+ 20
+0.0
+ 10
+8.9
+ 20
+0.0
+ 10
+9.000000000000414
+ 20
+0.0
+ 10
+9.100000000000001
+ 20
+0.0
+ 10
+9.200000000000001
+ 20
+0.0
+ 10
+9.3
+ 20
+0.0
+ 10
+9.4
+ 20
+0.0
+ 10
+9.5
+ 20
+0.0
+ 10
+9.6
+ 20
+0.0
+ 10
+9.700000000000001
+ 20
+0.0
+ 10
+9.799999999999999
+ 20
+0.0
+ 10
+9.9
+ 20
+0.0
+ 10
+10.0
+ 20
+0.0
+ 10
+10.1
+ 20
+0.0
+ 10
+10.2
+ 20
+0.0
+ 10
+10.299999999999999
+ 20
+0.0
+ 10
+10.4
+ 20
+0.0
+ 10
+10.5
+ 20
+0.0
+ 10
+10.6
+ 20
+0.0
+ 10
+10.7
+ 20
+0.0
+ 10
+10.799999999999999
+ 20
+0.0
+ 10
+10.9
+ 20
+0.0
+ 10
+11.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+141
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+11.0
+ 20
+5.1
+ 10
+10.995000000000001
+ 20
+5.1
+ 10
+10.990000000000002
+ 20
+5.1
+ 10
+10.985000000000005
+ 20
+5.1
+ 10
+10.980000000000006
+ 20
+5.1
+ 10
+10.975000000000007
+ 20
+5.1
+ 10
+10.970000000000008
+ 20
+5.1
+ 10
+10.965000000000009
+ 20
+5.1
+ 10
+10.96000000000001
+ 20
+5.1
+ 10
+10.955000000000013
+ 20
+5.1
+ 10
+10.950000000000014
+ 20
+5.1
+ 10
+10.945000000000014
+ 20
+5.1
+ 10
+10.940000000000015
+ 20
+5.1
+ 10
+10.935000000000016
+ 20
+5.1
+ 10
+10.93000000000002
+ 20
+5.1
+ 10
+10.92500000000002
+ 20
+5.1
+ 10
+10.920000000000021
+ 20
+5.1
+ 10
+10.915000000000022
+ 20
+5.1
+ 10
+10.910000000000023
+ 20
+5.1
+ 10
+10.905000000000024
+ 20
+5.1
+ 10
+10.900000000000027
+ 20
+5.1
+ 10
+10.895000000000028
+ 20
+5.1
+ 10
+10.890000000000029
+ 20
+5.1
+ 10
+10.88500000000003
+ 20
+5.1
+ 10
+10.880000000000031
+ 20
+5.1
+ 10
+10.875000000000034
+ 20
+5.1
+ 10
+10.870000000000035
+ 20
+5.1
+ 10
+10.865000000000036
+ 20
+5.1
+ 10
+10.860000000000037
+ 20
+5.1
+ 10
+10.855000000000038
+ 20
+5.1
+ 10
+10.850000000000039
+ 20
+5.1
+ 10
+10.845000000000041
+ 20
+5.1
+ 10
+10.840000000000042
+ 20
+5.1
+ 10
+10.835000000000043
+ 20
+5.1
+ 10
+10.830000000000044
+ 20
+5.1
+ 10
+10.825000000000045
+ 20
+5.1
+ 10
+10.820000000000048
+ 20
+5.1
+ 10
+10.81500000000005
+ 20
+5.1
+ 10
+10.81000000000005
+ 20
+5.1
+ 10
+10.805000000000051
+ 20
+5.1
+ 10
+10.800000000000052
+ 20
+5.1
+  0
+LWPOLYLINE
+  5
+142
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+10.800000000000052
+ 20
+5.1
+ 10
+10.805000000000051
+ 20
+5.1
+ 10
+10.81000000000005
+ 20
+5.1
+ 10
+10.815000000000047
+ 20
+5.1
+ 10
+10.820000000000046
+ 20
+5.1
+ 10
+10.825000000000045
+ 20
+5.1
+ 10
+10.830000000000044
+ 20
+5.1
+ 10
+10.835000000000043
+ 20
+5.1
+ 10
+10.84000000000004
+ 20
+5.1
+ 10
+10.84500000000004
+ 20
+5.1
+ 10
+10.850000000000039
+ 20
+5.1
+ 10
+10.855000000000038
+ 20
+5.1
+ 10
+10.860000000000037
+ 20
+5.1
+ 10
+10.865000000000036
+ 20
+5.1
+ 10
+10.870000000000033
+ 20
+5.1
+ 10
+10.875000000000032
+ 20
+5.1
+ 10
+10.880000000000031
+ 20
+5.1
+ 10
+10.88500000000003
+ 20
+5.1
+ 10
+10.890000000000029
+ 20
+5.1
+ 10
+10.895000000000028
+ 20
+5.1
+ 10
+10.900000000000025
+ 20
+5.1
+ 10
+10.905000000000024
+ 20
+5.1
+ 10
+10.910000000000023
+ 20
+5.1
+ 10
+10.915000000000022
+ 20
+5.1
+ 10
+10.920000000000021
+ 20
+5.1
+ 10
+10.92500000000002
+ 20
+5.1
+ 10
+10.930000000000017
+ 20
+5.1
+ 10
+10.935000000000016
+ 20
+5.1
+ 10
+10.940000000000015
+ 20
+5.1
+ 10
+10.945000000000014
+ 20
+5.1
+ 10
+10.950000000000014
+ 20
+5.1
+ 10
+10.95500000000001
+ 20
+5.1
+ 10
+10.96000000000001
+ 20
+5.1
+ 10
+10.965000000000009
+ 20
+5.1
+ 10
+10.970000000000008
+ 20
+5.1
+ 10
+10.975000000000007
+ 20
+5.1
+ 10
+10.980000000000006
+ 20
+5.1
+ 10
+10.985000000000005
+ 20
+5.1
+ 10
+10.990000000000002
+ 20
+5.1
+ 10
+10.995000000000001
+ 20
+5.1
+ 10
+11.0
+ 20
+5.1
+  0
+LWPOLYLINE
+  5
+143
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+11.0
+ 20
+0.0
+ 10
+11.0
+ 20
+5.1
+  0
+LWPOLYLINE
+  5
+144
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+11.0
+ 20
+0.0
+ 10
+10.9
+ 20
+0.0
+ 10
+10.8
+ 20
+0.0
+ 10
+10.7
+ 20
+0.0
+ 10
+10.6
+ 20
+0.0
+ 10
+10.5
+ 20
+0.0
+ 10
+10.4
+ 20
+0.0
+ 10
+10.3
+ 20
+0.0
+ 10
+10.2
+ 20
+0.0
+ 10
+10.1
+ 20
+0.0
+ 10
+10.0
+ 20
+0.0
+ 10
+9.9
+ 20
+0.0
+ 10
+9.8
+ 20
+0.0
+ 10
+9.7
+ 20
+0.0
+ 10
+9.6
+ 20
+0.0
+ 10
+9.5
+ 20
+0.0
+ 10
+9.4
+ 20
+0.0
+ 10
+9.3
+ 20
+0.0
+ 10
+9.2
+ 20
+0.0
+ 10
+9.1
+ 20
+0.0
+ 10
+8.999999999999586
+ 20
+0.0
+ 10
+8.899999999999999
+ 20
+0.0
+ 10
+8.8
+ 20
+0.0
+ 10
+8.7
+ 20
+0.0
+ 10
+8.6
+ 20
+0.0
+ 10
+8.5
+ 20
+0.0
+ 10
+8.399999999999999
+ 20
+0.0
+ 10
+8.299999999999999
+ 20
+0.0
+ 10
+8.2
+ 20
+0.0
+ 10
+8.1
+ 20
+0.0
+ 10
+7.999999999999999
+ 20
+0.0
+ 10
+7.9
+ 20
+0.0
+ 10
+7.799999999999999
+ 20
+0.0
+ 10
+7.699999999999999
+ 20
+0.0
+ 10
+7.6
+ 20
+0.0
+ 10
+7.499999999999999
+ 20
+0.0
+ 10
+7.4
+ 20
+0.0
+ 10
+7.299999999999999
+ 20
+0.0
+ 10
+7.2
+ 20
+0.0
+ 10
+7.1
+ 20
+0.0
+ 10
+7.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+145
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+7.0
+ 20
+0.0
+ 10
+7.1
+ 20
+0.0
+ 10
+7.199999999999999
+ 20
+0.0
+ 10
+7.3
+ 20
+0.0
+ 10
+7.4
+ 20
+0.0
+ 10
+7.5
+ 20
+0.0
+ 10
+7.6
+ 20
+0.0
+ 10
+7.699999999999999
+ 20
+0.0
+ 10
+7.800000000000001
+ 20
+0.0
+ 10
+7.9
+ 20
+0.0
+ 10
+8.0
+ 20
+0.0
+ 10
+8.100000000000001
+ 20
+0.0
+ 10
+8.200000000000001
+ 20
+0.0
+ 10
+8.299999999999999
+ 20
+0.0
+ 10
+8.399999999999999
+ 20
+0.0
+ 10
+8.5
+ 20
+0.0
+ 10
+8.6
+ 20
+0.0
+ 10
+8.7
+ 20
+0.0
+ 10
+8.8
+ 20
+0.0
+ 10
+8.9
+ 20
+0.0
+ 10
+9.000000000000414
+ 20
+0.0
+ 10
+9.100000000000001
+ 20
+0.0
+ 10
+9.200000000000001
+ 20
+0.0
+ 10
+9.3
+ 20
+0.0
+ 10
+9.4
+ 20
+0.0
+ 10
+9.5
+ 20
+0.0
+ 10
+9.6
+ 20
+0.0
+ 10
+9.700000000000001
+ 20
+0.0
+ 10
+9.799999999999999
+ 20
+0.0
+ 10
+9.9
+ 20
+0.0
+ 10
+10.0
+ 20
+0.0
+ 10
+10.1
+ 20
+0.0
+ 10
+10.2
+ 20
+0.0
+ 10
+10.299999999999999
+ 20
+0.0
+ 10
+10.4
+ 20
+0.0
+ 10
+10.5
+ 20
+0.0
+ 10
+10.6
+ 20
+0.0
+ 10
+10.7
+ 20
+0.0
+ 10
+10.799999999999999
+ 20
+0.0
+ 10
+10.9
+ 20
+0.0
+ 10
+11.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+146
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+5.0
+ 10
+19.2
+ 20
+4.100000000000001
+  0
+LWPOLYLINE
+  5
+147
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+4.100000000000001
+ 10
+19.2
+ 20
+4.100000000000001
+  0
+LWPOLYLINE
+  5
+148
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+36.9
+ 10
+19.2
+ 20
+36.9
+  0
+LWPOLYLINE
+  5
+149
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+36.9
+ 10
+19.2
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+14A
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+36.0
+ 10
+10.8
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+14B
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+10.800000000000052
+ 20
+36.0
+ 10
+10.705000000000052
+ 20
+36.0
+ 10
+10.61000000000005
+ 20
+36.0
+ 10
+10.515000000000049
+ 20
+36.0
+ 10
+10.420000000000048
+ 20
+36.0
+ 10
+10.325000000000045
+ 20
+36.0
+ 10
+10.230000000000045
+ 20
+36.0
+ 10
+10.135000000000044
+ 20
+36.0
+ 10
+10.040000000000042
+ 20
+36.0
+ 10
+9.945000000000041
+ 20
+36.0
+ 10
+9.85000000000004
+ 20
+36.0
+ 10
+9.755000000000038
+ 20
+36.0
+ 10
+9.660000000000037
+ 20
+36.0
+ 10
+9.565000000000035
+ 20
+36.0
+ 10
+9.470000000000034
+ 20
+36.0
+ 10
+9.375000000000032
+ 20
+36.0
+ 10
+9.280000000000031
+ 20
+36.0
+ 10
+9.18500000000003
+ 20
+36.0
+ 10
+9.090000000000028
+ 20
+36.0
+ 10
+8.995000000000028
+ 20
+36.0
+ 10
+8.900000000000027
+ 20
+36.0
+ 10
+8.805000000000025
+ 20
+36.0
+ 10
+8.710000000000024
+ 20
+36.0
+ 10
+8.615000000000023
+ 20
+36.0
+ 10
+8.520000000000021
+ 20
+36.0
+ 10
+8.42500000000002
+ 20
+36.0
+ 10
+8.33000000000002
+ 20
+36.0
+ 10
+8.235000000000017
+ 20
+36.0
+ 10
+8.140000000000017
+ 20
+36.0
+ 10
+8.045000000000014
+ 20
+36.0
+ 10
+7.9500000000000135
+ 20
+36.0
+ 10
+7.855000000000013
+ 20
+36.0
+ 10
+7.7600000000000104
+ 20
+36.0
+ 10
+7.66500000000001
+ 20
+36.0
+ 10
+7.570000000000007
+ 20
+36.0
+ 10
+7.475000000000007
+ 20
+36.0
+ 10
+7.380000000000006
+ 20
+36.0
+ 10
+7.285000000000004
+ 20
+36.0
+ 10
+7.190000000000003
+ 20
+36.0
+ 10
+7.095000000000002
+ 20
+36.0
+ 10
+7.0
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+14C
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+7.0
+ 20
+36.0
+ 10
+7.095000000000001
+ 20
+36.0
+ 10
+7.190000000000003
+ 20
+36.0
+ 10
+7.285000000000004
+ 20
+36.0
+ 10
+7.380000000000005
+ 20
+36.0
+ 10
+7.475000000000007
+ 20
+36.0
+ 10
+7.570000000000007
+ 20
+36.0
+ 10
+7.665000000000009
+ 20
+36.0
+ 10
+7.7600000000000104
+ 20
+36.0
+ 10
+7.855000000000011
+ 20
+36.0
+ 10
+7.9500000000000135
+ 20
+36.0
+ 10
+8.045000000000014
+ 20
+36.0
+ 10
+8.140000000000017
+ 20
+36.0
+ 10
+8.235000000000017
+ 20
+36.0
+ 10
+8.330000000000018
+ 20
+36.0
+ 10
+8.42500000000002
+ 20
+36.0
+ 10
+8.520000000000021
+ 20
+36.0
+ 10
+8.615000000000022
+ 20
+36.0
+ 10
+8.710000000000024
+ 20
+36.0
+ 10
+8.805000000000025
+ 20
+36.0
+ 10
+8.900000000000027
+ 20
+36.0
+ 10
+8.995000000000028
+ 20
+36.0
+ 10
+9.090000000000028
+ 20
+36.0
+ 10
+9.185000000000027
+ 20
+36.0
+ 10
+9.28000000000003
+ 20
+36.0
+ 10
+9.375000000000032
+ 20
+36.0
+ 10
+9.470000000000033
+ 20
+36.0
+ 10
+9.565000000000033
+ 20
+36.0
+ 10
+9.660000000000036
+ 20
+36.0
+ 10
+9.755000000000038
+ 20
+36.0
+ 10
+9.850000000000039
+ 20
+36.0
+ 10
+9.94500000000004
+ 20
+36.0
+ 10
+10.04000000000004
+ 20
+36.0
+ 10
+10.135000000000042
+ 20
+36.0
+ 10
+10.230000000000043
+ 20
+36.0
+ 10
+10.325000000000044
+ 20
+36.0
+ 10
+10.420000000000046
+ 20
+36.0
+ 10
+10.515000000000049
+ 20
+36.0
+ 10
+10.61000000000005
+ 20
+36.0
+ 10
+10.70500000000005
+ 20
+36.0
+ 10
+10.800000000000052
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+14D
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+10.800000000000052
+ 20
+36.0
+ 10
+10.705000000000052
+ 20
+36.0
+ 10
+10.61000000000005
+ 20
+36.0
+ 10
+10.515000000000049
+ 20
+36.0
+ 10
+10.420000000000048
+ 20
+36.0
+ 10
+10.325000000000045
+ 20
+36.0
+ 10
+10.230000000000045
+ 20
+36.0
+ 10
+10.135000000000044
+ 20
+36.0
+ 10
+10.040000000000042
+ 20
+36.0
+ 10
+9.945000000000041
+ 20
+36.0
+ 10
+9.85000000000004
+ 20
+36.0
+ 10
+9.755000000000038
+ 20
+36.0
+ 10
+9.660000000000037
+ 20
+36.0
+ 10
+9.565000000000035
+ 20
+36.0
+ 10
+9.470000000000034
+ 20
+36.0
+ 10
+9.375000000000032
+ 20
+36.0
+ 10
+9.280000000000031
+ 20
+36.0
+ 10
+9.18500000000003
+ 20
+36.0
+ 10
+9.090000000000028
+ 20
+36.0
+ 10
+8.995000000000028
+ 20
+36.0
+ 10
+8.900000000000027
+ 20
+36.0
+ 10
+8.805000000000025
+ 20
+36.0
+ 10
+8.710000000000024
+ 20
+36.0
+ 10
+8.615000000000023
+ 20
+36.0
+ 10
+8.520000000000021
+ 20
+36.0
+ 10
+8.42500000000002
+ 20
+36.0
+ 10
+8.33000000000002
+ 20
+36.0
+ 10
+8.235000000000017
+ 20
+36.0
+ 10
+8.140000000000017
+ 20
+36.0
+ 10
+8.045000000000014
+ 20
+36.0
+ 10
+7.9500000000000135
+ 20
+36.0
+ 10
+7.855000000000013
+ 20
+36.0
+ 10
+7.7600000000000104
+ 20
+36.0
+ 10
+7.66500000000001
+ 20
+36.0
+ 10
+7.570000000000007
+ 20
+36.0
+ 10
+7.475000000000007
+ 20
+36.0
+ 10
+7.380000000000006
+ 20
+36.0
+ 10
+7.285000000000004
+ 20
+36.0
+ 10
+7.190000000000003
+ 20
+36.0
+ 10
+7.095000000000002
+ 20
+36.0
+ 10
+7.0
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+14E
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+7.0
+ 20
+36.0
+ 10
+7.095000000000001
+ 20
+36.0
+ 10
+7.190000000000003
+ 20
+36.0
+ 10
+7.285000000000004
+ 20
+36.0
+ 10
+7.380000000000005
+ 20
+36.0
+ 10
+7.475000000000007
+ 20
+36.0
+ 10
+7.570000000000007
+ 20
+36.0
+ 10
+7.665000000000009
+ 20
+36.0
+ 10
+7.7600000000000104
+ 20
+36.0
+ 10
+7.855000000000011
+ 20
+36.0
+ 10
+7.9500000000000135
+ 20
+36.0
+ 10
+8.045000000000014
+ 20
+36.0
+ 10
+8.140000000000017
+ 20
+36.0
+ 10
+8.235000000000017
+ 20
+36.0
+ 10
+8.330000000000018
+ 20
+36.0
+ 10
+8.42500000000002
+ 20
+36.0
+ 10
+8.520000000000021
+ 20
+36.0
+ 10
+8.615000000000022
+ 20
+36.0
+ 10
+8.710000000000024
+ 20
+36.0
+ 10
+8.805000000000025
+ 20
+36.0
+ 10
+8.900000000000027
+ 20
+36.0
+ 10
+8.995000000000028
+ 20
+36.0
+ 10
+9.090000000000028
+ 20
+36.0
+ 10
+9.185000000000027
+ 20
+36.0
+ 10
+9.28000000000003
+ 20
+36.0
+ 10
+9.375000000000032
+ 20
+36.0
+ 10
+9.470000000000033
+ 20
+36.0
+ 10
+9.565000000000033
+ 20
+36.0
+ 10
+9.660000000000036
+ 20
+36.0
+ 10
+9.755000000000038
+ 20
+36.0
+ 10
+9.850000000000039
+ 20
+36.0
+ 10
+9.94500000000004
+ 20
+36.0
+ 10
+10.04000000000004
+ 20
+36.0
+ 10
+10.135000000000042
+ 20
+36.0
+ 10
+10.230000000000043
+ 20
+36.0
+ 10
+10.325000000000044
+ 20
+36.0
+ 10
+10.420000000000046
+ 20
+36.0
+ 10
+10.515000000000049
+ 20
+36.0
+ 10
+10.61000000000005
+ 20
+36.0
+ 10
+10.70500000000005
+ 20
+36.0
+ 10
+10.800000000000052
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+14F
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+11.0
+ 20
+38.5
+ 10
+11.0
+ 20
+35.9
+  0
+LWPOLYLINE
+  5
+150
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+10.800000000000052
+ 20
+35.9
+ 10
+10.805000000000051
+ 20
+35.9
+ 10
+10.81000000000005
+ 20
+35.9
+ 10
+10.815000000000047
+ 20
+35.9
+ 10
+10.820000000000046
+ 20
+35.9
+ 10
+10.825000000000045
+ 20
+35.9
+ 10
+10.830000000000044
+ 20
+35.9
+ 10
+10.835000000000043
+ 20
+35.9
+ 10
+10.84000000000004
+ 20
+35.9
+ 10
+10.84500000000004
+ 20
+35.9
+ 10
+10.850000000000039
+ 20
+35.9
+ 10
+10.855000000000038
+ 20
+35.9
+ 10
+10.860000000000037
+ 20
+35.9
+ 10
+10.865000000000036
+ 20
+35.9
+ 10
+10.870000000000033
+ 20
+35.9
+ 10
+10.875000000000032
+ 20
+35.9
+ 10
+10.880000000000031
+ 20
+35.9
+ 10
+10.88500000000003
+ 20
+35.9
+ 10
+10.890000000000029
+ 20
+35.9
+ 10
+10.895000000000028
+ 20
+35.9
+ 10
+10.900000000000025
+ 20
+35.9
+ 10
+10.905000000000024
+ 20
+35.9
+ 10
+10.910000000000023
+ 20
+35.9
+ 10
+10.915000000000022
+ 20
+35.9
+ 10
+10.920000000000021
+ 20
+35.9
+ 10
+10.92500000000002
+ 20
+35.9
+ 10
+10.930000000000017
+ 20
+35.9
+ 10
+10.935000000000016
+ 20
+35.9
+ 10
+10.940000000000015
+ 20
+35.9
+ 10
+10.945000000000014
+ 20
+35.9
+ 10
+10.950000000000014
+ 20
+35.9
+ 10
+10.95500000000001
+ 20
+35.9
+ 10
+10.96000000000001
+ 20
+35.9
+ 10
+10.965000000000009
+ 20
+35.9
+ 10
+10.970000000000008
+ 20
+35.9
+ 10
+10.975000000000007
+ 20
+35.9
+ 10
+10.980000000000006
+ 20
+35.9
+ 10
+10.985000000000005
+ 20
+35.9
+ 10
+10.990000000000002
+ 20
+35.9
+ 10
+10.995000000000001
+ 20
+35.9
+ 10
+11.0
+ 20
+35.9
+  0
+LWPOLYLINE
+  5
+151
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+11.0
+ 20
+35.9
+ 10
+10.995000000000001
+ 20
+35.9
+ 10
+10.990000000000002
+ 20
+35.9
+ 10
+10.985000000000005
+ 20
+35.9
+ 10
+10.980000000000006
+ 20
+35.9
+ 10
+10.975000000000007
+ 20
+35.9
+ 10
+10.970000000000008
+ 20
+35.9
+ 10
+10.965000000000009
+ 20
+35.9
+ 10
+10.96000000000001
+ 20
+35.9
+ 10
+10.955000000000013
+ 20
+35.9
+ 10
+10.950000000000014
+ 20
+35.9
+ 10
+10.945000000000014
+ 20
+35.9
+ 10
+10.940000000000015
+ 20
+35.9
+ 10
+10.935000000000016
+ 20
+35.9
+ 10
+10.93000000000002
+ 20
+35.9
+ 10
+10.92500000000002
+ 20
+35.9
+ 10
+10.920000000000021
+ 20
+35.9
+ 10
+10.915000000000022
+ 20
+35.9
+ 10
+10.910000000000023
+ 20
+35.9
+ 10
+10.905000000000024
+ 20
+35.9
+ 10
+10.900000000000027
+ 20
+35.9
+ 10
+10.895000000000028
+ 20
+35.9
+ 10
+10.890000000000029
+ 20
+35.9
+ 10
+10.88500000000003
+ 20
+35.9
+ 10
+10.880000000000031
+ 20
+35.9
+ 10
+10.875000000000034
+ 20
+35.9
+ 10
+10.870000000000035
+ 20
+35.9
+ 10
+10.865000000000036
+ 20
+35.9
+ 10
+10.860000000000037
+ 20
+35.9
+ 10
+10.855000000000038
+ 20
+35.9
+ 10
+10.850000000000039
+ 20
+35.9
+ 10
+10.845000000000041
+ 20
+35.9
+ 10
+10.840000000000042
+ 20
+35.9
+ 10
+10.835000000000043
+ 20
+35.9
+ 10
+10.830000000000044
+ 20
+35.9
+ 10
+10.825000000000045
+ 20
+35.9
+ 10
+10.820000000000048
+ 20
+35.9
+ 10
+10.81500000000005
+ 20
+35.9
+ 10
+10.81000000000005
+ 20
+35.9
+ 10
+10.805000000000051
+ 20
+35.9
+ 10
+10.800000000000052
+ 20
+35.9
+  0
+LWPOLYLINE
+  5
+152
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+11.0
+ 20
+38.5
+ 10
+11.0
+ 20
+35.9
+  0
+LWPOLYLINE
+  5
+153
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+10.800000000000052
+ 20
+35.9
+ 10
+10.805000000000051
+ 20
+35.9
+ 10
+10.81000000000005
+ 20
+35.9
+ 10
+10.815000000000047
+ 20
+35.9
+ 10
+10.820000000000046
+ 20
+35.9
+ 10
+10.825000000000045
+ 20
+35.9
+ 10
+10.830000000000044
+ 20
+35.9
+ 10
+10.835000000000043
+ 20
+35.9
+ 10
+10.84000000000004
+ 20
+35.9
+ 10
+10.84500000000004
+ 20
+35.9
+ 10
+10.850000000000039
+ 20
+35.9
+ 10
+10.855000000000038
+ 20
+35.9
+ 10
+10.860000000000037
+ 20
+35.9
+ 10
+10.865000000000036
+ 20
+35.9
+ 10
+10.870000000000033
+ 20
+35.9
+ 10
+10.875000000000032
+ 20
+35.9
+ 10
+10.880000000000031
+ 20
+35.9
+ 10
+10.88500000000003
+ 20
+35.9
+ 10
+10.890000000000029
+ 20
+35.9
+ 10
+10.895000000000028
+ 20
+35.9
+ 10
+10.900000000000025
+ 20
+35.9
+ 10
+10.905000000000024
+ 20
+35.9
+ 10
+10.910000000000023
+ 20
+35.9
+ 10
+10.915000000000022
+ 20
+35.9
+ 10
+10.920000000000021
+ 20
+35.9
+ 10
+10.92500000000002
+ 20
+35.9
+ 10
+10.930000000000017
+ 20
+35.9
+ 10
+10.935000000000016
+ 20
+35.9
+ 10
+10.940000000000015
+ 20
+35.9
+ 10
+10.945000000000014
+ 20
+35.9
+ 10
+10.950000000000014
+ 20
+35.9
+ 10
+10.95500000000001
+ 20
+35.9
+ 10
+10.96000000000001
+ 20
+35.9
+ 10
+10.965000000000009
+ 20
+35.9
+ 10
+10.970000000000008
+ 20
+35.9
+ 10
+10.975000000000007
+ 20
+35.9
+ 10
+10.980000000000006
+ 20
+35.9
+ 10
+10.985000000000005
+ 20
+35.9
+ 10
+10.990000000000002
+ 20
+35.9
+ 10
+10.995000000000001
+ 20
+35.9
+ 10
+11.0
+ 20
+35.9
+  0
+LWPOLYLINE
+  5
+154
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+11.0
+ 20
+35.9
+ 10
+10.995000000000001
+ 20
+35.9
+ 10
+10.990000000000002
+ 20
+35.9
+ 10
+10.985000000000005
+ 20
+35.9
+ 10
+10.980000000000006
+ 20
+35.9
+ 10
+10.975000000000007
+ 20
+35.9
+ 10
+10.970000000000008
+ 20
+35.9
+ 10
+10.965000000000009
+ 20
+35.9
+ 10
+10.96000000000001
+ 20
+35.9
+ 10
+10.955000000000013
+ 20
+35.9
+ 10
+10.950000000000014
+ 20
+35.9
+ 10
+10.945000000000014
+ 20
+35.9
+ 10
+10.940000000000015
+ 20
+35.9
+ 10
+10.935000000000016
+ 20
+35.9
+ 10
+10.93000000000002
+ 20
+35.9
+ 10
+10.92500000000002
+ 20
+35.9
+ 10
+10.920000000000021
+ 20
+35.9
+ 10
+10.915000000000022
+ 20
+35.9
+ 10
+10.910000000000023
+ 20
+35.9
+ 10
+10.905000000000024
+ 20
+35.9
+ 10
+10.900000000000027
+ 20
+35.9
+ 10
+10.895000000000028
+ 20
+35.9
+ 10
+10.890000000000029
+ 20
+35.9
+ 10
+10.88500000000003
+ 20
+35.9
+ 10
+10.880000000000031
+ 20
+35.9
+ 10
+10.875000000000034
+ 20
+35.9
+ 10
+10.870000000000035
+ 20
+35.9
+ 10
+10.865000000000036
+ 20
+35.9
+ 10
+10.860000000000037
+ 20
+35.9
+ 10
+10.855000000000038
+ 20
+35.9
+ 10
+10.850000000000039
+ 20
+35.9
+ 10
+10.845000000000041
+ 20
+35.9
+ 10
+10.840000000000042
+ 20
+35.9
+ 10
+10.835000000000043
+ 20
+35.9
+ 10
+10.830000000000044
+ 20
+35.9
+ 10
+10.825000000000045
+ 20
+35.9
+ 10
+10.820000000000048
+ 20
+35.9
+ 10
+10.81500000000005
+ 20
+35.9
+ 10
+10.81000000000005
+ 20
+35.9
+ 10
+10.805000000000051
+ 20
+35.9
+ 10
+10.800000000000052
+ 20
+35.9
+  0
+LWPOLYLINE
+  5
+155
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+41.0
+ 10
+22.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+156
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+36.0
+ 10
+0.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+157
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+36.9
+ 10
+19.2
+ 20
+36.9
+  0
+LWPOLYLINE
+  5
+158
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+36.9
+ 10
+19.2
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+159
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+36.0
+ 10
+22.0
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+15A
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+22.0
+ 20
+36.0
+ 10
+22.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+15B
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+36.9
+ 10
+19.2
+ 20
+36.9
+  0
+LWPOLYLINE
+  5
+15C
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+4.100000000000001
+ 10
+19.2
+ 20
+36.9
+  0
+LWPOLYLINE
+  5
+15D
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+34.5
+ 10
+16.79
+ 20
+34.5
+  0
+LWPOLYLINE
+  5
+15E
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+6.5
+ 10
+16.79
+ 20
+6.5
+  0
+LWPOLYLINE
+  5
+15F
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+16.79
+ 20
+6.5
+ 10
+16.79
+ 20
+34.5
+  0
+LWPOLYLINE
+  5
+160
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+34.5
+ 10
+16.79
+ 20
+34.5
+  0
+LWPOLYLINE
+  5
+161
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+6.5
+ 10
+16.79
+ 20
+6.5
+  0
+LWPOLYLINE
+  5
+162
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+16.79
+ 20
+6.5
+ 10
+16.79
+ 20
+34.5
+  0
+LWPOLYLINE
+  5
+163
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+31.5
+ 10
+19.2
+ 20
+9.5
+  0
+LWPOLYLINE
+  5
+164
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+31.5
+ 10
+19.2
+ 20
+9.5
+  0
+LWPOLYLINE
+  5
+165
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+11.0
+ 20
+41.0
+ 10
+10.9
+ 20
+41.0
+ 10
+10.8
+ 20
+41.0
+ 10
+10.7
+ 20
+41.0
+ 10
+10.6
+ 20
+41.0
+ 10
+10.5
+ 20
+41.0
+ 10
+10.4
+ 20
+41.0
+ 10
+10.3
+ 20
+41.0
+ 10
+10.2
+ 20
+41.0
+ 10
+10.1
+ 20
+41.0
+ 10
+10.0
+ 20
+41.0
+ 10
+9.9
+ 20
+41.0
+ 10
+9.8
+ 20
+41.0
+ 10
+9.7
+ 20
+41.0
+ 10
+9.6
+ 20
+41.0
+ 10
+9.5
+ 20
+41.0
+ 10
+9.4
+ 20
+41.0
+ 10
+9.3
+ 20
+41.0
+ 10
+9.2
+ 20
+41.0
+ 10
+9.1
+ 20
+41.0
+ 10
+9.0
+ 20
+41.0
+ 10
+8.9
+ 20
+41.0
+ 10
+8.8
+ 20
+41.0
+ 10
+8.7
+ 20
+41.0
+ 10
+8.600000000000001
+ 20
+41.0
+ 10
+8.5
+ 20
+41.0
+ 10
+8.4
+ 20
+41.0
+ 10
+8.3
+ 20
+41.0
+ 10
+8.200000000000001
+ 20
+41.0
+ 10
+8.100000000000001
+ 20
+41.0
+ 10
+8.0
+ 20
+41.0
+ 10
+7.9
+ 20
+41.0
+ 10
+7.8
+ 20
+41.0
+ 10
+7.700000000000001
+ 20
+41.0
+ 10
+7.6000000000000005
+ 20
+41.0
+ 10
+7.500000000000001
+ 20
+41.0
+ 10
+7.4
+ 20
+41.0
+ 10
+7.300000000000001
+ 20
+41.0
+ 10
+7.200000000000001
+ 20
+41.0
+ 10
+7.1000000000000005
+ 20
+41.0
+ 10
+7.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+166
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+7.0
+ 20
+41.0
+ 10
+7.1
+ 20
+41.0
+ 10
+7.199999999999999
+ 20
+41.0
+ 10
+7.3
+ 20
+41.0
+ 10
+7.4
+ 20
+41.0
+ 10
+7.5
+ 20
+41.0
+ 10
+7.6
+ 20
+41.0
+ 10
+7.699999999999999
+ 20
+41.0
+ 10
+7.800000000000001
+ 20
+41.0
+ 10
+7.899999999999999
+ 20
+41.0
+ 10
+7.999999999999999
+ 20
+41.0
+ 10
+8.100000000000001
+ 20
+41.0
+ 10
+8.2
+ 20
+41.0
+ 10
+8.299999999999999
+ 20
+41.0
+ 10
+8.399999999999999
+ 20
+41.0
+ 10
+8.5
+ 20
+41.0
+ 10
+8.6
+ 20
+41.0
+ 10
+8.7
+ 20
+41.0
+ 10
+8.8
+ 20
+41.0
+ 10
+8.899999999999999
+ 20
+41.0
+ 10
+9.0
+ 20
+41.0
+ 10
+9.1
+ 20
+41.0
+ 10
+9.2
+ 20
+41.0
+ 10
+9.299999999999999
+ 20
+41.0
+ 10
+9.399999999999999
+ 20
+41.0
+ 10
+9.5
+ 20
+41.0
+ 10
+9.6
+ 20
+41.0
+ 10
+9.7
+ 20
+41.0
+ 10
+9.8
+ 20
+41.0
+ 10
+9.9
+ 20
+41.0
+ 10
+10.0
+ 20
+41.0
+ 10
+10.1
+ 20
+41.0
+ 10
+10.2
+ 20
+41.0
+ 10
+10.299999999999999
+ 20
+41.0
+ 10
+10.4
+ 20
+41.0
+ 10
+10.5
+ 20
+41.0
+ 10
+10.6
+ 20
+41.0
+ 10
+10.700000000000001
+ 20
+41.0
+ 10
+10.799999999999999
+ 20
+41.0
+ 10
+10.9
+ 20
+41.0
+ 10
+11.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+167
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+11.0
+ 20
+41.0
+ 10
+10.9
+ 20
+41.0
+ 10
+10.8
+ 20
+41.0
+ 10
+10.7
+ 20
+41.0
+ 10
+10.6
+ 20
+41.0
+ 10
+10.5
+ 20
+41.0
+ 10
+10.4
+ 20
+41.0
+ 10
+10.3
+ 20
+41.0
+ 10
+10.2
+ 20
+41.0
+ 10
+10.1
+ 20
+41.0
+ 10
+10.0
+ 20
+41.0
+ 10
+9.9
+ 20
+41.0
+ 10
+9.8
+ 20
+41.0
+ 10
+9.7
+ 20
+41.0
+ 10
+9.6
+ 20
+41.0
+ 10
+9.5
+ 20
+41.0
+ 10
+9.4
+ 20
+41.0
+ 10
+9.3
+ 20
+41.0
+ 10
+9.2
+ 20
+41.0
+ 10
+9.1
+ 20
+41.0
+ 10
+9.0
+ 20
+41.0
+ 10
+8.9
+ 20
+41.0
+ 10
+8.8
+ 20
+41.0
+ 10
+8.7
+ 20
+41.0
+ 10
+8.600000000000001
+ 20
+41.0
+ 10
+8.5
+ 20
+41.0
+ 10
+8.4
+ 20
+41.0
+ 10
+8.3
+ 20
+41.0
+ 10
+8.200000000000001
+ 20
+41.0
+ 10
+8.100000000000001
+ 20
+41.0
+ 10
+8.0
+ 20
+41.0
+ 10
+7.9
+ 20
+41.0
+ 10
+7.8
+ 20
+41.0
+ 10
+7.700000000000001
+ 20
+41.0
+ 10
+7.6000000000000005
+ 20
+41.0
+ 10
+7.500000000000001
+ 20
+41.0
+ 10
+7.4
+ 20
+41.0
+ 10
+7.300000000000001
+ 20
+41.0
+ 10
+7.200000000000001
+ 20
+41.0
+ 10
+7.1000000000000005
+ 20
+41.0
+ 10
+7.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+168
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+7.0
+ 20
+41.0
+ 10
+7.1
+ 20
+41.0
+ 10
+7.199999999999999
+ 20
+41.0
+ 10
+7.3
+ 20
+41.0
+ 10
+7.4
+ 20
+41.0
+ 10
+7.5
+ 20
+41.0
+ 10
+7.6
+ 20
+41.0
+ 10
+7.699999999999999
+ 20
+41.0
+ 10
+7.800000000000001
+ 20
+41.0
+ 10
+7.899999999999999
+ 20
+41.0
+ 10
+7.999999999999999
+ 20
+41.0
+ 10
+8.100000000000001
+ 20
+41.0
+ 10
+8.2
+ 20
+41.0
+ 10
+8.299999999999999
+ 20
+41.0
+ 10
+8.399999999999999
+ 20
+41.0
+ 10
+8.5
+ 20
+41.0
+ 10
+8.6
+ 20
+41.0
+ 10
+8.7
+ 20
+41.0
+ 10
+8.8
+ 20
+41.0
+ 10
+8.899999999999999
+ 20
+41.0
+ 10
+9.0
+ 20
+41.0
+ 10
+9.1
+ 20
+41.0
+ 10
+9.2
+ 20
+41.0
+ 10
+9.299999999999999
+ 20
+41.0
+ 10
+9.399999999999999
+ 20
+41.0
+ 10
+9.5
+ 20
+41.0
+ 10
+9.6
+ 20
+41.0
+ 10
+9.7
+ 20
+41.0
+ 10
+9.8
+ 20
+41.0
+ 10
+9.9
+ 20
+41.0
+ 10
+10.0
+ 20
+41.0
+ 10
+10.1
+ 20
+41.0
+ 10
+10.2
+ 20
+41.0
+ 10
+10.299999999999999
+ 20
+41.0
+ 10
+10.4
+ 20
+41.0
+ 10
+10.5
+ 20
+41.0
+ 10
+10.6
+ 20
+41.0
+ 10
+10.700000000000001
+ 20
+41.0
+ 10
+10.799999999999999
+ 20
+41.0
+ 10
+10.9
+ 20
+41.0
+ 10
+11.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+169
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+11.0
+ 20
+38.5
+ 10
+11.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+16A
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+11.0
+ 20
+38.5
+ 10
+11.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+16B
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+16.79
+ 20
+31.5
+ 10
+16.79
+ 20
+9.5
+  0
+LWPOLYLINE
+  5
+16C
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+16.79
+ 20
+31.5
+ 10
+16.79
+ 20
+9.5
+  0
+LWPOLYLINE
+  5
+16D
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+16.79
+ 20
+31.5
+ 10
+19.2
+ 20
+31.5
+  0
+LWPOLYLINE
+  5
+16E
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+16.79
+ 20
+9.5
+ 10
+19.2
+ 20
+9.5
+  0
+LWPOLYLINE
+  5
+16F
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+16.79
+ 20
+9.5
+ 10
+19.2
+ 20
+9.5
+  0
+LWPOLYLINE
+  5
+170
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+16.79
+ 20
+31.5
+ 10
+19.2
+ 20
+31.5
+  0
+LWPOLYLINE
+  5
+171
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+7.0
+ 20
+5.0
+ 10
+7.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+172
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+7.0
+ 20
+5.0
+ 10
+7.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+173
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+7.0
+ 20
+36.0
+ 10
+7.0
+ 20
+38.5
+  0
+LWPOLYLINE
+  5
+174
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+7.0
+ 20
+36.0
+ 10
+7.0
+ 20
+38.5
+  0
+LWPOLYLINE
+  5
+175
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+7.0
+ 20
+41.0
+ 10
+7.0
+ 20
+38.5
+  0
+LWPOLYLINE
+  5
+176
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+7.0
+ 20
+41.0
+ 10
+7.0
+ 20
+38.5
+  0
+LWPOLYLINE
+  5
+177
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+4.100000000000001
+ 10
+10.8
+ 20
+36.9
+  0
+LWPOLYLINE
+  5
+178
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+5.0
+ 10
+10.8
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+179
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 10
+0.0
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+17A
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 10
+22.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+17B
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+22.0
+ 20
+0.0
+ 10
+22.0
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+17C
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+5.0
+ 10
+22.0
+ 20
+5.0
+  0
+LWPOLYLINE
+  5
+17D
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+4.100000000000001
+ 10
+19.2
+ 20
+4.100000000000001
+  0
+LWPOLYLINE
+  5
+17E
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+4.100000000000001
+ 10
+19.2
+ 20
+36.9
+  0
+LWPOLYLINE
+  5
+17F
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+10.8
+ 20
+36.9
+ 10
+19.2
+ 20
+36.9
+  0
+LWPOLYLINE
+  5
+180
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+41.0
+ 10
+22.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+181
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+36.0
+ 10
+0.0
+ 20
+41.0
+  0
+LWPOLYLINE
+  5
+182
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+36.0
+ 10
+10.8
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+183
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+19.2
+ 20
+36.0
+ 10
+22.0
+ 20
+36.0
+  0
+LWPOLYLINE
+  5
+184
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+22.0
+ 20
+36.0
+ 10
+22.0
+ 20
+41.0
+  0
+TEXT
+  5
+185
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+0.0
+ 20
+-14.0
+ 30
+0.0
+ 40
+3.5
+  1
+TOP
+ 11
+0.0
+ 21
+-14.0
+ 31
+0.0
+100
+AcDbText
+  0
+DIMENSION
+  5
+186
+330
+17
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbDimension
+280
+0
+  2
+*D3
+  3
+EZDXF
+ 10
+0.0
+ 20
+-7.0
+ 30
+0.0
+ 11
+11.0
+ 21
+-5.4
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+22
+100
+AcDbAlignedDimension
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 14
+22.0
+ 24
+0.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+140
+1040
+3.0
+1070
+41
+1040
+2.5
+1070
+44
+1040
+1.0
+1070
+42
+1040
+1.0
+1070
+271
+1070
+1
+1002
+}
+  0
+DIMENSION
+  5
+195
+330
+17
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbDimension
+280
+0
+  2
+*D4
+  3
+EZDXF
+ 10
+-7.0
+ 20
+0.0
+ 30
+0.0
+ 11
+-8.6
+ 21
+20.5
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+41
+100
+AcDbAlignedDimension
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 14
+0.0
+ 24
+41.0
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+140
+1040
+3.0
+1070
+41
+1040
+2.5
+1070
+44
+1040
+1.0
+1070
+42
+1040
+1.0
+1070
+271
+1070
+1
+1002
+}
+  0
+LWPOLYLINE
+  5
+1A4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+76.0
+ 10
+87.2
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1A5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+86.278220211292
+ 10
+87.2
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1A6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+98.278220211292
+ 10
+87.2
+ 20
+88.021779788708
+  0
+LWPOLYLINE
+  5
+1A7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+108.15
+ 10
+87.2
+ 20
+100.021779788708
+  0
+LWPOLYLINE
+  5
+1A8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+108.15
+ 10
+87.2
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+1A9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+100.021779788708
+ 10
+87.2
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1AA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+100.021779788708
+ 10
+87.2
+ 20
+98.278220211292
+  0
+LWPOLYLINE
+  5
+1AB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+88.021779788708
+ 10
+87.2
+ 20
+98.278220211292
+  0
+LWPOLYLINE
+  5
+1AC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+88.021779788708
+ 10
+87.2
+ 20
+86.278220211292
+  0
+LWPOLYLINE
+  5
+1AD
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+78.15
+ 10
+87.2
+ 20
+86.278220211292
+  0
+LWPOLYLINE
+  5
+1AE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+78.4
+ 10
+87.2
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+1AF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+78.4
+ 10
+87.2
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+1B0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+76.0
+ 10
+78.8
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1B1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+76.0
+ 10
+78.8
+ 20
+76.0
+  0
+LWPOLYLINE
+  5
+1B2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+78.15
+ 10
+78.8
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1B3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+78.15
+ 10
+87.2
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1B4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+78.15
+ 10
+76.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1B5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+78.15
+ 10
+76.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1B6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+78.15
+ 10
+98.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1B7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+108.15
+ 10
+87.2
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1B8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.19999999999995
+ 20
+100.02177978870802
+ 10
+87.33318914114056
+ 20
+100.25532418809519
+ 10
+87.49649852700279
+ 20
+100.46889473450128
+ 10
+87.68697706170109
+ 20
+100.65863208354484
+ 10
+87.90118268697861
+ 20
+100.82110757062628
+ 10
+88.1352445822082
+ 20
+100.95338516889757
+ 10
+88.38493311237947
+ 20
+101.05307454498052
+ 10
+88.64573626007125
+ 20
+101.11837425368543
+ 10
+88.91294116023897
+ 20
+101.14810429117688
+ 10
+89.18171926443573
+ 20
+101.14172741833137
+ 10
+89.4472135954999
+ 20
+101.0993588689618
+ 10
+89.70462651596628
+ 20
+101.02176426747526
+ 10
+89.94930642417431
+ 20
+100.91034579359322
+ 10
+90.176831811424
+ 20
+100.76711684414595
+ 10
+90.38309116121786
+ 20
+100.59466564981695
+ 10
+90.564357246763
+ 20
+100.39610850430454
+ 10
+90.71735448413375
+ 20
+100.17503345107644
+ 10
+90.8393181239845
+ 20
+99.9354354453309
+ 10
+90.92804421218335
+ 20
+99.68164416282534
+ 10
+90.98192941654928
+ 20
+99.41824576010934
+ 10
+91.0
+ 20
+99.15
+ 10
+90.98192941654928
+ 20
+98.88175423989065
+ 10
+90.92804421218337
+ 20
+98.61835583717468
+ 10
+90.8393181239845
+ 20
+98.3645645546691
+ 10
+90.71735448413375
+ 20
+98.12496654892355
+ 10
+90.564357246763
+ 20
+97.90389149569546
+ 10
+90.38309116121786
+ 20
+97.70533435018305
+ 10
+90.176831811424
+ 20
+97.53288315585405
+ 10
+89.94930642417431
+ 20
+97.38965420640676
+ 10
+89.70462651596628
+ 20
+97.27823573252473
+ 10
+89.4472135954999
+ 20
+97.2006411310382
+ 10
+89.18171926443574
+ 20
+97.15827258166863
+ 10
+88.91294116023897
+ 20
+97.15189570882312
+ 10
+88.64573626007126
+ 20
+97.18162574631457
+ 10
+88.38493311237947
+ 20
+97.24692545501948
+ 10
+88.1352445822082
+ 20
+97.34661483110241
+ 10
+87.90118268697861
+ 20
+97.47889242937372
+ 10
+87.68697706170109
+ 20
+97.64136791645515
+ 10
+87.49649852700279
+ 20
+97.8311052654987
+ 10
+87.33318914114058
+ 20
+98.04467581190481
+ 10
+87.19999999999995
+ 20
+98.27822021129197
+  0
+LWPOLYLINE
+  5
+1B9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.19999999999995
+ 20
+88.02177978870803
+ 10
+87.33318914114056
+ 20
+88.25532418809519
+ 10
+87.49649852700279
+ 20
+88.46889473450128
+ 10
+87.68697706170109
+ 20
+88.65863208354484
+ 10
+87.90118268697861
+ 20
+88.82110757062628
+ 10
+88.1352445822082
+ 20
+88.95338516889757
+ 10
+88.38493311237947
+ 20
+89.05307454498052
+ 10
+88.64573626007125
+ 20
+89.11837425368543
+ 10
+88.91294116023897
+ 20
+89.14810429117688
+ 10
+89.18171926443573
+ 20
+89.14172741833137
+ 10
+89.4472135954999
+ 20
+89.0993588689618
+ 10
+89.70462651596628
+ 20
+89.02176426747526
+ 10
+89.94930642417431
+ 20
+88.91034579359324
+ 10
+90.176831811424
+ 20
+88.76711684414595
+ 10
+90.38309116121786
+ 20
+88.59466564981695
+ 10
+90.564357246763
+ 20
+88.39610850430455
+ 10
+90.71735448413375
+ 20
+88.17503345107644
+ 10
+90.8393181239845
+ 20
+87.9354354453309
+ 10
+90.92804421218335
+ 20
+87.68164416282534
+ 10
+90.98192941654928
+ 20
+87.41824576010934
+ 10
+91.0
+ 20
+87.15
+ 10
+90.98192941654928
+ 20
+86.88175423989065
+ 10
+90.92804421218337
+ 20
+86.61835583717468
+ 10
+90.8393181239845
+ 20
+86.36456455466912
+ 10
+90.71735448413375
+ 20
+86.12496654892355
+ 10
+90.564357246763
+ 20
+85.90389149569546
+ 10
+90.38309116121786
+ 20
+85.70533435018305
+ 10
+90.176831811424
+ 20
+85.53288315585405
+ 10
+89.94930642417431
+ 20
+85.38965420640677
+ 10
+89.70462651596628
+ 20
+85.27823573252473
+ 10
+89.4472135954999
+ 20
+85.2006411310382
+ 10
+89.18171926443574
+ 20
+85.15827258166863
+ 10
+88.91294116023897
+ 20
+85.15189570882312
+ 10
+88.64573626007126
+ 20
+85.18162574631457
+ 10
+88.38493311237947
+ 20
+85.2469254550195
+ 10
+88.1352445822082
+ 20
+85.34661483110243
+ 10
+87.90118268697861
+ 20
+85.47889242937372
+ 10
+87.68697706170109
+ 20
+85.64136791645515
+ 10
+87.49649852700279
+ 20
+85.83110526549872
+ 10
+87.33318914114058
+ 20
+86.04467581190481
+ 10
+87.19999999999995
+ 20
+86.27822021129197
+  0
+LWPOLYLINE
+  5
+1BA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.0
+ 20
+87.15
+ 10
+87.00012713939354
+ 20
+87.17255086272716
+ 10
+87.00050854140974
+ 20
+87.1950988583513
+ 10
+87.00114415755738
+ 20
+87.21764112013395
+ 10
+87.0020339070246
+ 20
+87.24017478206561
+ 10
+87.00317767668919
+ 20
+87.26269697923016
+ 10
+87.00457532113298
+ 20
+87.28520484816912
+ 10
+87.0062266626603
+ 20
+87.30769552724567
+ 10
+87.00813149132058
+ 20
+87.33016615700852
+ 10
+87.01028956493508
+ 20
+87.35261388055544
+ 10
+87.0127006091276
+ 20
+87.37503584389647
+ 10
+87.01536431735947
+ 20
+87.39742919631676
+ 10
+87.01828035096844
+ 20
+87.41979109073911
+ 10
+87.02144833921174
+ 20
+87.44211868408578
+ 10
+87.02486787931329
+ 20
+87.46440913764013
+ 10
+87.02853853651483
+ 20
+87.4866596174074
+ 10
+87.03245984413122
+ 20
+87.50886729447507
+ 10
+87.0366313036098
+ 20
+87.53102934537256
+ 10
+87.04105238459374
+ 20
+87.55314295243016
+ 10
+87.04572252498947
+ 20
+87.57520530413728
+ 10
+87.05064113103819
+ 20
+87.5972135954999
+ 10
+87.0558075773913
+ 20
+87.6191650283972
+ 10
+87.06122120718996
+ 20
+87.64105681193733
+ 10
+87.06688133214854
+ 20
+87.66288616281219
+ 10
+87.0727872326422
+ 20
+87.68465030565135
+ 10
+87.07893815779832
+ 20
+87.7063464733749
+ 10
+87.08533332559202
+ 20
+87.72797190754522
+ 10
+87.09197192294553
+ 20
+87.74952385871774
+ 10
+87.09885310583161
+ 20
+87.77099958679044
+ 10
+87.10597599938086
+ 20
+87.79239636135229
+ 10
+87.1133396979929
+ 20
+87.81371146203034
+ 10
+87.12094326545154
+ 20
+87.83494217883563
+ 10
+87.12878573504386
+ 20
+87.85608581250769
+ 10
+87.136866109683
+ 20
+87.87713967485774
+ 10
+87.14518336203504
+ 20
+87.89810108911054
+ 10
+87.15373643464957
+ 20
+87.91896739024455
+ 10
+87.16252424009411
+ 20
+87.93973592533091
+ 10
+87.17154566109241
+ 20
+87.96040405387066
+ 10
+87.18079955066648
+ 20
+87.98096914813048
+ 10
+87.19028473228241
+ 20
+88.00142859347676
+ 10
+87.19999999999995
+ 20
+88.02177978870803
+  0
+LWPOLYLINE
+  5
+1BB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.19999999999995
+ 20
+86.27822021129197
+ 10
+87.19028473228241
+ 20
+86.29857140652324
+ 10
+87.18079955066648
+ 20
+86.31903085186951
+ 10
+87.17154566109241
+ 20
+86.33959594612934
+ 10
+87.16252424009411
+ 20
+86.36026407466909
+ 10
+87.15373643464957
+ 20
+86.38103260975545
+ 10
+87.14518336203504
+ 20
+86.40189891088946
+ 10
+87.136866109683
+ 20
+86.42286032514225
+ 10
+87.12878573504386
+ 20
+86.44391418749231
+ 10
+87.12094326545154
+ 20
+86.46505782116438
+ 10
+87.1133396979929
+ 20
+86.48628853796966
+ 10
+87.10597599938086
+ 20
+86.50760363864771
+ 10
+87.09885310583161
+ 20
+86.52900041320956
+ 10
+87.09197192294553
+ 20
+86.55047614128226
+ 10
+87.08533332559202
+ 20
+86.57202809245479
+ 10
+87.07893815779832
+ 20
+86.5936535266251
+ 10
+87.0727872326422
+ 20
+86.61534969434865
+ 10
+87.06688133214854
+ 20
+86.63711383718781
+ 10
+87.06122120718996
+ 20
+86.65894318806268
+ 10
+87.0558075773913
+ 20
+86.68083497160279
+ 10
+87.05064113103819
+ 20
+86.7027864045001
+ 10
+87.04572252498947
+ 20
+86.72479469586273
+ 10
+87.04105238459374
+ 20
+86.74685704756985
+ 10
+87.0366313036098
+ 20
+86.76897065462744
+ 10
+87.03245984413122
+ 20
+86.79113270552493
+ 10
+87.02853853651483
+ 20
+86.8133403825926
+ 10
+87.02486787931329
+ 20
+86.83559086235987
+ 10
+87.02144833921174
+ 20
+86.85788131591421
+ 10
+87.01828035096844
+ 20
+86.88020890926089
+ 10
+87.01536431735947
+ 20
+86.90257080368323
+ 10
+87.0127006091276
+ 20
+86.92496415610353
+ 10
+87.01028956493508
+ 20
+86.94738611944456
+ 10
+87.00813149132058
+ 20
+86.96983384299148
+ 10
+87.0062266626603
+ 20
+86.99230447275434
+ 10
+87.00457532113298
+ 20
+87.0147951518309
+ 10
+87.00317767668919
+ 20
+87.03730302076984
+ 10
+87.0020339070246
+ 20
+87.05982521793439
+ 10
+87.00114415755738
+ 20
+87.08235887986605
+ 10
+87.00050854140974
+ 20
+87.1049011416487
+ 10
+87.00012713939354
+ 20
+87.12744913727285
+ 10
+87.0
+ 20
+87.15
+  0
+LWPOLYLINE
+  5
+1BC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.0
+ 20
+87.15
+ 10
+87.02462331880972
+ 20
+86.83713106991954
+ 10
+87.09788696740969
+ 20
+86.5319660112501
+ 10
+87.21798695162326
+ 20
+86.24201900052091
+ 10
+87.3819660112501
+ 20
+85.97442949541505
+ 10
+87.58578643762691
+ 20
+85.7357864376269
+ 10
+87.82442949541505
+ 20
+85.5319660112501
+ 10
+88.0920190005209
+ 20
+85.36798695162327
+ 10
+88.3819660112501
+ 20
+85.2478869674097
+ 10
+88.68713106991953
+ 20
+85.17462331880972
+ 10
+89.0
+ 20
+85.15
+ 10
+89.31286893008047
+ 20
+85.17462331880972
+ 10
+89.6180339887499
+ 20
+85.2478869674097
+ 10
+89.9079809994791
+ 20
+85.36798695162327
+ 10
+90.17557050458495
+ 20
+85.5319660112501
+ 10
+90.41421356237309
+ 20
+85.7357864376269
+ 10
+90.6180339887499
+ 20
+85.97442949541505
+ 10
+90.78201304837674
+ 20
+86.24201900052091
+ 10
+90.90211303259031
+ 20
+86.5319660112501
+ 10
+90.97537668119028
+ 20
+86.83713106991954
+ 10
+91.0
+ 20
+87.15
+ 10
+90.97537668119028
+ 20
+87.46286893008046
+ 10
+90.90211303259031
+ 20
+87.76803398874989
+ 10
+90.78201304837674
+ 20
+88.0579809994791
+ 10
+90.6180339887499
+ 20
+88.32557050458495
+ 10
+90.41421356237309
+ 20
+88.5642135623731
+ 10
+90.17557050458495
+ 20
+88.76803398874989
+ 10
+89.9079809994791
+ 20
+88.93201304837673
+ 10
+89.6180339887499
+ 20
+89.05211303259031
+ 10
+89.31286893008047
+ 20
+89.12537668119028
+ 10
+89.0
+ 20
+89.15
+ 10
+88.68713106991953
+ 20
+89.12537668119028
+ 10
+88.3819660112501
+ 20
+89.05211303259031
+ 10
+88.0920190005209
+ 20
+88.93201304837673
+ 10
+87.82442949541505
+ 20
+88.76803398874989
+ 10
+87.58578643762691
+ 20
+88.5642135623731
+ 10
+87.3819660112501
+ 20
+88.32557050458495
+ 10
+87.21798695162326
+ 20
+88.0579809994791
+ 10
+87.09788696740969
+ 20
+87.76803398874989
+ 10
+87.02462331880973
+ 20
+87.46286893008046
+ 10
+87.0
+ 20
+87.15
+  0
+LWPOLYLINE
+  5
+1BD
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.0
+ 20
+99.15
+ 10
+87.00012713939354
+ 20
+99.17255086272715
+ 10
+87.00050854140974
+ 20
+99.1950988583513
+ 10
+87.00114415755738
+ 20
+99.21764112013395
+ 10
+87.0020339070246
+ 20
+99.2401747820656
+ 10
+87.00317767668919
+ 20
+99.26269697923016
+ 10
+87.00457532113298
+ 20
+99.28520484816912
+ 10
+87.0062266626603
+ 20
+99.30769552724567
+ 10
+87.00813149132058
+ 20
+99.33016615700852
+ 10
+87.01028956493508
+ 20
+99.35261388055544
+ 10
+87.0127006091276
+ 20
+99.37503584389646
+ 10
+87.01536431735947
+ 20
+99.39742919631676
+ 10
+87.01828035096844
+ 20
+99.41979109073911
+ 10
+87.02144833921174
+ 20
+99.44211868408578
+ 10
+87.02486787931329
+ 20
+99.46440913764013
+ 10
+87.02853853651483
+ 20
+99.4866596174074
+ 10
+87.03245984413122
+ 20
+99.50886729447507
+ 10
+87.0366313036098
+ 20
+99.53102934537256
+ 10
+87.04105238459374
+ 20
+99.55314295243016
+ 10
+87.04572252498947
+ 20
+99.57520530413728
+ 10
+87.05064113103819
+ 20
+99.5972135954999
+ 10
+87.0558075773913
+ 20
+99.6191650283972
+ 10
+87.06122120718996
+ 20
+99.64105681193732
+ 10
+87.06688133214854
+ 20
+99.66288616281219
+ 10
+87.0727872326422
+ 20
+99.68465030565135
+ 10
+87.07893815779832
+ 20
+99.7063464733749
+ 10
+87.08533332559202
+ 20
+99.72797190754522
+ 10
+87.09197192294553
+ 20
+99.74952385871774
+ 10
+87.09885310583161
+ 20
+99.77099958679044
+ 10
+87.10597599938086
+ 20
+99.79239636135229
+ 10
+87.1133396979929
+ 20
+99.81371146203034
+ 10
+87.12094326545154
+ 20
+99.83494217883563
+ 10
+87.12878573504386
+ 20
+99.85608581250769
+ 10
+87.136866109683
+ 20
+99.87713967485774
+ 10
+87.14518336203504
+ 20
+99.89810108911054
+ 10
+87.15373643464957
+ 20
+99.91896739024455
+ 10
+87.16252424009411
+ 20
+99.93973592533091
+ 10
+87.17154566109241
+ 20
+99.96040405387066
+ 10
+87.18079955066648
+ 20
+99.98096914813048
+ 10
+87.19028473228241
+ 20
+100.00142859347676
+ 10
+87.19999999999995
+ 20
+100.02177978870802
+  0
+LWPOLYLINE
+  5
+1BE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.19999999999995
+ 20
+98.27822021129197
+ 10
+87.19028473228241
+ 20
+98.29857140652324
+ 10
+87.18079955066648
+ 20
+98.31903085186951
+ 10
+87.17154566109241
+ 20
+98.33959594612934
+ 10
+87.16252424009411
+ 20
+98.36026407466909
+ 10
+87.15373643464957
+ 20
+98.38103260975545
+ 10
+87.14518336203504
+ 20
+98.40189891088946
+ 10
+87.136866109683
+ 20
+98.42286032514224
+ 10
+87.12878573504386
+ 20
+98.44391418749231
+ 10
+87.12094326545154
+ 20
+98.46505782116438
+ 10
+87.1133396979929
+ 20
+98.48628853796966
+ 10
+87.10597599938086
+ 20
+98.50760363864771
+ 10
+87.09885310583161
+ 20
+98.52900041320956
+ 10
+87.09197192294553
+ 20
+98.55047614128226
+ 10
+87.08533332559202
+ 20
+98.57202809245477
+ 10
+87.07893815779832
+ 20
+98.5936535266251
+ 10
+87.0727872326422
+ 20
+98.61534969434865
+ 10
+87.06688133214854
+ 20
+98.63711383718781
+ 10
+87.06122120718996
+ 20
+98.65894318806266
+ 10
+87.0558075773913
+ 20
+98.68083497160279
+ 10
+87.05064113103819
+ 20
+98.7027864045001
+ 10
+87.04572252498947
+ 20
+98.72479469586273
+ 10
+87.04105238459374
+ 20
+98.74685704756983
+ 10
+87.0366313036098
+ 20
+98.76897065462744
+ 10
+87.03245984413122
+ 20
+98.79113270552493
+ 10
+87.02853853651483
+ 20
+98.8133403825926
+ 10
+87.02486787931329
+ 20
+98.83559086235987
+ 10
+87.02144833921174
+ 20
+98.85788131591421
+ 10
+87.01828035096844
+ 20
+98.88020890926089
+ 10
+87.01536431735947
+ 20
+98.90257080368323
+ 10
+87.0127006091276
+ 20
+98.92496415610353
+ 10
+87.01028956493508
+ 20
+98.94738611944456
+ 10
+87.00813149132058
+ 20
+98.96983384299148
+ 10
+87.0062266626603
+ 20
+98.99230447275434
+ 10
+87.00457532113298
+ 20
+99.0147951518309
+ 10
+87.00317767668919
+ 20
+99.03730302076984
+ 10
+87.0020339070246
+ 20
+99.05982521793439
+ 10
+87.00114415755738
+ 20
+99.08235887986605
+ 10
+87.00050854140974
+ 20
+99.1049011416487
+ 10
+87.00012713939354
+ 20
+99.12744913727283
+ 10
+87.0
+ 20
+99.15
+  0
+LWPOLYLINE
+  5
+1BF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.0
+ 20
+99.15
+ 10
+87.02462331880972
+ 20
+98.83713106991954
+ 10
+87.09788696740969
+ 20
+98.5319660112501
+ 10
+87.21798695162326
+ 20
+98.24201900052091
+ 10
+87.3819660112501
+ 20
+97.97442949541505
+ 10
+87.58578643762691
+ 20
+97.7357864376269
+ 10
+87.82442949541505
+ 20
+97.5319660112501
+ 10
+88.0920190005209
+ 20
+97.36798695162327
+ 10
+88.3819660112501
+ 20
+97.2478869674097
+ 10
+88.68713106991953
+ 20
+97.17462331880972
+ 10
+89.0
+ 20
+97.15
+ 10
+89.31286893008047
+ 20
+97.17462331880972
+ 10
+89.6180339887499
+ 20
+97.2478869674097
+ 10
+89.9079809994791
+ 20
+97.36798695162327
+ 10
+90.17557050458495
+ 20
+97.5319660112501
+ 10
+90.41421356237309
+ 20
+97.7357864376269
+ 10
+90.6180339887499
+ 20
+97.97442949541505
+ 10
+90.78201304837674
+ 20
+98.24201900052091
+ 10
+90.90211303259031
+ 20
+98.5319660112501
+ 10
+90.97537668119028
+ 20
+98.83713106991954
+ 10
+91.0
+ 20
+99.15
+ 10
+90.97537668119028
+ 20
+99.46286893008046
+ 10
+90.90211303259031
+ 20
+99.76803398874989
+ 10
+90.78201304837674
+ 20
+100.0579809994791
+ 10
+90.6180339887499
+ 20
+100.32557050458495
+ 10
+90.41421356237309
+ 20
+100.5642135623731
+ 10
+90.17557050458495
+ 20
+100.76803398874989
+ 10
+89.9079809994791
+ 20
+100.93201304837673
+ 10
+89.6180339887499
+ 20
+101.05211303259031
+ 10
+89.31286893008047
+ 20
+101.12537668119028
+ 10
+89.0
+ 20
+101.15
+ 10
+88.68713106991953
+ 20
+101.12537668119028
+ 10
+88.3819660112501
+ 20
+101.05211303259031
+ 10
+88.0920190005209
+ 20
+100.93201304837673
+ 10
+87.82442949541505
+ 20
+100.76803398874989
+ 10
+87.58578643762691
+ 20
+100.5642135623731
+ 10
+87.3819660112501
+ 20
+100.32557050458495
+ 10
+87.21798695162326
+ 20
+100.0579809994791
+ 10
+87.09788696740969
+ 20
+99.76803398874989
+ 10
+87.02462331880973
+ 20
+99.46286893008046
+ 10
+87.0
+ 20
+99.15
+  0
+LWPOLYLINE
+  5
+1C0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+108.15
+ 10
+76.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1C1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+108.15
+ 10
+76.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1C2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+108.15
+ 10
+78.8
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1C3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+108.15
+ 10
+78.8
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+1C4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+122.3
+ 10
+78.8
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+1C5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+108.15
+ 10
+78.8
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1C6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+108.15
+ 10
+87.2
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1C7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+108.15
+ 10
+76.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1C8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+78.15
+ 10
+87.2
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1C9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+78.15
+ 10
+98.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1CA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.19999999999995
+ 20
+98.27822021129197
+ 10
+87.33318914114056
+ 20
+98.04467581190481
+ 10
+87.49649852700279
+ 20
+97.83110526549872
+ 10
+87.68697706170109
+ 20
+97.64136791645515
+ 10
+87.90118268697861
+ 20
+97.47889242937372
+ 10
+88.1352445822082
+ 20
+97.34661483110241
+ 10
+88.38493311237947
+ 20
+97.2469254550195
+ 10
+88.64573626007125
+ 20
+97.18162574631457
+ 10
+88.91294116023897
+ 20
+97.15189570882312
+ 10
+89.18171926443573
+ 20
+97.15827258166863
+ 10
+89.4472135954999
+ 20
+97.2006411310382
+ 10
+89.70462651596628
+ 20
+97.27823573252473
+ 10
+89.94930642417431
+ 20
+97.38965420640676
+ 10
+90.176831811424
+ 20
+97.53288315585405
+ 10
+90.38309116121786
+ 20
+97.70533435018305
+ 10
+90.564357246763
+ 20
+97.90389149569546
+ 10
+90.71735448413375
+ 20
+98.12496654892355
+ 10
+90.8393181239845
+ 20
+98.3645645546691
+ 10
+90.92804421218335
+ 20
+98.61835583717468
+ 10
+90.98192941654928
+ 20
+98.88175423989065
+ 10
+91.0
+ 20
+99.15
+ 10
+90.98192941654928
+ 20
+99.41824576010934
+ 10
+90.92804421218337
+ 20
+99.68164416282534
+ 10
+90.8393181239845
+ 20
+99.93543544533088
+ 10
+90.71735448413375
+ 20
+100.17503345107644
+ 10
+90.564357246763
+ 20
+100.39610850430454
+ 10
+90.38309116121786
+ 20
+100.59466564981695
+ 10
+90.176831811424
+ 20
+100.76711684414595
+ 10
+89.94930642417431
+ 20
+100.91034579359322
+ 10
+89.70462651596628
+ 20
+101.02176426747526
+ 10
+89.4472135954999
+ 20
+101.0993588689618
+ 10
+89.18171926443574
+ 20
+101.14172741833137
+ 10
+88.91294116023897
+ 20
+101.14810429117688
+ 10
+88.64573626007126
+ 20
+101.11837425368543
+ 10
+88.38493311237947
+ 20
+101.05307454498052
+ 10
+88.1352445822082
+ 20
+100.95338516889757
+ 10
+87.90118268697861
+ 20
+100.82110757062628
+ 10
+87.68697706170109
+ 20
+100.65863208354484
+ 10
+87.49649852700279
+ 20
+100.46889473450128
+ 10
+87.33318914114058
+ 20
+100.25532418809519
+ 10
+87.19999999999995
+ 20
+100.02177978870803
+  0
+LWPOLYLINE
+  5
+1CB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.19999999999995
+ 20
+86.27822021129198
+ 10
+87.33318914114056
+ 20
+86.04467581190481
+ 10
+87.49649852700279
+ 20
+85.83110526549872
+ 10
+87.68697706170109
+ 20
+85.64136791645515
+ 10
+87.90118268697861
+ 20
+85.47889242937372
+ 10
+88.1352445822082
+ 20
+85.34661483110243
+ 10
+88.38493311237947
+ 20
+85.2469254550195
+ 10
+88.64573626007125
+ 20
+85.18162574631457
+ 10
+88.91294116023897
+ 20
+85.15189570882312
+ 10
+89.18171926443573
+ 20
+85.15827258166863
+ 10
+89.4472135954999
+ 20
+85.2006411310382
+ 10
+89.70462651596628
+ 20
+85.27823573252473
+ 10
+89.94930642417431
+ 20
+85.38965420640677
+ 10
+90.176831811424
+ 20
+85.53288315585405
+ 10
+90.38309116121786
+ 20
+85.70533435018305
+ 10
+90.564357246763
+ 20
+85.90389149569546
+ 10
+90.71735448413375
+ 20
+86.12496654892355
+ 10
+90.8393181239845
+ 20
+86.3645645546691
+ 10
+90.92804421218335
+ 20
+86.61835583717468
+ 10
+90.98192941654928
+ 20
+86.88175423989065
+ 10
+91.0
+ 20
+87.15
+ 10
+90.98192941654928
+ 20
+87.41824576010934
+ 10
+90.92804421218337
+ 20
+87.68164416282534
+ 10
+90.8393181239845
+ 20
+87.9354354453309
+ 10
+90.71735448413375
+ 20
+88.17503345107644
+ 10
+90.564357246763
+ 20
+88.39610850430454
+ 10
+90.38309116121786
+ 20
+88.59466564981695
+ 10
+90.176831811424
+ 20
+88.76711684414595
+ 10
+89.94930642417431
+ 20
+88.91034579359322
+ 10
+89.70462651596628
+ 20
+89.02176426747526
+ 10
+89.4472135954999
+ 20
+89.0993588689618
+ 10
+89.18171926443574
+ 20
+89.14172741833137
+ 10
+88.91294116023897
+ 20
+89.14810429117688
+ 10
+88.64573626007126
+ 20
+89.11837425368543
+ 10
+88.38493311237947
+ 20
+89.05307454498052
+ 10
+88.1352445822082
+ 20
+88.95338516889758
+ 10
+87.90118268697861
+ 20
+88.82110757062628
+ 10
+87.68697706170109
+ 20
+88.65863208354484
+ 10
+87.49649852700279
+ 20
+88.46889473450129
+ 10
+87.33318914114058
+ 20
+88.25532418809519
+ 10
+87.19999999999995
+ 20
+88.02177978870803
+  0
+LWPOLYLINE
+  5
+1CC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.19999999999995
+ 20
+98.27822021129197
+ 10
+87.19028473228241
+ 20
+98.29857140652324
+ 10
+87.18079955066648
+ 20
+98.31903085186951
+ 10
+87.17154566109241
+ 20
+98.33959594612934
+ 10
+87.16252424009411
+ 20
+98.36026407466909
+ 10
+87.15373643464957
+ 20
+98.38103260975545
+ 10
+87.14518336203504
+ 20
+98.40189891088946
+ 10
+87.136866109683
+ 20
+98.42286032514224
+ 10
+87.12878573504386
+ 20
+98.44391418749231
+ 10
+87.12094326545154
+ 20
+98.46505782116438
+ 10
+87.1133396979929
+ 20
+98.48628853796966
+ 10
+87.10597599938086
+ 20
+98.50760363864771
+ 10
+87.09885310583161
+ 20
+98.52900041320956
+ 10
+87.09197192294553
+ 20
+98.55047614128226
+ 10
+87.08533332559202
+ 20
+98.57202809245477
+ 10
+87.07893815779832
+ 20
+98.5936535266251
+ 10
+87.0727872326422
+ 20
+98.61534969434865
+ 10
+87.06688133214854
+ 20
+98.63711383718781
+ 10
+87.06122120718996
+ 20
+98.65894318806266
+ 10
+87.0558075773913
+ 20
+98.68083497160279
+ 10
+87.05064113103819
+ 20
+98.7027864045001
+ 10
+87.04572252498947
+ 20
+98.72479469586273
+ 10
+87.04105238459374
+ 20
+98.74685704756983
+ 10
+87.0366313036098
+ 20
+98.76897065462744
+ 10
+87.03245984413122
+ 20
+98.79113270552493
+ 10
+87.02853853651483
+ 20
+98.8133403825926
+ 10
+87.02486787931329
+ 20
+98.83559086235987
+ 10
+87.02144833921174
+ 20
+98.85788131591421
+ 10
+87.01828035096844
+ 20
+98.88020890926089
+ 10
+87.01536431735947
+ 20
+98.90257080368323
+ 10
+87.0127006091276
+ 20
+98.92496415610353
+ 10
+87.01028956493508
+ 20
+98.94738611944456
+ 10
+87.00813149132058
+ 20
+98.96983384299148
+ 10
+87.0062266626603
+ 20
+98.99230447275434
+ 10
+87.00457532113298
+ 20
+99.0147951518309
+ 10
+87.00317767668919
+ 20
+99.03730302076984
+ 10
+87.0020339070246
+ 20
+99.05982521793439
+ 10
+87.00114415755738
+ 20
+99.08235887986605
+ 10
+87.00050854140974
+ 20
+99.1049011416487
+ 10
+87.00012713939354
+ 20
+99.12744913727283
+ 10
+87.0
+ 20
+99.15
+  0
+LWPOLYLINE
+  5
+1CD
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.0
+ 20
+99.15
+ 10
+87.00012713939354
+ 20
+99.17255086272715
+ 10
+87.00050854140974
+ 20
+99.1950988583513
+ 10
+87.00114415755738
+ 20
+99.21764112013395
+ 10
+87.0020339070246
+ 20
+99.2401747820656
+ 10
+87.00317767668919
+ 20
+99.26269697923016
+ 10
+87.00457532113298
+ 20
+99.28520484816912
+ 10
+87.0062266626603
+ 20
+99.30769552724567
+ 10
+87.00813149132058
+ 20
+99.33016615700852
+ 10
+87.01028956493508
+ 20
+99.35261388055544
+ 10
+87.0127006091276
+ 20
+99.37503584389646
+ 10
+87.01536431735947
+ 20
+99.39742919631676
+ 10
+87.01828035096844
+ 20
+99.41979109073911
+ 10
+87.02144833921174
+ 20
+99.44211868408578
+ 10
+87.02486787931329
+ 20
+99.46440913764013
+ 10
+87.02853853651483
+ 20
+99.4866596174074
+ 10
+87.03245984413122
+ 20
+99.50886729447507
+ 10
+87.0366313036098
+ 20
+99.53102934537256
+ 10
+87.04105238459374
+ 20
+99.55314295243016
+ 10
+87.04572252498947
+ 20
+99.57520530413728
+ 10
+87.05064113103819
+ 20
+99.5972135954999
+ 10
+87.0558075773913
+ 20
+99.6191650283972
+ 10
+87.06122120718996
+ 20
+99.64105681193732
+ 10
+87.06688133214854
+ 20
+99.66288616281219
+ 10
+87.0727872326422
+ 20
+99.68465030565135
+ 10
+87.07893815779832
+ 20
+99.7063464733749
+ 10
+87.08533332559202
+ 20
+99.72797190754522
+ 10
+87.09197192294553
+ 20
+99.74952385871774
+ 10
+87.09885310583161
+ 20
+99.77099958679044
+ 10
+87.10597599938086
+ 20
+99.79239636135229
+ 10
+87.1133396979929
+ 20
+99.81371146203034
+ 10
+87.12094326545154
+ 20
+99.83494217883563
+ 10
+87.12878573504386
+ 20
+99.85608581250769
+ 10
+87.136866109683
+ 20
+99.87713967485774
+ 10
+87.14518336203504
+ 20
+99.89810108911054
+ 10
+87.15373643464957
+ 20
+99.91896739024455
+ 10
+87.16252424009411
+ 20
+99.93973592533091
+ 10
+87.17154566109241
+ 20
+99.96040405387066
+ 10
+87.18079955066648
+ 20
+99.98096914813048
+ 10
+87.19028473228241
+ 20
+100.00142859347676
+ 10
+87.19999999999995
+ 20
+100.02177978870802
+  0
+LWPOLYLINE
+  5
+1CE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.19999999999995
+ 20
+86.27822021129197
+ 10
+87.19028473228241
+ 20
+86.29857140652324
+ 10
+87.18079955066648
+ 20
+86.31903085186951
+ 10
+87.17154566109241
+ 20
+86.33959594612934
+ 10
+87.16252424009411
+ 20
+86.36026407466909
+ 10
+87.15373643464957
+ 20
+86.38103260975545
+ 10
+87.14518336203504
+ 20
+86.40189891088946
+ 10
+87.136866109683
+ 20
+86.42286032514225
+ 10
+87.12878573504386
+ 20
+86.44391418749231
+ 10
+87.12094326545154
+ 20
+86.46505782116438
+ 10
+87.1133396979929
+ 20
+86.48628853796966
+ 10
+87.10597599938086
+ 20
+86.50760363864771
+ 10
+87.09885310583161
+ 20
+86.52900041320956
+ 10
+87.09197192294553
+ 20
+86.55047614128226
+ 10
+87.08533332559202
+ 20
+86.57202809245479
+ 10
+87.07893815779832
+ 20
+86.5936535266251
+ 10
+87.0727872326422
+ 20
+86.61534969434865
+ 10
+87.06688133214854
+ 20
+86.63711383718781
+ 10
+87.06122120718996
+ 20
+86.65894318806268
+ 10
+87.0558075773913
+ 20
+86.68083497160279
+ 10
+87.05064113103819
+ 20
+86.7027864045001
+ 10
+87.04572252498947
+ 20
+86.72479469586273
+ 10
+87.04105238459374
+ 20
+86.74685704756985
+ 10
+87.0366313036098
+ 20
+86.76897065462744
+ 10
+87.03245984413122
+ 20
+86.79113270552493
+ 10
+87.02853853651483
+ 20
+86.8133403825926
+ 10
+87.02486787931329
+ 20
+86.83559086235987
+ 10
+87.02144833921174
+ 20
+86.85788131591421
+ 10
+87.01828035096844
+ 20
+86.88020890926089
+ 10
+87.01536431735947
+ 20
+86.90257080368323
+ 10
+87.0127006091276
+ 20
+86.92496415610353
+ 10
+87.01028956493508
+ 20
+86.94738611944456
+ 10
+87.00813149132058
+ 20
+86.96983384299148
+ 10
+87.0062266626603
+ 20
+86.99230447275434
+ 10
+87.00457532113298
+ 20
+87.0147951518309
+ 10
+87.00317767668919
+ 20
+87.03730302076984
+ 10
+87.0020339070246
+ 20
+87.05982521793439
+ 10
+87.00114415755738
+ 20
+87.08235887986605
+ 10
+87.00050854140974
+ 20
+87.1049011416487
+ 10
+87.00012713939354
+ 20
+87.12744913727285
+ 10
+87.0
+ 20
+87.15
+  0
+LWPOLYLINE
+  5
+1CF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.0
+ 20
+87.15
+ 10
+87.00012713939354
+ 20
+87.17255086272716
+ 10
+87.00050854140974
+ 20
+87.1950988583513
+ 10
+87.00114415755738
+ 20
+87.21764112013395
+ 10
+87.0020339070246
+ 20
+87.24017478206561
+ 10
+87.00317767668919
+ 20
+87.26269697923016
+ 10
+87.00457532113298
+ 20
+87.28520484816912
+ 10
+87.0062266626603
+ 20
+87.30769552724567
+ 10
+87.00813149132058
+ 20
+87.33016615700852
+ 10
+87.01028956493508
+ 20
+87.35261388055544
+ 10
+87.0127006091276
+ 20
+87.37503584389647
+ 10
+87.01536431735947
+ 20
+87.39742919631676
+ 10
+87.01828035096844
+ 20
+87.41979109073911
+ 10
+87.02144833921174
+ 20
+87.44211868408578
+ 10
+87.02486787931329
+ 20
+87.46440913764013
+ 10
+87.02853853651483
+ 20
+87.4866596174074
+ 10
+87.03245984413122
+ 20
+87.50886729447507
+ 10
+87.0366313036098
+ 20
+87.53102934537256
+ 10
+87.04105238459374
+ 20
+87.55314295243016
+ 10
+87.04572252498947
+ 20
+87.57520530413728
+ 10
+87.05064113103819
+ 20
+87.5972135954999
+ 10
+87.0558075773913
+ 20
+87.6191650283972
+ 10
+87.06122120718996
+ 20
+87.64105681193733
+ 10
+87.06688133214854
+ 20
+87.66288616281219
+ 10
+87.0727872326422
+ 20
+87.68465030565135
+ 10
+87.07893815779832
+ 20
+87.7063464733749
+ 10
+87.08533332559202
+ 20
+87.72797190754522
+ 10
+87.09197192294553
+ 20
+87.74952385871774
+ 10
+87.09885310583161
+ 20
+87.77099958679044
+ 10
+87.10597599938086
+ 20
+87.79239636135229
+ 10
+87.1133396979929
+ 20
+87.81371146203034
+ 10
+87.12094326545154
+ 20
+87.83494217883563
+ 10
+87.12878573504386
+ 20
+87.85608581250769
+ 10
+87.136866109683
+ 20
+87.87713967485774
+ 10
+87.14518336203504
+ 20
+87.89810108911054
+ 10
+87.15373643464957
+ 20
+87.91896739024455
+ 10
+87.16252424009411
+ 20
+87.93973592533091
+ 10
+87.17154566109241
+ 20
+87.96040405387066
+ 10
+87.18079955066648
+ 20
+87.98096914813048
+ 10
+87.19028473228241
+ 20
+88.00142859347676
+ 10
+87.19999999999995
+ 20
+88.02177978870803
+  0
+LWPOLYLINE
+  5
+1D0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+78.15
+ 10
+78.8
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1D1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+78.15
+ 10
+76.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1D2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+78.4
+ 10
+81.21
+ 20
+78.4
+  0
+LWPOLYLINE
+  5
+1D3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+78.4
+ 10
+81.21
+ 20
+78.4
+  0
+LWPOLYLINE
+  5
+1D4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+119.9
+ 10
+81.21
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+1D5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+81.21
+ 20
+78.4
+ 10
+81.21
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+1D6
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+119.9
+ 10
+81.21
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+1D7
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+81.21
+ 20
+78.4
+ 10
+81.21
+ 20
+119.9
+  0
+LWPOLYLINE
+  5
+1D8
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+78.15
+ 10
+78.8
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1D9
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+108.15
+ 10
+78.8
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1DA
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+81.4
+ 10
+78.8
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+1DB
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+81.4
+ 10
+78.8
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+1DC
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+76.0
+ 20
+78.15
+ 10
+76.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1DD
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+76.0
+ 20
+78.15
+ 10
+76.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1DE
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+78.15
+ 10
+98.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1DF
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+76.0
+ 20
+78.15
+ 10
+76.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1E0
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+81.21
+ 20
+81.4
+ 10
+81.21
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+1E1
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+81.21
+ 20
+81.4
+ 10
+81.21
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+1E2
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+81.21
+ 20
+81.4
+ 10
+78.8
+ 20
+81.4
+  0
+LWPOLYLINE
+  5
+1E3
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+81.21
+ 20
+81.4
+ 10
+78.8
+ 20
+81.4
+  0
+LWPOLYLINE
+  5
+1E4
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+81.21
+ 20
+116.9
+ 10
+78.8
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+1E5
+330
+17
+100
+AcDbEntity
+  8
+HIDDEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+81.21
+ 20
+116.9
+ 10
+78.8
+ 20
+116.9
+  0
+LWPOLYLINE
+  5
+1E6
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+76.0
+ 10
+87.2
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1E7
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+88.021779788708
+ 10
+87.2
+ 20
+86.278220211292
+  0
+LWPOLYLINE
+  5
+1E8
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+100.021779788708
+ 10
+87.2
+ 20
+98.278220211292
+  0
+LWPOLYLINE
+  5
+1E9
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+108.15
+ 10
+87.2
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+1EA
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+122.3
+ 10
+78.8
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+1EB
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+108.15
+ 10
+78.8
+ 20
+122.3
+  0
+LWPOLYLINE
+  5
+1EC
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+108.15
+ 10
+76.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1ED
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+78.15
+ 10
+76.0
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1EE
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+78.8
+ 20
+76.0
+ 10
+78.8
+ 20
+78.15
+  0
+LWPOLYLINE
+  5
+1EF
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+87.2
+ 20
+76.0
+ 10
+78.8
+ 20
+76.0
+  0
+LWPOLYLINE
+  5
+1F0
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+98.0
+ 20
+78.15
+ 10
+98.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1F1
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+76.0
+ 20
+78.15
+ 10
+76.0
+ 20
+108.15
+  0
+LWPOLYLINE
+  5
+1F2
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.0
+ 20
+87.15
+ 10
+87.02462331880972
+ 20
+87.46286893008046
+ 10
+87.09788696740969
+ 20
+87.76803398874989
+ 10
+87.21798695162326
+ 20
+88.0579809994791
+ 10
+87.3819660112501
+ 20
+88.32557050458495
+ 10
+87.58578643762691
+ 20
+88.5642135623731
+ 10
+87.82442949541505
+ 20
+88.76803398874989
+ 10
+88.0920190005209
+ 20
+88.93201304837673
+ 10
+88.3819660112501
+ 20
+89.05211303259031
+ 10
+88.68713106991953
+ 20
+89.12537668119028
+ 10
+89.0
+ 20
+89.15
+ 10
+89.31286893008047
+ 20
+89.12537668119028
+ 10
+89.6180339887499
+ 20
+89.05211303259031
+ 10
+89.9079809994791
+ 20
+88.93201304837673
+ 10
+90.17557050458495
+ 20
+88.76803398874989
+ 10
+90.41421356237309
+ 20
+88.5642135623731
+ 10
+90.6180339887499
+ 20
+88.32557050458495
+ 10
+90.78201304837674
+ 20
+88.0579809994791
+ 10
+90.90211303259031
+ 20
+87.76803398874989
+ 10
+90.97537668119028
+ 20
+87.46286893008046
+ 10
+91.0
+ 20
+87.15
+ 10
+90.97537668119028
+ 20
+86.83713106991954
+ 10
+90.90211303259031
+ 20
+86.5319660112501
+ 10
+90.78201304837674
+ 20
+86.24201900052091
+ 10
+90.6180339887499
+ 20
+85.97442949541505
+ 10
+90.41421356237309
+ 20
+85.7357864376269
+ 10
+90.17557050458495
+ 20
+85.5319660112501
+ 10
+89.9079809994791
+ 20
+85.36798695162327
+ 10
+89.6180339887499
+ 20
+85.2478869674097
+ 10
+89.31286893008047
+ 20
+85.17462331880972
+ 10
+89.0
+ 20
+85.15
+ 10
+88.68713106991953
+ 20
+85.17462331880972
+ 10
+88.3819660112501
+ 20
+85.2478869674097
+ 10
+88.0920190005209
+ 20
+85.36798695162327
+ 10
+87.82442949541505
+ 20
+85.5319660112501
+ 10
+87.58578643762691
+ 20
+85.7357864376269
+ 10
+87.3819660112501
+ 20
+85.97442949541505
+ 10
+87.21798695162326
+ 20
+86.24201900052091
+ 10
+87.09788696740969
+ 20
+86.5319660112501
+ 10
+87.02462331880973
+ 20
+86.83713106991954
+ 10
+87.0
+ 20
+87.15
+  0
+LWPOLYLINE
+  5
+1F3
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbPolyline
+ 90
+41
+ 70
+0
+ 10
+87.0
+ 20
+99.15
+ 10
+87.02462331880972
+ 20
+99.46286893008046
+ 10
+87.09788696740969
+ 20
+99.76803398874989
+ 10
+87.21798695162326
+ 20
+100.0579809994791
+ 10
+87.3819660112501
+ 20
+100.32557050458495
+ 10
+87.58578643762691
+ 20
+100.5642135623731
+ 10
+87.82442949541505
+ 20
+100.76803398874989
+ 10
+88.0920190005209
+ 20
+100.93201304837673
+ 10
+88.3819660112501
+ 20
+101.05211303259031
+ 10
+88.68713106991953
+ 20
+101.12537668119028
+ 10
+89.0
+ 20
+101.15
+ 10
+89.31286893008047
+ 20
+101.12537668119028
+ 10
+89.6180339887499
+ 20
+101.05211303259031
+ 10
+89.9079809994791
+ 20
+100.93201304837673
+ 10
+90.17557050458495
+ 20
+100.76803398874989
+ 10
+90.41421356237309
+ 20
+100.5642135623731
+ 10
+90.6180339887499
+ 20
+100.32557050458495
+ 10
+90.78201304837674
+ 20
+100.0579809994791
+ 10
+90.90211303259031
+ 20
+99.76803398874989
+ 10
+90.97537668119028
+ 20
+99.46286893008046
+ 10
+91.0
+ 20
+99.15
+ 10
+90.97537668119028
+ 20
+98.83713106991954
+ 10
+90.90211303259031
+ 20
+98.5319660112501
+ 10
+90.78201304837674
+ 20
+98.24201900052091
+ 10
+90.6180339887499
+ 20
+97.97442949541505
+ 10
+90.41421356237309
+ 20
+97.7357864376269
+ 10
+90.17557050458495
+ 20
+97.5319660112501
+ 10
+89.9079809994791
+ 20
+97.36798695162327
+ 10
+89.6180339887499
+ 20
+97.2478869674097
+ 10
+89.31286893008047
+ 20
+97.17462331880972
+ 10
+89.0
+ 20
+97.15
+ 10
+88.68713106991953
+ 20
+97.17462331880972
+ 10
+88.3819660112501
+ 20
+97.2478869674097
+ 10
+88.0920190005209
+ 20
+97.36798695162327
+ 10
+87.82442949541505
+ 20
+97.5319660112501
+ 10
+87.58578643762691
+ 20
+97.7357864376269
+ 10
+87.3819660112501
+ 20
+97.97442949541505
+ 10
+87.21798695162326
+ 20
+98.24201900052091
+ 10
+87.09788696740969
+ 20
+98.5319660112501
+ 10
+87.02462331880973
+ 20
+98.83713106991954
+ 10
+87.0
+ 20
+99.15
+  0
+TEXT
+  5
+1F4
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+76.0
+ 20
+62.0
+ 30
+0.0
+ 40
+3.5
+  1
+SIDE (from +Y)
+ 11
+76.0
+ 21
+62.0
+ 31
+0.0
+100
+AcDbText
+  0
+DIMENSION
+  5
+1F5
+330
+17
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbDimension
+280
+0
+  2
+*D5
+  3
+EZDXF
+ 10
+76.0
+ 20
+69.0
+ 30
+0.0
+ 11
+87.0
+ 21
+70.6
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+22
+100
+AcDbAlignedDimension
+ 13
+76.0
+ 23
+76.0
+ 33
+0.0
+ 14
+98.0
+ 24
+76.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+140
+1040
+3.0
+1070
+41
+1040
+2.5
+1070
+44
+1040
+1.0
+1070
+42
+1040
+1.0
+1070
+271
+1070
+1
+1002
+}
+  0
+DIMENSION
+  5
+204
+330
+17
+100
+AcDbEntity
+  8
+DIM
+100
+AcDbDimension
+280
+0
+  2
+*D6
+  3
+EZDXF
+ 10
+69.0
+ 20
+76.0
+ 30
+0.0
+ 11
+67.4
+ 21
+99.15
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+46.3
+100
+AcDbAlignedDimension
+ 13
+76.0
+ 23
+76.0
+ 33
+0.0
+ 14
+76.0
+ 24
+122.3
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+140
+1040
+3.0
+1070
+41
+1040
+2.5
+1070
+44
+1040
+1.0
+1070
+42
+1040
+1.0
+1070
+271
+1070
+1
+1002
+}
+  0
+TEXT
+  5
+213
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+76.0
+ 20
+37.0
+ 30
+0.0
+ 40
+4.0
+  1
+GP36 pod CAD v5.3 - cam_bracket
+ 11
+76.0
+ 21
+37.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+214
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+76.0
+ 20
+31.0
+ 30
+0.0
+ 40
+3.0
+  1
+Material: PLA   Qty: 1
+ 11
+76.0
+ 21
+31.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+215
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+76.0
+ 20
+25.0
+ 30
+0.0
+ 40
+3.0
+  1
+Units: mm   Scale 1:1 (model space)   First angle
+ 11
+76.0
+ 21
+25.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+216
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+76.0
+ 20
+19.0
+ 30
+0.0
+ 40
+3.0
+  1
+Z up, +X forward (camera side)
+ 11
+76.0
+ 21
+19.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+217
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+76.0
+ 20
+13.0
+ 30
+0.0
+ 40
+3.0
+  1
+PRELIMINARY - assumed dims, not measured
+ 11
+76.0
+ 21
+13.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+218
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+76.0
+ 20
+7.0
+ 30
+0.0
+ 40
+3.0
+  1
+Ahmed Elreefy  11/12/2026
+ 11
+76.0
+ 21
+7.0
+ 31
+0.0
+100
+AcDbText
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+A
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_COLOR
+350
+B
+  3
+ACAD_GROUP
+350
+C
+  3
+ACAD_LAYOUT
+350
+D
+  3
+ACAD_MATERIAL
+350
+E
+  3
+ACAD_MLEADERSTYLE
+350
+F
+  3
+ACAD_MLINESTYLE
+350
+10
+  3
+ACAD_PLOTSETTINGS
+350
+11
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  3
+ACAD_SCALELIST
+350
+14
+  3
+ACAD_TABLESTYLE
+350
+15
+  3
+ACAD_VISUALSTYLE
+350
+16
+  3
+EZDXF_META
+350
+2D
+  0
+DICTIONARY
+  5
+B
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+C
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+D
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1A
+  3
+Layout1
+350
+1E
+  0
+DICTIONARY
+  5
+E
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1F
+  3
+ByLayer
+350
+20
+  3
+Global
+350
+21
+  0
+DICTIONARY
+  5
+F
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+2C
+  0
+DICTIONARY
+  5
+10
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+22
+  0
+DICTIONARY
+  5
+11
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+13
+100
+AcDbDictionaryWithDefault
+340
+13
+  0
+ACDBPLACEHOLDER
+  5
+13
+330
+12
+  0
+DICTIONARY
+  5
+14
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+15
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+16
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+2dWireframe
+350
+5A
+  3
+Basic
+350
+5B
+  3
+Brighten
+350
+5C
+  3
+ColorChange
+350
+5D
+  3
+Conceptual
+350
+5E
+  3
+Dim
+350
+5F
+  3
+EdgeColorOff
+350
+60
+  3
+Facepattern
+350
+61
+  3
+Flat
+350
+62
+  3
+FlatWithEdges
+350
+63
+  3
+Gouraud
+350
+64
+  3
+GouraudWithEdges
+350
+65
+  3
+Hidden
+350
+66
+  3
+JitterOff
+350
+67
+  3
+Linepattern
+350
+68
+  3
+Modeling
+350
+69
+  3
+OverhangOff
+350
+6A
+  3
+Realistic
+350
+6B
+  3
+Shaded
+350
+6C
+  3
+Shaded with edges
+350
+6D
+  3
+Shades of Gray
+350
+6E
+  3
+Sketchy
+350
+6F
+  3
+Thicken
+350
+70
+  3
+Wireframe
+350
+71
+  3
+X-Ray
+350
+72
+  0
+LAYOUT
+  5
+1A
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+17
+  0
+LAYOUT
+  5
+1E
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+1B
+  0
+MATERIAL
+  5
+1F
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+20
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+21
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+Global
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MLINESTYLE
+  5
+22
+102
+{ACAD_REACTORS
+330
+10
+102
+}
+330
+10
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+MLEADERSTYLE
+  5
+2C
+102
+{ACAD_REACTORS
+330
+F
+102
+}
+330
+F
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+Standard
+ 44
+4.0
+300
+
+342
+29
+174
+1
+175
+1
+176
+0
+178
+1
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+294
+1
+141
+0.0
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+3.75
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+2D
+330
+A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+CREATED_BY_EZDXF
+350
+2E
+  3
+WRITTEN_BY_EZDXF
+350
+21B
+  0
+DICTIONARYVAR
+  5
+2E
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-11T17:40:59.831333+00:00
+  0
+VISUALSTYLE
+  5
+5A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+2dWireframe
+ 70
+4
+ 90
+0
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+5B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Basic
+ 70
+7
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Brighten
+ 70
+12
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+ColorChange
+ 70
+16
+ 90
+2
+ 40
+0.6
+ 62
+8
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Conceptual
+ 70
+9
+ 90
+3
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+5F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Dim
+ 70
+11
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+60
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+EdgeColorOff
+ 70
+22
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+61
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Facepattern
+ 70
+15
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+62
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Flat
+ 70
+0
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+63
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+FlatWithEdges
+ 70
+1
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+64
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Gouraud
+ 70
+2
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+65
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+GouraudWithEdges
+ 70
+3
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+66
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Hidden
+ 70
+6
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+67
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+JitterOff
+ 70
+20
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+68
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Linepattern
+ 70
+14
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+69
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Modeling
+ 70
+10
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+OverhangOff
+ 70
+21
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+6B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Realistic
+ 70
+8
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded
+ 70
+27
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded with edges
+ 70
+26
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shades of Gray
+ 70
+23
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Sketchy
+ 70
+24
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+70
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Thicken
+ 70
+13
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+71
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Wireframe
+ 70
+5
+ 90
+0
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+72
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+X-Ray
+ 70
+25
+ 90
+2
+ 40
+0.5
+ 62
+7
+290
+0
+291
+0
+  0
+DICTIONARYVAR
+  5
+21B
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-11T17:41:00.109830+00:00
+  0
+ENDSEC
+  0
+EOF

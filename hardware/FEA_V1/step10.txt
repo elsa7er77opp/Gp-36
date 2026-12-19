@@ -1,0 +1,67 @@
+22:26:33  ################ step10 start, doc adapter_plate.SLDPRT
+22:26:33  study PLATE_all_cases, mesh nodes now 34185 
+22:26:33     item 0: Fixed-1
+22:26:33     item 1: Gravity-1
+22:26:33     item 2: RemoteLoads/Mass-1
+22:26:33  === PL_LC1_bump_3g_down (ax 0 g, az -3 g)
+22:26:33     gravity EndEdit=0 
+22:26:33     remote force via Ex2
+22:26:33     remote force set (0.000, 0.000, -14.812) N, EndEdit=0 
+22:26:36     screenshot PL_LC1_bump_3g_down_01_setup.png 
+22:26:36     solver start
+22:26:43     run ec=0 nodes=0 elements=0 
+22:26:43     vonMises max 0.226909399032593 MPa | FOS 142.8 | URES 2.97207925468683E-02 mm | UZ min -7.66155961900949E-03 | UX max 0.028721971437335 
+22:26:46     screenshot PL_LC1_bump_3g_down_02_stress_vonMises.png 
+22:26:49     screenshot PL_LC1_bump_3g_down_03_displacement.png 
+22:26:49  === PL_LC2_braking_1g_fwd_plus_1g_down (ax 1 g, az -1 g)
+22:26:49     gravity EndEdit=0 Invalid procedure call or argument
+22:26:49     remote force via Ex2
+22:26:49     remote force set (4.937, 0.000, -4.937) N, EndEdit=0 Automation error
+The object invoked has disconnected from its clients. 
+22:26:52     screenshot PL_LC2_braking_1g_fwd_plus_1g_down_01_setup.png 
+22:26:52     solver start
+22:26:52     run ec=23 nodes=0 elements=0 
+22:26:52  === PL_LC3_severe_5g_down (ax 0 g, az -5 g)
+22:26:52     gravity EndEdit=0 Invalid procedure call or argument
+22:26:52     remote force via Ex2
+22:26:52     remote force set (0.000, 0.000, -24.687) N, EndEdit=0 Automation error
+The object invoked has disconnected from its clients. 
+22:26:55     screenshot PL_LC3_severe_5g_down_01_setup.png 
+22:26:55     solver start
+22:26:55     run ec=23 nodes=0 elements=0 
+22:26:55  saved ec=0
+22:26:55  ################ step10 end
+22:32:27  ################ step10 v2 start, doc adapter_plate.SLDPRT
+22:32:27  === PL_LC1_bump_3g_down (ax 0 g, az -3 g)
+22:32:27     doc adapter_plate.SLDPRT, study PLATE_all_cases, mesh nodes 34185, gravity ok, remote ok 
+22:32:27     gravity EndEdit=0 
+22:32:27     remote force via Ex2
+22:32:27     remote force set (0.000, 0.000, -14.812) N, EndEdit=0 
+22:32:30     screenshot PL_LC1_bump_3g_down_01_setup.png 
+22:32:30     solver start
+22:32:36     run ec=0 
+22:32:37     results from study PLATE_all_cases in adapter_plate.SLDPRT: vonMises max 0.91353452205658 MPa | FOS 35.5 | URES 6.74697235226631E-02 mm | UZ min -6.73733726143837E-02 | UX max 2.97167338430882E-03 
+22:32:40     screenshot PL_LC1_bump_3g_down_02_stress_vonMises.png 
+22:32:43     screenshot PL_LC1_bump_3g_down_03_displacement.png 
+22:32:43  === PL_LC2_braking_1g_fwd_plus_1g_down (ax 1 g, az -1 g)
+22:32:43     doc adapter_plate.SLDPRT, study PLATE_all_cases, mesh nodes 34185, gravity ok, remote ok 
+22:32:43     gravity EndEdit=0 
+22:32:43     remote force via Ex2
+22:32:43     remote force set (4.937, 0.000, -4.937) N, EndEdit=0 
+22:32:46     screenshot PL_LC2_braking_1g_fwd_plus_1g_down_01_setup.png 
+22:32:46     solver start
+22:32:50     run ec=0 
+22:32:50     results from study PLATE_all_cases in adapter_plate.SLDPRT: vonMises max 7.93958008289337E-02 MPa | FOS 408.1 | URES 2.7005816809833E-03 mm | UZ min -2.6856295298785E-03 | UX max 1.67404432431795E-04 
+22:32:54     screenshot PL_LC2_braking_1g_fwd_plus_1g_down_02_stress_vonMises.png 
+22:32:57     screenshot PL_LC2_braking_1g_fwd_plus_1g_down_03_displacement.png 
+22:32:57  === PL_LC3_severe_5g_down (ax 0 g, az -5 g)
+22:32:57     doc adapter_plate.SLDPRT, study PLATE_all_cases, mesh nodes 34185, gravity ok, remote ok 
+22:32:57     gravity EndEdit=0 
+22:32:57     remote force via Ex2
+22:32:57     remote force set (0.000, 0.000, -24.687) N, EndEdit=0 
+22:33:00     screenshot PL_LC3_severe_5g_down_01_setup.png 
+22:33:00     solver start
+22:33:04     run ec=0 
+22:33:04     results from study PLATE_all_cases in adapter_plate.SLDPRT: vonMises max 1.52255761623383 MPa | FOS 21.3 | URES 0.112449541687965 mm | UZ min -0.11228896677494 | UX max 4.95278928428888E-03 
+22:33:07     screenshot PL_LC3_severe_5g_down_02_stress_vonMises.png 
+22:33:10     screenshot PL_LC3_severe_5g_down_03_displacement.png 

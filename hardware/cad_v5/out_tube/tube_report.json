@@ -1,0 +1,267 @@
+{
+ "status": "software check of ASSUMED geometry; not measured, not FEA, not printed, not for manufacture",
+ "source": "extract of hardware/cad_v5_1/out/v5_1_report.json (built by hardware/cad_v5_1/pod_v5_1.py)",
+ "guide_params": {
+  "len": 150.0,
+  "fw": 10.0,
+  "half_in": 29.0,
+  "half_out": 29.0,
+  "v_apex": -11.2,
+  "v_depth": 13.4,
+  "pad": 1.5,
+  "ubolt_y": 21.0,
+  "ubolt_hole": 6.6,
+  "cb_d": 11.6,
+  "cb_depth": 8.0,
+  "ubolt_dx": 25.0,
+  "bore": 38.2,
+  "z_c": -28.0,
+  "gap": 1.0,
+  "clamp_len": 40.0,
+  "pin_y": 23.0,
+  "pin_dz": -9.0,
+  "pin_r": 5.0,
+  "b2_half_out": 31.0,
+  "bolt_y": 24.0,
+  "bolt_hole": 5.5,
+  "head_cb": 9.5,
+  "head_cb_depth": 6.0,
+  "nut_cb": 9.5,
+  "sleeves": [
+   20,
+   22,
+   25,
+   27,
+   30,
+   32,
+   35
+  ],
+  "sleeve_fit": 0.2,
+  "sleeve_slit": 2.0
+ },
+ "cases_pod_plus_guides_plus_dummy_tubes": {
+  "B1_D20": {
+   "interferences_cm3": [],
+   "tube_centre_z_mm": -30.34,
+   "contact_below_apex_mm": 7.07,
+   "v_depth_mm": 13.4,
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B2_D20": {
+   "interferences_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B1_D35": {
+   "interferences_cm3": [],
+   "tube_centre_z_mm": -40.95,
+   "contact_below_apex_mm": 12.37,
+   "v_depth_mm": 13.4,
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B2_D35": {
+   "interferences_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  }
+ },
+ "guide_parts": {
+  "guide_B1_L": {
+   "volume_cm3": 157.51,
+   "pla_100pct_g": 195.3,
+   "bbox_mm": [
+    150.0,
+    58.0,
+    24.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B1_R": {
+   "volume_cm3": 157.51,
+   "pla_100pct_g": 195.3,
+   "bbox_mm": [
+    150.0,
+    58.0,
+    24.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B2_upper_L": {
+   "volume_cm3": 89.92,
+   "pla_100pct_g": 111.5,
+   "bbox_mm": [
+    150.0,
+    60.0,
+    42.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B2_cap_L": {
+   "volume_cm3": 21.94,
+   "pla_100pct_g": 27.2,
+   "bbox_mm": [
+    40.0,
+    60.0,
+    21.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B2_upper_R": {
+   "volume_cm3": 89.92,
+   "pla_100pct_g": 111.5,
+   "bbox_mm": [
+    150.0,
+    60.0,
+    42.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "guide_B2_cap_R": {
+   "volume_cm3": 21.94,
+   "pla_100pct_g": 27.2,
+   "bbox_mm": [
+    40.0,
+    60.0,
+    21.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true
+  },
+  "sleeve_20": {
+   "volume_cm3": 32.3,
+   "pla_100pct_g": 40.1,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 9.0
+  },
+  "sleeve_22": {
+   "volume_cm3": 29.72,
+   "pla_100pct_g": 36.9,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 8.0
+  },
+  "sleeve_25": {
+   "volume_cm3": 25.37,
+   "pla_100pct_g": 31.5,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 6.5
+  },
+  "sleeve_27": {
+   "volume_cm3": 22.16,
+   "pla_100pct_g": 27.5,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 5.5
+  },
+  "sleeve_30": {
+   "volume_cm3": 16.87,
+   "pla_100pct_g": 20.9,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 4.0
+  },
+  "sleeve_32": {
+   "volume_cm3": 13.03,
+   "pla_100pct_g": 16.2,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 3.0
+  },
+  "sleeve_35": {
+   "volume_cm3": 6.8,
+   "pla_100pct_g": 8.4,
+   "bbox_mm": [
+    40.0,
+    38.2,
+    38.2
+   ],
+   "valid": true,
+   "solids": 1,
+   "fits_assumed_bed": true,
+   "wall_mm": 1.5
+  }
+ },
+ "guides_top_z_mm": {
+  "guide_B1_L": -5.0,
+  "guide_B1_R": -5.0,
+  "guide_B2_upper_L": -5.0,
+  "guide_B2_cap_L": -33.5,
+  "guide_B2_upper_R": -5.0,
+  "guide_B2_cap_R": -33.5
+ },
+ "guide_inner_gap_mm": 2.0,
+ "min_walls_mm": {
+  "B1_ubolt_hole_to_outer_face": 4.7,
+  "B1_counterbore_to_side_face": 2.2,
+  "B1_ubolt_hole_to_pad_recess_at_bottom": 2.18,
+  "B1_groove_floor_to_pad_recess_apex": 2.78,
+  "B2_bore_to_groove_floor": 2.6,
+  "B2_bolt_hole_to_bore": 2.15,
+  "B2_head_pocket_to_outer_face": 2.25,
+  "B2_pin_hole_to_bore": 2.85,
+  "B2_pin_knuckle_wall": 2.25,
+  "B2_knuckle_edge_to_inner_face_info_only": 1.0,
+  "sleeve_wall_at_35": 1.5
+ },
+ "interference_tol_cm3": 0.001,
+ "stl_step": "hardware/cad_v5_1/out/guide_B1_*.st*, guide_B2_*.st*, sleeve_B2_*mm.st*, gp36_tube_guides_B1_B2.step"
+}

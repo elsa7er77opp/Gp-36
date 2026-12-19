@@ -1,0 +1,36 @@
+21:43:58  ################ step7 start
+21:43:58  study LC1_bump_3g, items 4
+21:43:58     item 0: Fixed-1
+21:43:58     item 1: Gravity-1
+21:43:58     item 2: Force-3
+21:43:58     item 3: Force-4
+21:43:58  camera force = Force-3, TF-Luna force = Force-4 (creation order)
+21:43:58  === LC2_braking_1g_fwd_plus_1g_down  (ax 1 g, az -1 g)
+21:43:59     gravity (EndEdit=0): 9.81, 0, -9.81 
+21:43:59     camera per face (0.1089, 0, -0.1089) N, EndEdit=0 
+21:43:59     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0 
+21:44:02     screenshot LC2_braking_1g_fwd_plus_1g_down_01_setup.png 
+21:44:02     solver start
+21:44:05     run ec=0 
+21:44:06     vonMises max 0.496618062257767 MPa | FOS 65.2 | URES max 6.35095983743668E-02 mm | UX -1.03815190959722E-03 .. 6.18251375854015E-02 | UZ -0.015126065351069 .. 1.94891483988613E-03 
+21:44:09     screenshot LC2_braking_1g_fwd_plus_1g_down_02_stress_vonMises.png 
+21:44:12     screenshot LC2_braking_1g_fwd_plus_1g_down_03_displacement.png 
+21:44:12  === LC3_severe_5g_down  (ax 0 g, az -5 g)
+21:44:12     gravity (EndEdit=0): 0, 0, -49.05 
+21:44:12     camera per face (0.0000, 0, -0.5445) N, EndEdit=0 
+21:44:12     TF-Luna per face (0.0000, 0, -0.4979) N, EndEdit=0 
+21:44:15     screenshot LC3_severe_5g_down_01_setup.png 
+21:44:15     solver start
+21:44:18     run ec=0 
+21:44:19     vonMises max 0.378182351589203 MPa | FOS 85.7 | URES max 4.95346523821354E-02 mm | UX -8.2518981071189E-04 .. 4.78699542582035E-02 | UZ -1.27692660316825E-02 .. 1.37499195989221E-03 
+21:44:22     screenshot LC3_severe_5g_down_02_stress_vonMises.png 
+21:44:25     screenshot LC3_severe_5g_down_03_displacement.png 
+21:44:25  === LC1_bump_3g_down_restored  (ax 0 g, az -3 g)
+21:44:25     gravity (EndEdit=0): 0, 0, -29.43 
+21:44:25     camera per face (0.0000, 0, -0.3267) N, EndEdit=0 
+21:44:25     TF-Luna per face (0.0000, 0, -0.2987) N, EndEdit=0 
+21:44:25     solver start
+21:44:28     run ec=0 
+21:44:28     vonMises max 0.226909399032593 MPa | FOS 142.8 | URES max 2.97207925468683E-02 mm | UX -4.95113898068666E-04 .. 0.028721971437335 | UZ -7.66155961900949E-03 .. 8.24995164293796E-04 
+21:44:28  saved ec=0
+21:44:28  ################ step7 end

@@ -1,0 +1,151 @@
+pod interference [('cam_bracket', 'COMP_screw_M3x8_cam_pivot_R', 0.005), ('cam_bracket', 'COMP_screw_M3x8_cam_lock_R', 0.005), ('cam_bracket', 'COMP_screw_M3x8_cam_pivot_L', 0.005), ('cam_bracket', 'COMP_screw_M3x8_cam_lock_L', 0.005), ('luna_bracket', 'COMP_screw_M3x8_luna_pivot_R', 0.005), ('luna_bracket', 'COMP_screw_M3x8_luna_lock_R', 0.005), ('luna_bracket', 'COMP_screw_M3x8_luna_pivot_L', 0.005), ('luna_bracket', 'COMP_screw_M3x8_luna_lock_L', 0.005), ('power_panel', 'COMP_screw_M3x10_door', 0.009), ('us_carrier_L', 'COMP_screw_M3x8_uspitch_L_pivot_a', 0.006), ('us_carrier_L', 'COMP_screw_M3x8_uspitch_L_lock_a', 0.006), ('us_carrier_L', 'COMP_screw_M3x8_uspitch_L_pivot_b', 0.006), ('us_carrier_L', 'COMP_screw_M3x8_uspitch_L_lock_b', 0.006), ('us_carrier_R', 'COMP_screw_M3x8_uspitch_R_pivot_a', 0.006), ('us_carrier_R', 'COMP_screw_M3x8_uspitch_R_lock_a', 0.006), ('us_carrier_R', 'COMP_screw_M3x8_uspitch_R_pivot_b', 0.006), ('us_carrier_R', 'COMP_screw_M3x8_uspitch_R_lock_b', 0.006)] 78
+us sweep {} 477
+cam tilt {'-35': [], '-25': [], '-15': [], '-5': [], '5': []} 480
+deck_typeA True 500
+bridge_0deg_D20_s60.0 True 519
+bridge_0deg_D20_s99.7 True 539
+bridge_0deg_D20_s139.4 True 558
+bridge_0deg_D35_s60.0 True 578
+bridge_0deg_D35_s99.7 True 598
+bridge_0deg_D35_s139.4 True 620
+bridge_90deg_D20_s60.0 True 640
+bridge_90deg_D20_s99.7 True 662
+bridge_90deg_D20_s139.4 True 682
+bridge_90deg_D35_s60.0 True 703
+bridge_90deg_D35_s99.7 True 724
+bridge_90deg_D35_s139.4 True 744
+bars_0deg_D20_s200.0 True 762
+bars_0deg_D35_s200.0 True 781
+bars_90deg_D20_s200.0 True 798
+bars_90deg_D35_s200.0 True 815
+fov {}
+/usr/local/lib/python3.13/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+{
+ "battery_tray_pull_hits_cm3": [],
+ "min_walls_pass_ge_3mm": true,
+ "access_check": {
+  "switch": {
+   "min_mm": 18.8,
+   "to": {
+    "conn": 47.0,
+    "jack": 21.1,
+    "fuse": 53.5,
+    "door_screw_head": 18.8
+   },
+   "info": {
+    "door_top_edge_dz": 6.5,
+    "panel_top_edge_dz": 35.5,
+    "panel_side_edge_dy": 6.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "jack": {
+   "min_mm": 17.9,
+   "to": {
+    "conn": 17.9,
+    "switch": 21.1,
+    "fuse": 21.0,
+    "door_screw_head": 62.2
+   },
+   "info": {
+    "door_top_edge_dz": 36.0,
+    "panel_top_edge_dz": 9.0,
+    "panel_side_edge_dy": 47.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  }
+ },
+ "mass_and_com": {
+  "pod_standard_g": 673.8,
+  "pod_standard_com_mm": [
+   -0.92,
+   -1.33,
+   40.53
+  ],
+  "pod_with_options_g": 695.8,
+  "pod_with_options_com_mm": [
+   -1.21,
+   -1.21,
+   40.65
+  ],
+  "optional_parts_100pct_PLA_g": {
+   "cam_hood": 0.5,
+   "elec_cover": 21.6
+  },
+  "tower_cap_100pct_PLA_g": 16.1,
+  "v5_2_pod_g": 649.7,
+  "v5_2_com_mm": [
+   -3.32,
+   -1.33,
+   37.08
+  ],
+  "vehicle_adapter_unchanged_from_v5_2": {
+   "vehicle_adapter_bridge_printed_100pct_PETG_g": 552.8,
+   "vehicle_adapter_bridge_printed_est_40pct_infill_g": 395.6,
+   "vehicle_adapter_bridge_hardware_steel_est_g": 220.6,
+   "vehicle_adapter_bridge_rubber_pads_est_g": 11.4,
+   "vehicle_adapter_deck_typeA_guides_100pct_PETG_g": 142.3
+  },
+  "R11_pod_le_1kg_known_items": true,
+  "note": "Same method and exclusions as v5.2 (printed parts 100 % PLA, sourced/ASSUMED component masses; fasteners, wiring, OLED, perfboard, capacitors, terminals excluded). Not weighed."
+ },
+ "exports_reopen_valid": {
+  "adapter_plate": true,
+  "tower": true,
+  "power_panel": true,
+  "battery_door": true,
+  "battery_tray": true,
+  "pb_frame": true,
+  "tower_cap": true,
+  "cam_hood": true,
+  "elec_cover": true,
+  "us_base": true,
+  "us_carrier": true,
+  "guide_A_L": true,
+  "guide_A_R": true,
+  "bridge": true,
+  "saddle": true
+ },
+ "vehicle_case_count": 17,
+ "all_checks_pass": false
+}
+BAD PARTS: {}
+{
+ "M3x8": {
+  "need": 20,
+  "bought": 10,
+  "to_buy": 10
+ },
+ "M3x12": {
+  "need": 13,
+  "bought": 10,
+  "to_buy": 3
+ },
+ "M3 nut": {
+  "need": 18,
+  "bought": 20,
+  "to_buy": 0
+ },
+ "M3x30": {
+  "need": 4,
+  "bought": 0,
+  "to_buy": 4
+ },
+ "M6 bolt": {
+  "need": 4,
+  "bought": 0,
+  "to_buy": 4
+ },
+ "M6 nut": {
+  "need": 4,
+  "bought": 0,
+  "to_buy": 4
+ },
+ "M2 screw": {
+  "need": 8,
+  "bought": 0,
+  "to_buy": 8
+ }
+}
+all_checks_pass False

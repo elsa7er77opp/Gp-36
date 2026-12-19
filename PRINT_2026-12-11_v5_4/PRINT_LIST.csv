@@ -1,0 +1,18 @@
+file,qty,material,mass each 100% solid g (calculated),group,suggested orientation,suggested infill
+adapter_plate,1,PLA,169.3,pod,"Top face down on the bed, rails up. Small supports only under the zip-tie lugs.","40 % gyroid, 4 walls"
+tower,1,PLA,120.0,pod,"Lying on its back (back wall on the bed), not standing: layer lines along the 175 mm length, stronger in bending. Supports under the foot only.","40 % gyroid, 4 walls"
+tower_cap,1,PLA,16.1,pod,"Roof down on the bed, skirt up. No supports.",20 %
+power_panel,1,PLA,37.1,pod,WAIT: measure the switch first (cutout 17.2 x 11.2). Then large flat face down; supports under the shelf.,"20 %, 3 walls"
+battery_tray,1,PLA,21.4,pod,As in the file: floor on the bed. No supports.,20 %
+battery_door,1,PLA,9.4,pod,Flat on its large face (104 x 29 mm).,20 %
+pb_frame,1,PLA,22.8,pod,"As in the file: frame on the bed, posts up. No supports.",20 %
+us_base,2,PLA,8.4,pod,As in the file: base on the bed.,"30 %, 3 walls"
+us_carrier,2,PLA,6.2,pod,Sensor face down on the bed. Supports under the pivot ears.,"30 %, 3 walls"
+cam_bracket,1,PLA,12.3,pod,"As in the file (tilt 0), standing on the cradle base. Tree supports under the ears.","30 %, 4 walls (screws cut thread in the ears)"
+luna_bracket,1,PLA,15.4,pod,"As in the file (tilt 0), standing on the cradle base. Tree supports under the ears.","30 %, 4 walls"
+imu_plate_L,1,PLA,2.7,pod,Flat on the bed.,100 %
+imu_plate_R,1,PLA,2.7,pod,Flat on the bed.,100 %
+cam_hood,1,PLA,0.5,opt,OPTIONAL. Lens end down.,100 %
+elec_cover,1,PLA,21.6,opt,"OPTIONAL. Roof down, hooks up.",15 %
+guide_A_L,1,PETG,71.2,veh,Flat bottom on the bed. No supports.,"40 % gyroid, 4 walls"
+guide_A_R,1,PETG,71.2,veh,Flat bottom on the bed. No supports.,"40 % gyroid, 4 walls"

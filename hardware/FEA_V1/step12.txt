@@ -1,0 +1,79 @@
+23:31:42  ################ step12 start
+23:31:45     active doc now: tower.SLDPRT (wanted tower.SLDPRT) 
+23:31:45     *Top matrix: 1.00 0.00 0.00 | 0.00 0.00 1.00 | 0.00 -1.00 0.00 
+23:31:45     matrix convention = -1 (1 rows, -1 columns, 0 UNKNOWN)
+23:31:45  LC1_bump_3g items before: Fixed-1; Gravity-1; Force-3; Force-4; 
+23:31:46     cap faces: top area 7208.6 mm2 (expect 530), hole A 53.4 mm2, hole B 53.4 mm2 
+23:31:46     cap remote load OK ec=0 
+23:31:46     cap location read back 71.4, 0, 182.8 mm 
+23:31:46  LC1_bump_3g items after: Fixed-1; Gravity-1; Force-3; Force-4; RemoteLoads/Mass-1; 
+23:31:46  === CAP_LC2_braking_1g_fwd_plus_1g_down  (ax 1 g, az -1 g)
+23:31:46     doc tower.SLDPRT, study LC1_bump_3g, mesh nodes 29159 (expect 29159) 
+23:31:46     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+23:31:46     gravity (9.81, 0, -9.81) EndEdit=0 
+23:31:46     camera per face (0.1089, 0, -0.1089) N, EndEdit=0 
+23:31:46     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0 
+23:31:46     remote force (0.158, 0.000, -0.158) N, EndEdit=0 
+23:31:46     solver start
+23:31:53     run ec=0 
+23:31:53     results from study LC1_bump_3g in tower.SLDPRT: vonMises max 0.604201257228851 MPa | FOS 53.6 | URES max 7.82604143023491E-02 mm | UX -1.36359268799424E-03 .. 7.60108679533005E-02 | UZ -1.86032075434923E-02 .. 2.38338345661759E-03 
+23:31:53     orientation assign 
+23:31:53     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+23:31:57     screenshot CAP_LC2_braking_1g_fwd_plus_1g_down_02_stress_vonMises.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+23:31:57     orientation assign 
+23:31:57     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+23:32:00     screenshot CAP_LC2_braking_1g_fwd_plus_1g_down_03_displacement.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+23:32:00  === CAP_LC3_severe_5g_down  (ax 0 g, az -5 g)
+23:32:00     doc tower.SLDPRT, study LC1_bump_3g, mesh nodes 29159 (expect 29159) 
+23:32:00     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+23:32:00     gravity (0, 0, -49.05) EndEdit=0 
+23:32:00     camera per face (0.0000, 0, -0.5445) N, EndEdit=0 
+23:32:00     TF-Luna per face (0.0000, 0, -0.4979) N, EndEdit=0 
+23:32:00     remote force (0.000, 0.000, -0.790) N, EndEdit=0 
+23:32:00     solver start
+23:32:06     run ec=0 
+23:32:06     results from study LC1_bump_3g in tower.SLDPRT: vonMises max 0.444437056779861 MPa | FOS 72.9 | URES max 5.90399689972401E-02 mm | UX -1.05111126322299E-03 .. 0.056837409734726 | UZ -1.50146465748549E-02 .. 1.62383413407952E-03 
+23:32:06     orientation assign 
+23:32:06     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+23:32:09     screenshot CAP_LC3_severe_5g_down_02_stress_vonMises.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+23:32:09     orientation assign 
+23:32:09     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+23:32:12     screenshot CAP_LC3_severe_5g_down_03_displacement.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+23:32:12  === CAP_LC1_bump_3g_down  (ax 0 g, az -3 g)
+23:32:12     doc tower.SLDPRT, study LC1_bump_3g, mesh nodes 29159 (expect 29159) 
+23:32:12     loads: gravity Gravity-1, camera Force-3, TF-Luna Force-4, cap RemoteLoads/Mass-1
+23:32:12     gravity (0, 0, -29.43) EndEdit=0 
+23:32:12     camera per face (0.0000, 0, -0.3267) N, EndEdit=0 
+23:32:12     TF-Luna per face (0.0000, 0, -0.2987) N, EndEdit=0 
+23:32:12     remote force (0.000, 0.000, -0.474) N, EndEdit=0 
+23:32:12     solver start
+23:32:17     run ec=0 
+23:32:18     results from study LC1_bump_3g in tower.SLDPRT: vonMises max 0.266662240028381 MPa | FOS 121.5 | URES max 3.54239828884602E-02 mm | UX -6.3066667644307E-04 .. 3.41024473309517E-02 | UZ -9.00878850370646E-03 .. 9.74300433881581E-04 
+23:32:18     orientation assign 
+23:32:18     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+23:32:21     screenshot CAP_LC1_bump_3g_down_02_stress_vonMises.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+23:32:21     orientation assign 
+23:32:21     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+23:32:24     screenshot CAP_LC1_bump_3g_down_03_displacement.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+23:32:25     tower (after cases) saved=True e=0 w=0 
+23:32:25  === BC_VIEW update (LC2 values)
+23:32:26     cap faces: top area 530.0 mm2 (expect 530), hole A 53.4 mm2, hole B 53.4 mm2 
+23:32:26     cap remote load OK ec=0 
+23:32:26     cap location read back 71.4, 0, 182.8 mm 
+23:32:26     loads: gravity Gravity-1, camera Force-1, TF-Luna Force-2, cap RemoteLoads/Mass-1
+23:32:26     gravity (9.81, 0, -9.81) EndEdit=0 
+23:32:26     camera per face (0.1089, 0, -0.1089) N, EndEdit=0 
+23:32:26     TF-Luna per face (0.0996, 0, -0.0996) N, EndEdit=0 
+23:32:27     remote force (0.158, 0.000, -0.158) N, EndEdit=0 
+23:32:27  BC_VIEW items: Fixed-1; Gravity-1; Force-1; Force-2; RemoteLoads/Mass-1; 
+23:32:27     orientation assign 
+23:32:27     view set, read back: 0.71 -0.35 0.62 | 0.71 0.35 -0.62 | 0.00 0.87 0.49 
+23:32:29     screenshot BC_tower_01_iso.png (eye dir 0.615457454896664,-0.615457454896664,0.492365963917331) 
+23:32:29     orientation assign 
+23:32:29     view set, read back: 1.00 0.00 0.00 | 0.00 0.00 -1.00 | 0.00 1.00 0.00 
+23:32:33     screenshot BC_tower_02_front.png (eye dir 0,-1,0) 
+23:32:33     orientation assign 
+23:32:33     view set, read back: 0.71 0.31 0.63 | 0.71 -0.31 -0.63 | 0.00 0.90 -0.44 
+23:32:36     screenshot BC_tower_03_iso_below.png (eye dir 0.633724250524478,-0.633724250524478,-0.443606975367135) 
+23:32:38     tower (end) saved=True e=0 w=0 
+23:32:38  ################ step12 end

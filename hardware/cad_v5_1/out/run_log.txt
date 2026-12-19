@@ -1,0 +1,127 @@
+C:\Users\ahmed\.venvs\gp36_cad28\Lib\site-packages\cadquery\utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+{
+ "pod_interferences_cm3": [],
+ "guide_cases": {
+  "B1_D20": {
+   "interferences_cm3": [],
+   "tube_centre_z_mm": -30.34,
+   "contact_below_apex_mm": 7.07,
+   "v_depth_mm": 13.4,
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B2_D20": {
+   "interferences_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B1_D35": {
+   "interferences_cm3": [],
+   "tube_centre_z_mm": -40.95,
+   "contact_below_apex_mm": 12.37,
+   "v_depth_mm": 13.4,
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  },
+  "B2_D35": {
+   "interferences_cm3": [],
+   "rail_vs_groove_cm3": {
+    "1": 0.0,
+    "-1": 0.0
+   }
+  }
+ },
+ "guides_below_plate": {
+  "guide_B1_L": -5.0,
+  "guide_B1_R": -5.0,
+  "guide_B2_upper_L": -5.0,
+  "guide_B2_cap_L": -33.5,
+  "guide_B2_upper_R": -5.0,
+  "guide_B2_cap_R": -33.5
+ },
+ "min_walls_mm": {
+  "B1_ubolt_hole_to_outer_face": 4.7,
+  "B1_counterbore_to_side_face": 2.2,
+  "B1_ubolt_hole_to_pad_recess_at_bottom": 2.18,
+  "B1_groove_floor_to_pad_recess_apex": 2.78,
+  "B2_bore_to_groove_floor": 2.6,
+  "B2_bolt_hole_to_bore": 2.15,
+  "B2_head_pocket_to_outer_face": 2.25,
+  "B2_pin_hole_to_bore": 2.85,
+  "B2_pin_knuckle_wall": 2.25,
+  "B2_knuckle_edge_to_inner_face_info_only": 1.0,
+  "sleeve_wall_at_35": 1.5
+ },
+ "fov_check": {
+  "cones_half_angle_deg": {
+   "camera": 33.0,
+   "tf_luna": 1.0,
+   "hc_sr04_L": 15.0,
+   "hc_sr04_R": 15.0
+  },
+  "vertices_inside": {}
+ },
+ "access_check": {
+  "switch": {
+   "min_mm": 15.6,
+   "to": {
+    "conn": 47.0,
+    "jack": 18.0,
+    "fuse": 15.6,
+    "panel_top_edge_z": 35.5,
+    "panel_side_edge_y": 6.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "jack": {
+   "min_mm": 15.0,
+   "to": {
+    "conn": 15.0,
+    "switch": 18.0,
+    "fuse": 17.0,
+    "panel_top_edge_z": 37.0,
+    "panel_side_edge_y": 46.0
+   },
+   "pass_ge_15mm_to_other_items": true
+  },
+  "note": "Distances on the rear face between protruding outlines (circles taken as their square boxes). Panel edges are open space (nothing behind the pod's rear edge), listed for information."
+ },
+ "mass_and_com": {
+  "before_v5_known_items_g": 432.1,
+  "before_com_mm": [
+   30.98,
+   -1.18,
+   42.35
+  ],
+  "after_v5_1_known_items_g": 602.0,
+  "after_com_mm": [
+   9.07,
+   -0.95,
+   35.87
+  ],
+  "com_height_change_mm": -6.48,
+  "guide_pair_mass_100pct_g": {
+   "B1": 390.6,
+   "B2_without_sleeves": 277.4
+  },
+  "note": "Upper bound: printed parts at 100 % PLA infill (1.24 g/cm3); components at sourced or ASSUMED masses (ENV_SRC, COMP_MASS_V5); cells at 46 g (2020 spec max). Excluded (not sourced): OLED, perfboard, capacitors, terminals, fasteners, wiring, U-bolts. CoM: each item uniform density over its envelope. Not weighed.",
+  "R11_pod_le_1kg_known_items": true
+ },
+ "exports_reopen_valid": {
+  "adapter_plate": true,
+  "power_panel": true,
+  "guide_B1_L": true,
+  "guide_B2_upper_L": true,
+  "guide_B2_cap_L": true
+ },
+ "all_checks_pass": true
+}
+BAD PARTS: {}
+EXIT 0

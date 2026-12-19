@@ -1,0 +1,14 @@
+labelled_v5_2_front.png
+labelled_v5_2_rear.png
+labelled_v5_2_battery_tray_out.png
+exploded_v5_2_a_flat_deck.png
+exploded_v5_2_b_tubes_0deg.png
+exploded_v5_2_b_tubes_90deg.png
+side_dims_v5_2.png
+rear_dims_v5_2.png
+preview_v5_2_bridge_0deg_D35_s60.png
+preview_v5_2_bridge_0deg_D20_s139.png
+preview_v5_2_bridge_90deg_D35_s139.png
+bar_drawing_v5_2.png
+ok
+EXIT 0

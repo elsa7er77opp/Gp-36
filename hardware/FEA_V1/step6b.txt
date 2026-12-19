@@ -1,0 +1,4 @@
+20:06:17  study LC1_bump_3g, loads/restraints 4
+20:06:17  V volume m3 = 9.6805844613881E-05  -> PLA mass g = 120.0 
+20:06:21  P screenshot LC1b_01_setup_loads_fixture.png 
+20:06:21  M mesher type (default) = 2, starting mesh 3 mm ...

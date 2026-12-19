@@ -1,0 +1,156 @@
+// hub_logic.h - pure logic of the hub (no Arduino calls), so it can be unit-tested on a PC.
+// Tested by hardware/firmware/tests/test_hub_logic.cpp (g++ on the laptop or in CI).
+#pragma once
+#include <stdint.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+
+// ---------------- Motor decision (fail-safe) -----------------------------------
+enum StopReason : uint8_t {
+  REASON_NONE        = 0,
+  REASON_CMD_STOP    = 1 << 0,  // laptop asked for STOP (or never sent DRIVE)
+  REASON_LINK_LOST   = 1 << 1,  // no valid command within CMD_TIMEOUT_MS
+  REASON_LUNA_STALE  = 1 << 2,  // TF-Luna data too old or never received
+  REASON_LOCAL_RANGE = 1 << 3,  // something closer than LOCAL_STOP_CM in front
+  REASON_BOOT        = 1 << 4,  // no command received since power-up
+};
+
+struct HubInputs {
+  uint32_t now_ms;
+  bool     have_cmd;          // at least one valid command since boot
+  uint32_t last_cmd_ms;       // receive time of the last valid command
+  bool     cmd_drive;         // last command mode was DRIVE
+  int16_t  cmd_left;          // -255..255
+  int16_t  cmd_right;
+  bool     have_luna;
+  uint32_t last_luna_ms;
+  int16_t  luna_cm;           // -1 = invalid
+  int16_t  us_left_cm;        // -1 = no echo
+  int16_t  us_right_cm;
+};
+
+struct HubLimits {
+  uint32_t cmd_timeout_ms;
+  uint32_t luna_timeout_ms;
+  int16_t  local_stop_cm;
+  int16_t  max_pwm;
+};
+
+struct MotorOut {
+  int16_t left;    // signed PWM after limits; 0 when stopped
+  int16_t right;
+  uint8_t reasons; // StopReason bits; 0 = driving allowed
+  bool stopped() const { return reasons != REASON_NONE; }
+};
+
+static inline int16_t hub_clamp(int16_t v, int16_t lim) {
+  if (v > lim) return lim;
+  if (v < -lim) return -lim;
+  return v;
+}
+
+// Motors run only if EVERY condition is true; otherwise both outputs are 0.
+static inline MotorOut hub_decide(const HubInputs& in, const HubLimits& lim) {
+  MotorOut o{0, 0, REASON_NONE};
+  if (!in.have_cmd) o.reasons |= REASON_BOOT;
+  else {
+    if (in.now_ms - in.last_cmd_ms > lim.cmd_timeout_ms) o.reasons |= REASON_LINK_LOST;
+    if (!in.cmd_drive) o.reasons |= REASON_CMD_STOP;
+  }
+  if (!in.have_luna || in.now_ms - in.last_luna_ms > lim.luna_timeout_ms || in.luna_cm < 0)
+    o.reasons |= REASON_LUNA_STALE;
+  bool forward = (in.cmd_left > 0 || in.cmd_right > 0);
+  if (forward) {
+    if (in.luna_cm >= 0 && in.luna_cm < lim.local_stop_cm) o.reasons |= REASON_LOCAL_RANGE;
+    if (in.us_left_cm >= 0 && in.us_left_cm < lim.local_stop_cm) o.reasons |= REASON_LOCAL_RANGE;
+    if (in.us_right_cm >= 0 && in.us_right_cm < lim.local_stop_cm) o.reasons |= REASON_LOCAL_RANGE;
+  }
+  if (o.reasons == REASON_NONE) {
+    o.left = hub_clamp(in.cmd_left, lim.max_pwm);
+    o.right = hub_clamp(in.cmd_right, lim.max_pwm);
+  }
+  return o;
+}
+
+// ---------------- TF-Luna UART frame parser --------------------------------------
+// 9-byte frame: 0x59 0x59 Dist_L Dist_H Amp_L Amp_H Temp_L Temp_H Checksum (low byte of sum of bytes 0..7).
+struct LunaParser {
+  uint8_t buf[9];
+  uint8_t n = 0;
+  int16_t dist_cm = -1;
+  uint16_t amp = 0;
+  uint32_t bad_frames = 0;
+  // Feed one byte; returns true when a valid frame was completed.
+  bool feed(uint8_t b) {
+    if (n == 0 && b != 0x59) return false;
+    if (n == 1 && b != 0x59) { n = 0; return false; }
+    buf[n++] = b;
+    if (n < 9) return false;
+    n = 0;
+    uint8_t sum = 0;
+    for (int i = 0; i < 8; i++) sum += buf[i];
+    if (sum != buf[8]) {
+      // Bad checksum (or we locked onto a 0x59 data byte): re-sync on the next 0x59 0x59 inside the buffer.
+      bad_frames++;
+      for (uint8_t k = 1; k < 9; k++) {
+        if (buf[k] == 0x59 && (k == 8 || buf[k + 1] == 0x59)) {
+          for (uint8_t j = k; j < 9; j++) buf[n++] = buf[j];
+          break;
+        }
+      }
+      return false;
+    }
+    uint16_t d = (uint16_t)buf[2] | ((uint16_t)buf[3] << 8);
+    amp = (uint16_t)buf[4] | ((uint16_t)buf[5] << 8);
+    // TF-Luna datasheet: amplitude < 100 or 0xFFFF -> distance unreliable.
+    dist_cm = (amp < 100 || amp == 0xFFFF) ? -1 : (int16_t)d;
+    return true;
+  }
+};
+
+// ---------------- Command parser ---------------------------------------------------
+// Laptop -> ESP32 text packets (one per UDP datagram):
+//   C,<seq>,<laptop_ms>,<STOP|DRIVE>,<left>,<right>   drive/stop heartbeat (send >= 10 Hz)
+//   P,<seq>,<laptop_us>                               ping for clock offset (time sync)
+struct Command {
+  char type = 0;          // 'C' or 'P'
+  uint32_t seq = 0;
+  uint64_t laptop_t = 0;  // ms for C, us for P
+  bool drive = false;
+  int16_t left = 0, right = 0;
+};
+
+static inline bool hub_parse_command(const char* s, Command& c) {
+  if (!s || (s[0] != 'C' && s[0] != 'P') || s[1] != ',') return false;
+  c = Command();
+  c.type = s[0];
+  char* p = (char*)s + 2;
+  char* e;
+  unsigned long seq = strtoul(p, &e, 10);
+  if (e == p || *e != ',') return false;
+  c.seq = (uint32_t)seq; p = e + 1;
+  unsigned long long t = strtoull(p, &e, 10);
+  if (e == p) return false;
+  c.laptop_t = (uint64_t)t;
+  if (c.type == 'P') return (*e == '\0' || *e == '\n');
+  if (*e != ',') return false;
+  p = e + 1;
+  if (strncmp(p, "DRIVE,", 6) == 0) { c.drive = true; p += 6; }
+  else if (strncmp(p, "STOP,", 5) == 0) { c.drive = false; p += 5; }
+  else return false;
+  long l = strtol(p, &e, 10);
+  if (e == p || *e != ',') return false;
+  p = e + 1;
+  long r = strtol(p, &e, 10);
+  if (e == p || (*e != '\0' && *e != '\n')) return false;
+  if (l < -255 || l > 255 || r < -255 || r > 255) return false;
+  c.left = (int16_t)l; c.right = (int16_t)r;
+  return true;
+}
+
+// HC-SR04: echo pulse (us) -> cm; -1 if no echo. Speed of sound 343 m/s at ~20 C.
+static inline int16_t hub_us_to_cm(uint32_t pulse_us) {
+  if (pulse_us == 0) return -1;
+  return (int16_t)((pulse_us * 343UL) / 20000UL);
+}

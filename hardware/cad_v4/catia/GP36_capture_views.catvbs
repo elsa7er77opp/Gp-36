@@ -1,0 +1,62 @@
+' GP36_capture_views.catvbs - CATIA V5 macro (VBScript).
+' Saves 6 standard views of the pod assembly as JPG files. READ-ONLY: nothing in the model is changed or saved.
+' Model axes: X forward, Y left, Z up (mm). Output: hardware\cad_v4\catia_shots\<date_time>_<view>.jpg
+' Before running: open the STEP (or let the macro open it), press F3 to hide the tree, maximise the CATIA window.
+Option Explicit
+
+Const STEP_PATH = "C:\Users\ahmed\Desktop\GP36_AI\hardware\cad_v4\out\gp36_pod_preliminary_assembly.step"
+Const OUT_DIR = "C:\Users\ahmed\Desktop\GP36_AI\hardware\cad_v4\catia_shots"
+
+Sub CATMain()
+    Dim fso, stamp, viewer, bg(2), names, dirs, i
+    Set fso = CreateObject("Scripting.FileSystemObject")
+    If Not fso.FolderExists(OUT_DIR) Then fso.CreateFolder OUT_DIR
+    stamp = Year(Now) & Right("0" & Month(Now), 2) & Right("0" & Day(Now), 2) & "_" & Right("0" & Hour(Now), 2) & Right("0" & Minute(Now), 2)
+
+    ' Use the pod assembly window (CATIA starts with an empty Product1/Part1, which must NOT be captured)
+    Dim doc, k
+    Set doc = Nothing
+    For k = 1 To CATIA.Documents.Count
+        If InStr(1, LCase(CATIA.Documents.Item(k).Name), "gp36_pod_preliminary_assembly") > 0 Then Set doc = CATIA.Documents.Item(k)
+    Next
+    If doc Is Nothing Then Set doc = CATIA.Documents.Open(STEP_PATH)   ' 165 MB: this can take a few minutes
+    doc.Activate
+    CATIA.ActiveWindow.WindowState = 0          ' maximised
+    Set viewer = CATIA.ActiveWindow.ActiveViewer
+    Dim gotBg
+    On Error Resume Next
+    viewer.GetBackgroundColor bg
+    gotBg = (Err.Number = 0)
+    Err.Clear
+    On Error GoTo 0
+    viewer.PutBackgroundColor Array(1, 1, 1)     ' white background for the report
+
+    names = Array("iso_front_left", "iso_front_right", "iso_rear", "front", "left_side", "top")
+    dirs = Array(Array(-1, -1, -0.7), Array(-1, 1, -0.7), Array(1, 1, -0.8), Array(-1, 0, 0), Array(0, -1, 0), Array(0, 0, -1))
+    For i = 0 To UBound(names)
+        SetView viewer, dirs(i)
+        viewer.CaptureToFile 5, OUT_DIR & "\" & stamp & "_" & names(i) & ".jpg"   ' 5 = JPEG
+    Next
+
+    If gotBg Then viewer.PutBackgroundColor bg   ' restore the original background
+    MsgBox "Saved " & (UBound(names) + 1) & " views to" & vbCrLf & OUT_DIR, 64, "GP36"
+End Sub
+
+Sub SetView(viewer, s)
+    Dim vp, n, sx, sy, sz, ux, uy, uz, m
+    Set vp = viewer.Viewpoint3D
+    n = Sqr(s(0) ^ 2 + s(1) ^ 2 + s(2) ^ 2)
+    sx = s(0) / n: sy = s(1) / n: sz = s(2) / n
+    If Abs(sz) > 0.99 Then
+        ux = 1: uy = 0: uz = 0                  ' top view: forward (+X) points up in the picture
+    Else
+        ux = -sz * sx: uy = -sz * sy: uz = 1 - sz * sz   ' +Z made perpendicular to the sight line
+        m = Sqr(ux ^ 2 + uy ^ 2 + uz ^ 2): ux = ux / m: uy = uy / m: uz = uz / m
+    End If
+    vp.PutSightDirection Array(sx, sy, sz)
+    vp.PutUpDirection Array(ux, uy, uz)
+    vp.PutOrigin Array(-sx * 1000, -sy * 1000, -sz * 1000)
+    viewer.Reframe
+    viewer.Update
+    CATIA.RefreshDisplay = True
+End Sub

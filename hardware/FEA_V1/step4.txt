@@ -1,0 +1,13 @@
+A StudyCount=1 ActiveStudy=0 
+A study name: LC1_bump_3g
+A loads/restraints count=2 
+B gravity at index 1 now: 0, 0, 1
+B gravity after (EndEdit=0): 0, 0, -29.43 
+C1 camera faces: r-face A ok / r-face B ok 
+C1 camera AddForce2(type 1) OK ec=0 
+C1 camera set (0,0,-0.653) EndEdit=0 
+C2 TF-Luna faces: r-face A ok / r-face B ok Type mismatch
+C2 TF-Luna AddForce2(type 1) OK ec=0 
+C2 TF-Luna set (0,0,-0.597) EndEdit=0 
+saved ec=0
+

@@ -1,0 +1,45 @@
+Thu Nov 26 20:40:41 EST 2026
+test_frozen_or_closed_gui_blocks_drive (tests.test_control_panel.TestLatchLogic.test_frozen_or_closed_gui_blocks_drive) ... ok
+test_resume_needs_both_steps (tests.test_control_panel.TestLatchLogic.test_resume_needs_both_steps) ... ok
+test_starts_latched_and_refuses_drive (tests.test_control_panel.TestLatchLogic.test_starts_latched_and_refuses_drive) ... ok
+test_stop_has_priority_over_drive (tests.test_control_panel.TestLatchLogic.test_stop_has_priority_over_drive) ... ok
+test_frozen_panel_stops_hub (tests.test_control_panel.TestStopOnSimHub.test_frozen_panel_stops_hub)
+GUI refresh stops (frozen window) while the FSM keeps sending DRIVE -> PANEL_STALE -> STOP. ... 
+  [SIMULATED, not an A5 pass] panel frozen -> hub (0,0) (gui_timeout 500 ms): 575.4 ms
+ok
+test_latch_holds_while_drive_keeps_arriving (tests.test_control_panel.TestStopOnSimHub.test_latch_holds_while_drive_keeps_arriving) ... ok
+test_program_crash_stops_hub_by_link_loss (tests.test_control_panel.TestStopOnSimHub.test_program_crash_stops_hub_by_link_loss)
+Whole laptop program dies (no STOP sent, heartbeats just end) -> hub LINK_LOST after 300 ms. ... 
+  [SIMULATED, not an A5 pass] program crash -> hub (0,0) by lease/LINK_LOST: 283.7 ms
+ok
+test_resume_needs_explicit_action (tests.test_control_panel.TestStopOnSimHub.test_resume_needs_explicit_action) ... ok
+test_stop_press_reaches_hub (tests.test_control_panel.TestStopOnSimHub.test_stop_press_reaches_hub)
+STOP press -> hub sim motors (0, 0). Repeated 10 times; worst case printed. ... 
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 26.6 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 6.1 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 1.7 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 9.6 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 1.6 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 8.1 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 10.9 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 7.9 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 9.4 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0): 12.6 ms
+
+  [SIMULATED, not an A5 pass] STOP press -> hub (0,0), worst of 10: 26.6 ms
+ok
+test_window_buttons (tests.test_control_panel.TestWindow.test_window_buttons) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 7.246s
+
+OK

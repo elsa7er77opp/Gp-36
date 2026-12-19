@@ -1,0 +1,22 @@
+item,qty,size_or_rating,mass_g_each,status,source
+2S 18650 holder,1,77 x 41 x 21 mm,20,ASSUMED mass,project BOM size (pod_cad.py ASSUMPTIONS 'battery'); mass ASSUMED
+18650 cell 2600 mAh (e.g. Samsung ICR18650-26J),2,dia 18.4 x 65 mm max,46,sourced (upper bound),Samsung ICR18650-26J spec v2.0 45.0 g max (e2e.ti.com copy); 2020 rev 46 g max
+2S BMS with balance (e.g. HX-2S-JH20 10 A),1,46.7 x 23 x 3.15 mm,5,size from listing; mass ASSUMED,HX-2S-JH20 listing (bobshop / robu search 2026-11-26); measure the bought board
+Rocker switch KCD1 class (DC rating to confirm),1,panel cutout 21.2 x 15.0 mm,5,cutout secondary source; mass ASSUMED,LCSC KCD1 engineering guide (lcsc.com/blog/kcd1-switches-rocker-switches-guide)
+Fuse 5 x 20 mm time-lag T2A (Littelfuse 215 series or eq.),1,2 A; melting I2t 11.68 A2s nominal,1,sourced,Littelfuse 0215002 product page
+Panel fuse holder 5 x 20 mm,1,panel hole 12.5 mm (ASSUMED),8,ASSUMED,no maker cutout found; measure the bought part
+DC barrel jack 5.5 x 2.1 mm panel mount,1,panel hole 11 mm (ASSUMED),4,ASSUMED,DC-022 class; no maker cutout found
+GX20 12-pin aviation receptacle + plug,1,panel hole ~20.2 mm (ASSUMED),25,ASSUMED,Elecbee GX20 12-pin listing (shell 20); thread 19-20 mm per Renhotec; no drawing
+Charger 8.4 V CC/CV 2S Li-ion,1,current ASSUMED 1 A,-,not chosen,-
+Wire 20 AWG silicone (power path),~0.5 m,~5 A chassis (secondary table),-,secondary source,misumi-ec AWG table; Auburn ENGR1110 table
+Wire 22-24 AWG (5 V and signals),~2 m,-,-,-,-
+Hook-and-loop strap 15 mm,1,~250 mm,-,ASSUMED,-
+Nylon standoff M3 x 30 (perfboard; was 12 mm in v4),4,M3 x 30,-,ASSUMED,-
+Nylon standoff M3 x 5 (LM2596),2,M3 x 5,-,ASSUMED,-
+M3 screws + nuts (cradle 4; BMS tray 2; panel 2),8,M3 x 10,-,ASSUMED,-
+LM2596 buck module (moved; rotated 90 deg),1,43 x 21 x 14 mm,10.5,sourced (v4),v4 components.py / AZ-Delivery datasheet
+L298N,0,REMOVED from the pod (on each vehicle),30,removed,owner decision 2026-11-26
+Printed: battery_cradle; bms_tray; power_panel; adapter_plate (v5.1),1 each,see out/v5_1_report.json,see report,software only,out/v5_1_report.json pod_parts (100 % PLA upper bound)
+Guide B1 (pair) + 4 x M6 U-bolt (leg centres 42 mm; inner 36 mm) + M6 nuts + DIN 433 washers (OD 11) + 1.5 mm rubber pad,1 pair,tube 20-35 mm,see report,U-bolt size ASSUMED,out/v5_1_report.json guide_parts
+Guide B2 (pair: upper + cap) + per side 2 x M5 (hinge pin + clamp bolt) + nuts + sleeve for the tube size,1 pair,sleeves 20/22/25/27/30/32/35 mm,see report,ASSUMED,out/v5_1_report.json guide_parts
+Vehicle side (per car): enable relay + flyback diode; 2 x 10 k pull-down; 12-core cable,1 set,-,-,not designed,WIRING_v3 section 3

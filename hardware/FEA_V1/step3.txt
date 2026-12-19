@@ -1,0 +1,12 @@
+StudyCount = 0 
+study not found -> created new: OK ec=0 
+M1 body OK ec=0 
+M2 material obj OK name now: User Defined 
+M3 props 
+M4 SetSolidBodyMaterial ec=0 
+F1 select by point True, face area 1481.8 mm2 
+F2 fixture OK ec=0 
+G1 gravity OK ec=0 
+G2 default values: 0, 0, 1
+saved ec=0
+

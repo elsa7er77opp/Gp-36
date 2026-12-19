@@ -1,0 +1,183 @@
+{
+  "params": {
+    "plate_len": 200.0,
+    "plate_wid": 120.0,
+    "plate_t": 4.0,
+    "tower_x": 55.0,
+    "tower_wid": 50.0,
+    "tower_h": 175.0,
+    "tower_t": 5.0,
+    "flange_t": 4.0,
+    "flange_depth": 35.0,
+    "pivot_ahead": 25.0,
+    "cam_h": 160.0,
+    "cam_tilt": -15.0,
+    "luna_h": 112.0,
+    "luna_tilt": 0.0,
+    "lock_r": 12.0,
+    "us_x": 86.0,
+    "us_y": 48.0,
+    "us_h": 30.0,
+    "us_yaw": 15.0,
+    "imu_x": 35.0,
+    "imu_y": 50.0,
+    "slot_w": 3.4
+  },
+  "assumptions": {
+    "esp32_cam": {
+      "size": [
+        40.5,
+        27.0,
+        12.0
+      ],
+      "note": "AI-Thinker ESP32-CAM board + OV2640 lens; not delivered"
+    },
+    "tf_luna": {
+      "size": [
+        35.0,
+        21.25,
+        13.5
+      ],
+      "note": "Benewake TF-Luna body; mounted with its 35 mm side vertical; not delivered"
+    },
+    "hc_sr04": {
+      "size": [
+        45.0,
+        20.0,
+        15.0
+      ],
+      "note": "PCB 45 x 20; 16 mm transducers 26 mm apart (ProtoSupplies); corner holes ~42 x 17 (SparkFun forum measurement); not delivered"
+    },
+    "mpu6050": {
+      "size": [
+        21.0,
+        16.0,
+        3.0
+      ],
+      "note": "GY-521; 2 holes ~3.2 mm, 15.5 mm apart (supplier pages); not delivered"
+    },
+    "oled": {
+      "size": [
+        27.3,
+        27.8,
+        4.0
+      ],
+      "note": "0.96 in SSD1306; size 27.3 x 27.8 (LCDwiki); hole positions ASSUMED; not delivered"
+    },
+    "devkit": {
+      "size": [
+        51.5,
+        28.5,
+        13.0
+      ],
+      "note": "ESP32 DevKit V1 30-pin; DELIVERED - measure it"
+    },
+    "perfboard": {
+      "size": [
+        90.0,
+        70.0,
+        1.6
+      ],
+      "note": "7 x 9 cm perfboard carrying the DevKit; not delivered"
+    },
+    "l298n": {
+      "size": [
+        43.0,
+        43.0,
+        27.0
+      ],
+      "note": "L298N with heatsink; 4 x 3 mm holes 37 mm apart (Infusion Systems); not delivered"
+    },
+    "lm2596": {
+      "size": [
+        43.0,
+        21.0,
+        14.0
+      ],
+      "note": "LM2596 buck module 43.6 x 21 (AZ-Delivery); 2 diagonal holes, positions ASSUMED; not delivered"
+    },
+    "battery": {
+      "size": [
+        77.0,
+        41.0,
+        21.0
+      ],
+      "note": "2 x 18650 holder; ASSUMED to sit on the car's lower deck (not on this plate)"
+    }
+  },
+  "parts": {
+    "adapter_plate": {
+      "volume_cm3": 91.5,
+      "pla_mass_100pct_infill_g": 113.5,
+      "bbox_mm": [
+        200.0,
+        120.0,
+        4.0
+      ]
+    },
+    "tower": {
+      "volume_cm3": 96.1,
+      "pla_mass_100pct_infill_g": 119.2,
+      "bbox_mm": [
+        67.5,
+        50.0,
+        175.0
+      ]
+    },
+    "cam_bracket": {
+      "volume_cm3": 9.8,
+      "pla_mass_100pct_infill_g": 12.2,
+      "bbox_mm": [
+        30.0,
+        41.0,
+        46.9
+      ]
+    },
+    "luna_bracket": {
+      "volume_cm3": 12.3,
+      "pla_mass_100pct_infill_g": 15.3,
+      "bbox_mm": [
+        23.0,
+        41.0,
+        41.2
+      ]
+    },
+    "us_bracket_L": {
+      "volume_cm3": 10.8,
+      "pla_mass_100pct_infill_g": 13.4,
+      "bbox_mm": [
+        37.0,
+        51.3,
+        44.0
+      ]
+    },
+    "imu_plate_L": {
+      "volume_cm3": 2.2,
+      "pla_mass_100pct_infill_g": 2.7,
+      "bbox_mm": [
+        30.0,
+        25.0,
+        3.0
+      ]
+    },
+    "us_bracket_R": {
+      "volume_cm3": 10.8,
+      "pla_mass_100pct_infill_g": 13.4,
+      "bbox_mm": [
+        37.0,
+        51.3,
+        44.0
+      ]
+    },
+    "imu_plate_R": {
+      "volume_cm3": 2.2,
+      "pla_mass_100pct_infill_g": 2.7,
+      "bbox_mm": [
+        30.0,
+        25.0,
+        3.0
+      ]
+    }
+  },
+  "interferences_cm3": []
+}
