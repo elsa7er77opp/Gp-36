@@ -316,3 +316,9 @@ Next action: Ahmed reads `review/MORNING_2026-11-22.md` and answers (a)–(f); m
 ## Checkpoint 2026-12-18 22:03 (Claude Code, GP36 Station IMU plot fix)
 - Hub IMU plots went empty after a hub restart / clock wrap while connected (hub_src took samples by hub time). Fixed in desktop_app (sample identity), test + live recheck with the real hub, exe rebuilt 22:00. PROJECT_LOG 22:03.
 - Next (Ahmed): open the new exe, Connect camera + hub, Sensors > Hub (UDP): IMU plots should stay live, also after pressing EN on the DevKit (look for the event 'hub clock restarted' in System > Log).
+
+## Checkpoint 2026-12-19 14:12 (Claude Code, GitHub upload)
+- Done: all current work pushed to https://github.com/elsa7er77opp/Gp-36, branch audit-fixes-2026-10-30 (main there not updated). The repo is PUBLIC (Ahmed's choice). Details and file counts: PROJECT_LOG 2026-12-19 14:12.
+- Not uploaded: secrets.h, venvs, data, weights, runs/, desktop_app dist/build/station_data, media archives, 6 STEP files > 50 MB.
+- Open: ESP32-CAM fallback hotspot password is visible in test04/test05 sketches (public repo) - change it or move it to secrets.h if that matters. 472 locally deleted tracked files are still uncommitted (on purpose).
+- Next action: none required for the upload; for a future push use the same remote and branch.
