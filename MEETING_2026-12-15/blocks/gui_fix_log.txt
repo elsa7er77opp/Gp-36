@@ -1,0 +1,29 @@
+gui_fix 2026-12-11 21:19:07  MATLAB 24.2.0.3361896 (R2024b) Update 10
+code font size (temporary) = 12
+base workspace: t_sw=1.5 duty0=0.784314 duty1=0 mode1=2 Vb=7.4 rw=0.0325 Nsl=20
+fsm transitions: 5, states: 3
+  PREP title='Editor - C:\Users\ahmed\Desktop\GP36_AI\matlab\control_v1\gp36_deriv.m' foreground=True
+08b_editor_gp36_deriv_m_full.png: OK title='Editor - C:\Users\ahmed\Desktop\GP36_AI\matlab\control_v1\gp36_deriv.m' 2560x1528 foreground=True
+editor docking restored to 1
+  PREP title='Block Parameters: duty' foreground=True
+09b_dialog_gp36_plant__duty_Step.png: OK title='Block Parameters: duty' 691x643 foreground=True
+  PREP title='Block Parameters: mode' foreground=True
+10b_dialog_gp36_plant__mode_Step.png: OK title='Block Parameters: mode' 691x643 foreground=True
+  PREP title='Block Parameters: x' foreground=True
+11b_dialog_gp36_plant__x_Integrator.png: OK title='Block Parameters: x' 633x818 foreground=True
+  PREP title='Block Parameters: encoder' foreground=True
+12b_dialog_gp36_plant__encoder_Fcn.png: OK title='Block Parameters: encoder' 633x406 foreground=True
+  PREP title='Block Parameters: Vbat' foreground=True
+13b_dialog_gp36_plant__Vbat_Constant.png: OK title='Block Parameters: Vbat' 694x514 foreground=True
+  PREP title='Block Parameters: grade' foreground=True
+14b_dialog_gp36_plant__grade_Constant.png: OK title='Block Parameters: grade' 694x514 foreground=True
+  PREP title='Block Parameters: range' foreground=True
+15b_dialog_gp36_supervisor__range_Fcn.png: OK title='Block Parameters: range' 633x406 foreground=True
+  PREP title='Block Parameters: latency' foreground=True
+16b_dialog_gp36_supervisor__latency_TransportDelay.png: OK title='Block Parameters: latency' 633x678 foreground=True
+  PREP title='Block Parameters: x' foreground=True
+17b_dialog_gp36_supervisor__x_Integrator.png: OK title='Block Parameters: x' 633x818 foreground=True
+  PREP title='Block Parameters: Vbat' foreground=True
+18b_dialog_gp36_supervisor__Vbat_Constant.png: OK title='Block Parameters: Vbat' 694x514 foreground=True
+dirty flags before close: plant=off supervisor=off
+closed models without saving. DONE

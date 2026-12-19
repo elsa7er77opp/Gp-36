@@ -1,0 +1,11 @@
+# Final review of pod CAD v5.2 before freezing (Claude chat, 2026-11-28)
+Sources: hardware/cad_v5_2/POD_V5_2_NOTES.md, out/v5_2_report.json, CATIA screenshots (Ahmed, 28/11), renders. v5.2 fixed D1-D6.
+Remaining findings:
+| # | Finding | Evidence / calculation | Severity | Proposed fix (v5.3) |
+|---|---|---|---|---|
+| F1 | HC-SR04 sensors are low and level, so their beam can hit the road and give false echoes. | Transducer centre = plate top 4 + us_h 30 = 34 mm above the plate bottom; plate bottom 18 mm above a flat deck (overall 197 - tower 175 - plate 4) -> about deck + 52 mm. HC-SR04 datasheet measuring angle 15 deg. Ground hit distance h/tan(a): deck 100 mm -> 0.57 m (half-angle 15) / 1.15 m (7.5); deck 200 mm -> 0.94 / 1.91 m. Inside WARNING (2.0 m) and close to STOP (0.5 m). Firmware LOCAL_STOP_CM 50 uses these sensors. | HIGH (false STOP/WARNING) | Add pitch-up adjustment to the HC-SR04 brackets: 0..+15 deg in 3 deg steps, default +9 deg; keep yaw 0..30. Re-check sensor cones vs ground for deck 100-400 mm in the report; verify on the car (ground-echo test in the A4/A5 protocol). |
+| F2 | Tower top is open (hollow channel); dust/rain and sun enter the camera area. | CATIA iso views. | MEDIUM | Printed snap/screw cap on the tower top; optional short lens hood on the camera bracket (outside the camera FOV cone). |
+| F3 | Electronics (perfboard, DevKit, LM2596) are uncovered. | CATIA iso views. | MEDIUM (outdoor/dust) | Optional clip-on cover (PETG/ASA, light colour, vent slots) over the perfboard frame, not blocking the OLED, switch, jack, connector or battery door. |
+| F4 | Cable routing tower -> perfboard -> panel not modelled; no strain relief at the GX20 connector. | Model has pass-throughs only. | LOW-MEDIUM | Cable clip points / channel on the tower back and plate; strain-relief tab at the connector. |
+| F5 | Total load on the steel car with the tube adapter > 1 kg (pod 649.7 g + adapter ~396 g at 40 % + steel ~221 g). | v5_2_report mass_and_com. | LOW (pod itself meets R11) | Report pod and adapter separately; check car payload when known. |
+| F6 | Cosmetic: overlapping labels in labelled_v5_2_rear.png; 'camera pivot' dimension drawn at the rear in side_dims_v5_2.png. | renders | LOW | Fix renders. |

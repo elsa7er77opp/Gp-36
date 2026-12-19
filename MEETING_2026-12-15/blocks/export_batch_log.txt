@@ -1,0 +1,702 @@
+export_batch 2026-12-11 21:12:01  MATLAB 24.2.0.3361896 (R2024b) Update 10
+source folder (read only): C:\Users\ahmed\Desktop\GP36_AI\matlab\control_v1
+
+=== blocks of gp36_plant (21)
+gp36_plant/Vbat | BlockType=Constant | SFBlockType=-
+    Value = Vb
+    VectorParams1D = on
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: Inherit from 'Constant value'
+    LockScale = off
+    SampleTime = inf
+    FramePeriod = inf
+gp36_plant/dmx | BlockType=Demux | SFBlockType=-
+    Outputs = 3
+    DisplayOption = bar
+gp36_plant/duty | BlockType=Step | SFBlockType=-
+    Time = t_sw
+    Before = duty0
+    After = duty1
+    OutDataTypeStr = double
+    SampleTime = 0
+    VectorParams1D = on
+    ZeroCross = on
+gp36_plant/encoder | BlockType=Fcn | SFBlockType=-
+    Expr = floor(u/(2*pi*rw/Nsl))
+    SampleTime = -1
+gp36_plant/grade | BlockType=Constant | SFBlockType=-
+    Value = 0
+    VectorParams1D = on
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: Inherit from 'Constant value'
+    LockScale = off
+    SampleTime = inf
+    FramePeriod = inf
+gp36_plant/log_cnt | BlockType=ToWorkspace | SFBlockType=-
+    VariableName = cnt
+    MaxDataPoints = inf
+    Decimation = 1
+    SaveFormat = Array
+    Save2DSignal = 3-D array (concatenate along third dimension)
+    FixptAsFi = on
+    SampleTime = -1
+gp36_plant/log_x | BlockType=ToWorkspace | SFBlockType=-
+    VariableName = xlog
+    MaxDataPoints = inf
+    Decimation = 1
+    SaveFormat = Structure With Time
+    Save2DSignal = 3-D array (concatenate along third dimension)
+    FixptAsFi = on
+    SampleTime = -1
+gp36_plant/mode | BlockType=Step | SFBlockType=-
+    Time = t_sw
+    Before = 0
+    After = mode1
+    OutDataTypeStr = double
+    SampleTime = 0
+    VectorParams1D = on
+    ZeroCross = on
+gp36_plant/plant | BlockType=SubSystem | SFBlockType=MATLAB Function
+    ShowPortLabels = FromPortIcon
+    Permissions = ReadWrite
+    ErrorFcn = Stateflow.Translate.translate
+    PermitHierarchicalResolution = ExplicitOnly
+    TreatAsAtomicUnit = on
+    ShowSubsystemReinitializePorts = off
+    MinAlgLoopOccurrences = off
+    ScheduleAs = Sample time
+    SystemSampleTime = -1
+    SetExecutionDomain = off
+    ExecutionDomainType = Deduce
+    RTWSystemCode = Auto
+    RTWFcnNameOpts = Auto
+    RTWFileNameOpts = Auto
+    FunctionInterfaceSpec = void_void
+    FunctionWithSeparateData = off
+    RTWMemSecFuncInitTerm = Inherit from model
+    RTWMemSecFuncExecute = Inherit from model
+    RTWMemSecDataConstants = Inherit from model
+    RTWMemSecDataInternal = Inherit from model
+    RTWMemSecDataParameters = Inherit from model
+    IsSubsystemVirtual = off
+    Variant = off
+    VariantControlMode = expression
+    VariantActivationTime = update diagram
+    AllowZeroVariantControls = off
+    PropagateVariantConditions = off
+    AllowFlexibleInterface = on
+    TreatAsGroupedWhenPropagatingVariantConditions = on
+    Latency = 0
+    AutoFrameSizeCalculation = off
+gp36_plant/plant/x | BlockType=Inport | SFBlockType=-
+    Port = 1
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_plant/plant/duty | BlockType=Inport | SFBlockType=-
+    Port = 2
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_plant/plant/mode | BlockType=Inport | SFBlockType=-
+    Port = 3
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_plant/plant/Vbat | BlockType=Inport | SFBlockType=-
+    Port = 4
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_plant/plant/grade | BlockType=Inport | SFBlockType=-
+    Port = 5
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_plant/plant/ Demux  | BlockType=Demux | SFBlockType=-
+    Outputs = 1
+    DisplayOption = bar
+gp36_plant/plant/ SFunction  | BlockType=S-Function | SFBlockType=-
+    FunctionName = sf_sfun
+    Parameters = p
+    SFunctionModules = ''
+gp36_plant/plant/ Terminator  | BlockType=Terminator | SFBlockType=-
+gp36_plant/plant/dx | BlockType=Outport | SFBlockType=-
+    Port = 1
+    StorageClass = Auto
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    DataMode = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    EnsureOutportIsVirtual = off
+    OutputWhenDisabled = held
+    InitialOutput = []
+    MustResolveToSignalObject = off
+    OutputWhenUnConnected = off
+    OutputWhenUnconnectedValue = 0
+    VectorParamsAs1DForOutWhenUnconnected = on
+gp36_plant/t1 | BlockType=Terminator | SFBlockType=-
+gp36_plant/t2 | BlockType=Terminator | SFBlockType=-
+gp36_plant/x | BlockType=Integrator | SFBlockType=-
+    ExternalReset = none
+    InitialConditionSource = internal
+    InitialCondition = x0
+    LimitOutput = off
+    UpperSaturationLimit = inf
+    LowerSaturationLimit = -inf
+    WrapState = off
+    WrappedStateUpperValue = pi
+    WrappedStateLowerValue = -pi
+    ShowSaturationPort = off
+    ShowStatePort = off
+    AbsoluteTolerance = auto
+    IgnoreLimit = off
+    ZeroCross = on
+    ContinuousStateAttributes = ''
+
+=== blocks of gp36_supervisor (32)
+gp36_supervisor/Vbat | BlockType=Constant | SFBlockType=-
+    Value = 7.4
+    VectorParams1D = on
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: Inherit from 'Constant value'
+    LockScale = off
+    SampleTime = inf
+    FramePeriod = inf
+gp36_supervisor/dmx | BlockType=Demux | SFBlockType=-
+    Outputs = 3
+    DisplayOption = bar
+gp36_supervisor/fsm | BlockType=SubSystem | SFBlockType=Chart
+    ShowPortLabels = FromPortIcon
+    Permissions = ReadWrite
+    ErrorFcn = Stateflow.Translate.translate
+    PermitHierarchicalResolution = ExplicitOnly
+    TreatAsAtomicUnit = on
+    ShowSubsystemReinitializePorts = off
+    MinAlgLoopOccurrences = off
+    ScheduleAs = Sample time
+    SystemSampleTime = -1
+    SetExecutionDomain = off
+    ExecutionDomainType = Deduce
+    RTWSystemCode = Auto
+    RTWFcnNameOpts = Auto
+    RTWFileNameOpts = Auto
+    FunctionInterfaceSpec = void_void
+    FunctionWithSeparateData = off
+    RTWMemSecFuncInitTerm = Inherit from model
+    RTWMemSecFuncExecute = Inherit from model
+    RTWMemSecDataConstants = Inherit from model
+    RTWMemSecDataInternal = Inherit from model
+    RTWMemSecDataParameters = Inherit from model
+    IsSubsystemVirtual = off
+    Variant = off
+    VariantControlMode = expression
+    VariantActivationTime = update diagram
+    AllowZeroVariantControls = off
+    PropagateVariantConditions = off
+    AllowFlexibleInterface = on
+    TreatAsGroupedWhenPropagatingVariantConditions = on
+    Latency = 0
+    AutoFrameSizeCalculation = off
+gp36_supervisor/fsm/r | BlockType=Inport | SFBlockType=-
+    Port = 1
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_supervisor/fsm/ Demux  | BlockType=Demux | SFBlockType=-
+    Outputs = 1
+    DisplayOption = bar
+gp36_supervisor/fsm/ SFunction  | BlockType=S-Function | SFBlockType=-
+    FunctionName = sf_sfun
+    SFunctionModules = ''
+gp36_supervisor/fsm/ Terminator  | BlockType=Terminator | SFBlockType=-
+gp36_supervisor/fsm/st | BlockType=Outport | SFBlockType=-
+    Port = 1
+    StorageClass = Auto
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    DataMode = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    EnsureOutportIsVirtual = off
+    OutputWhenDisabled = held
+    InitialOutput = []
+    MustResolveToSignalObject = off
+    OutputWhenUnConnected = off
+    OutputWhenUnconnectedValue = 0
+    VectorParamsAs1DForOutWhenUnconnected = on
+gp36_supervisor/hub | BlockType=SubSystem | SFBlockType=MATLAB Function
+    ShowPortLabels = FromPortIcon
+    Permissions = ReadWrite
+    ErrorFcn = Stateflow.Translate.translate
+    PermitHierarchicalResolution = ExplicitOnly
+    TreatAsAtomicUnit = on
+    ShowSubsystemReinitializePorts = off
+    MinAlgLoopOccurrences = off
+    ScheduleAs = Sample time
+    SystemSampleTime = -1
+    SetExecutionDomain = off
+    ExecutionDomainType = Deduce
+    RTWSystemCode = Auto
+    RTWFcnNameOpts = Auto
+    RTWFileNameOpts = Auto
+    FunctionInterfaceSpec = void_void
+    FunctionWithSeparateData = off
+    RTWMemSecFuncInitTerm = Inherit from model
+    RTWMemSecFuncExecute = Inherit from model
+    RTWMemSecDataConstants = Inherit from model
+    RTWMemSecDataInternal = Inherit from model
+    RTWMemSecDataParameters = Inherit from model
+    IsSubsystemVirtual = off
+    Variant = off
+    VariantControlMode = expression
+    VariantActivationTime = update diagram
+    AllowZeroVariantControls = off
+    PropagateVariantConditions = off
+    AllowFlexibleInterface = on
+    TreatAsGroupedWhenPropagatingVariantConditions = on
+    Latency = 0
+    AutoFrameSizeCalculation = off
+gp36_supervisor/hub/st | BlockType=Inport | SFBlockType=-
+    Port = 1
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_supervisor/hub/Vb | BlockType=Inport | SFBlockType=-
+    Port = 2
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_supervisor/hub/ Demux  | BlockType=Demux | SFBlockType=-
+    Outputs = 1
+    DisplayOption = bar
+gp36_supervisor/hub/ SFunction  | BlockType=S-Function | SFBlockType=-
+    FunctionName = sf_sfun
+    Parameters = q
+    SFunctionModules = ''
+gp36_supervisor/hub/ Terminator  | BlockType=Terminator | SFBlockType=-
+gp36_supervisor/hub/duty | BlockType=Outport | SFBlockType=-
+    Port = 1
+    StorageClass = Auto
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    DataMode = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    EnsureOutportIsVirtual = off
+    OutputWhenDisabled = held
+    InitialOutput = []
+    MustResolveToSignalObject = off
+    OutputWhenUnConnected = off
+    OutputWhenUnconnectedValue = 0
+    VectorParamsAs1DForOutWhenUnconnected = on
+gp36_supervisor/hub/mode | BlockType=Outport | SFBlockType=-
+    Port = 2
+    StorageClass = Auto
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    DataMode = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    EnsureOutportIsVirtual = off
+    OutputWhenDisabled = held
+    InitialOutput = []
+    MustResolveToSignalObject = off
+    OutputWhenUnConnected = off
+    OutputWhenUnconnectedValue = 0
+    VectorParamsAs1DForOutWhenUnconnected = on
+gp36_supervisor/latency | BlockType=TransportDelay | SFBlockType=-
+    DelayTime = 0.3
+    InitialOutput = 0
+    BufferSize = 1024
+    FixedBuffer = off
+    TransDelayFeedthrough = off
+    PadeOrder = 0
+gp36_supervisor/lst | BlockType=ToWorkspace | SFBlockType=-
+    VariableName = stl
+    MaxDataPoints = inf
+    Decimation = 1
+    SaveFormat = Structure With Time
+    Save2DSignal = 3-D array (concatenate along third dimension)
+    FixptAsFi = on
+    SampleTime = -1
+gp36_supervisor/lx | BlockType=ToWorkspace | SFBlockType=-
+    VariableName = xl
+    MaxDataPoints = inf
+    Decimation = 1
+    SaveFormat = Structure With Time
+    Save2DSignal = 3-D array (concatenate along third dimension)
+    FixptAsFi = on
+    SampleTime = -1
+gp36_supervisor/plant | BlockType=SubSystem | SFBlockType=MATLAB Function
+    ShowPortLabels = FromPortIcon
+    Permissions = ReadWrite
+    ErrorFcn = Stateflow.Translate.translate
+    PermitHierarchicalResolution = ExplicitOnly
+    TreatAsAtomicUnit = on
+    ShowSubsystemReinitializePorts = off
+    MinAlgLoopOccurrences = off
+    ScheduleAs = Sample time
+    SystemSampleTime = -1
+    SetExecutionDomain = off
+    ExecutionDomainType = Deduce
+    RTWSystemCode = Auto
+    RTWFcnNameOpts = Auto
+    RTWFileNameOpts = Auto
+    FunctionInterfaceSpec = void_void
+    FunctionWithSeparateData = off
+    RTWMemSecFuncInitTerm = Inherit from model
+    RTWMemSecFuncExecute = Inherit from model
+    RTWMemSecDataConstants = Inherit from model
+    RTWMemSecDataInternal = Inherit from model
+    RTWMemSecDataParameters = Inherit from model
+    IsSubsystemVirtual = off
+    Variant = off
+    VariantControlMode = expression
+    VariantActivationTime = update diagram
+    AllowZeroVariantControls = off
+    PropagateVariantConditions = off
+    AllowFlexibleInterface = on
+    TreatAsGroupedWhenPropagatingVariantConditions = on
+    Latency = 0
+    AutoFrameSizeCalculation = off
+gp36_supervisor/plant/x | BlockType=Inport | SFBlockType=-
+    Port = 1
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_supervisor/plant/duty | BlockType=Inport | SFBlockType=-
+    Port = 2
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_supervisor/plant/mode | BlockType=Inport | SFBlockType=-
+    Port = 3
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_supervisor/plant/Vbat | BlockType=Inport | SFBlockType=-
+    Port = 4
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    LatchByDelayingOutsideSignal = off
+    LatchInputForFeedbackSignals = off
+    Interpolate = on
+    DataMode = inherit
+    MessageQueueUseDefaultAttributes = on
+    MessageQueueCapacity = 1
+    MessageQueueType = LIFO
+    MessageQueueOverwriting = on
+gp36_supervisor/plant/ Demux  | BlockType=Demux | SFBlockType=-
+    Outputs = 1
+    DisplayOption = bar
+gp36_supervisor/plant/ SFunction  | BlockType=S-Function | SFBlockType=-
+    FunctionName = sf_sfun
+    Parameters = p
+    SFunctionModules = ''
+gp36_supervisor/plant/ Terminator  | BlockType=Terminator | SFBlockType=-
+gp36_supervisor/plant/dx | BlockType=Outport | SFBlockType=-
+    Port = 1
+    StorageClass = Auto
+    IconDisplay = Port number
+    OutputFunctionCall = off
+    OutMin = []
+    OutMax = []
+    OutDataTypeStr = Inherit: auto
+    LockScale = off
+    BusOutputAsStruct = off
+    BusVirtuality = inherit
+    DataMode = inherit
+    Unit = inherit
+    PortDimensions = -1
+    VarSizeSig = Inherit
+    SampleTime = -1
+    SignalType = auto
+    EnsureOutportIsVirtual = off
+    OutputWhenDisabled = held
+    InitialOutput = []
+    MustResolveToSignalObject = off
+    OutputWhenUnConnected = off
+    OutputWhenUnconnectedValue = 0
+    VectorParamsAs1DForOutWhenUnconnected = on
+gp36_supervisor/range | BlockType=Fcn | SFBlockType=-
+    Expr = 2.6 - u(1)
+    SampleTime = -1
+gp36_supervisor/t1 | BlockType=Terminator | SFBlockType=-
+gp36_supervisor/t2 | BlockType=Terminator | SFBlockType=-
+gp36_supervisor/x | BlockType=Integrator | SFBlockType=-
+    ExternalReset = none
+    InitialConditionSource = internal
+    InitialCondition = x0
+    LimitOutput = off
+    UpperSaturationLimit = inf
+    LowerSaturationLimit = -inf
+    WrapState = off
+    WrappedStateUpperValue = pi
+    WrappedStateLowerValue = -pi
+    ShowSaturationPort = off
+    ShowStatePort = off
+    AbsoluteTolerance = auto
+    IgnoreLimit = off
+    ZeroCross = on
+    ContinuousStateAttributes = ''
+
+ok   01_gp36_plant_top.png  2014x753 px
+ok   02_gp36_supervisor_top.png  2583x558 px
+ok   03_gp36_supervisor_fsm_sfprint.png  512x139 px
+ok   03b_gp36_supervisor_fsm_print200.png  289x281 px
+=== MATLAB Function blocks found: 3
+gp36_plant/plant -> code/gp36_plant__plant_code.m (4 lines)
+gp36_supervisor/hub -> code/gp36_supervisor__hub_code.m (8 lines)
+gp36_supervisor/plant -> code/gp36_supervisor__plant_code.m (4 lines)
+
+closed models without saving. DONE

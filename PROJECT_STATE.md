@@ -240,3 +240,79 @@ Next action: Ahmed reads `review/MORNING_2026-11-22.md` and answers (a)–(f); m
 - Higher-res AI review re-check 80.7 % (< 90 %). Needs Ahmed choice: human check of borderline set (recommended) / AI-consensus with ignore regions / definition v2 / drop valfix1. CARD v4 val stays the reference.
 
 ## 2026-11-28 - valfix1 waiting for Ahmed human review (1,144 items, bat/open_valfix1_human_review.bat)
+
+## 2026-11-28 - CAD v5.2 done (software only)
+- hardware/cad_v5_2/ (D1-D6 fixed, all checks pass). Pending Ahmed: bridge-turn approach for tubes across X, rear panel layout (components moved up), U-bolt type to buy, FEA + test print go-ahead. Evidence review/stage62/MORNING_CAD_V5_2.md.
+
+## 2026-11-28 - CAD v5.3 done (software only)
+- hardware/cad_v5_3/ is the current pod model; all checks pass. Pending Ahmed/car: HC-SR04 pitch setting by test (+9 default), FEA, test print, CATIA screenshots. Evidence review/stage62/MORNING_CAD_V5_3.md.
+
+## Update 2026-12-03 (Claude chat) - supervisor meeting Thursday 2026-12-03
+- Meeting package ready locally: `MEETING_2026-12-03/` (start with `00_START_HERE.pdf`). Not uploaded.
+- FEA (SIMULATED): tower with cap 0.584 MPa FOS 55 (LC2); plate 1.523 MPa FOS 21 (LC3); mesh check tower default -> 4 mm +3.3 %. Report `hardware/fea_v1/FEA_Review_v2_2026-12-03.pdf`.
+- CAD v5.3 report: `UPLOAD_DRIVE_2026-11-29/2_CAD_pod_v5_3/CAD_v5_3_Explained.pdf`. Progress review: `UPLOAD_DRIVE_2026-11-29/1_Progress_Review_2026-12-03.pdf`.
+- Open: CATIA v5.3 screenshots, tower mesh 2 / 1.5 mm + plate mesh, guides/bridge FEA (contact), test print (needs approval), supervisor decisions listed in 00_START_HERE.pdf section 3.
+- Next action: after the meeting, log the supervisor's answers in PROJECT_LOG.md.
+
+## Session checkpoint - 2026-12-17 18:05 (Africa/Cairo), writer: Claude chat
+- Task / gate: HARDWARE WEEK. Supervisor (15/12) gave one week to finish all the hardware; next meeting about 22/12.
+- Bench TESTED (13-14/12, USB power only): DevKit off-board, every pin by M/F jumper to rows 1-15 (3V3 side column a, VIN side column j), rails 3V3 (next to a) and 5V (next to j), rows 1-29 only. OLED 0x3C works (test01). Left + right HC-SR04 with 1k+4.7k / 10k echo dividers read independently (test02, still flashed). Distances NOT checked with a tape measure. Reference: hardware/bench_tests/as_built_2026-12-14/WIRING_AS_BUILT_2026-12-14.md + photos P0a, P0b, P1-P9.
+- Not wired yet: MPU6050 x2 (headers not soldered), L298N + motors, TF-Luna, encoders, battery path (18650 x2, BMS 3A, fuse 3A, switch), camera.
+- CAD v5.4 (software only): hardware/cad_v5_4 + PRINT_2026-12-11_v5_4 (self-tap 2.7 mm, switch 17.2x11.2 ASSUMED). Nothing printed. STLs given to the university print form 17/12 (Ahmed).
+- Simulation (SIMULATED/CALCULATED): transfer function and block explanation in the meeting Claude Doc; Claude Code already produced matlab/control_v2_blocks/results + screens (not reviewed in this session). gp36_transfer_function.m not run.
+- Missing parts: 10x M3x8, 4x M3x30, 4x M6+nuts, M2 x8, 2S charger, 3 screw terminals, 22 AWG, filament.
+- Approvals still needed each time: flash, powering motors / battery, money, uploads.
+- Next action: step 1 of the week plan in Project doc claude/33-HANDOFF-2026-12-17.md (tape-measure check of both HC-SR04).
+
+## Session checkpoint - 2026-12-17 19:22 (Africa/Cairo), writer: Claude chat
+- Bench TESTED (qualitative, USB power, test03_all_sensors flashed by Ahmed): OLED, both HC-SR04, both encoders (D34 / D35), MPU6050 0x68. Wiring: as_built_2026-12-14 + as_built_2026-12-17/WIRING_ADDED_2026-12-17.md, photos Q1-Q13.
+- Open: MPU6050 0x69 (first module has a solder bridge and VCC-GND beep; repair or buy one, 150 EGP on the invoice), tilt test and calibration, HC-SR04 tape check (postponed by Ahmed, limit not agreed), encoder 20 counts per turn.
+- Rule from Ahmed (17/12): no multimeter checks on the bench unless there is a problem; battery path is the exception.
+- Next action: battery path step 1 = measure the 4 cells, photos of BMS / LM2596 / holder. Then ESP32-CAM. Approval needed for each flash, battery power, money.
+
+## Session checkpoint - 2026-12-17 19:52 (Africa/Cairo), writer: Claude chat
+- Bench TESTED (qualitative, USB power, test03): OLED, 2 HC-SR04, 2 encoders, MPU6050 0x68 + 0x69 all together. Photos Q1-Q18, wiring WIRING_ADDED_2026-12-17.md.
+- Open: calibration and shake test of the IMUs, HC-SR04 tape check (postponed), encoder disc count. One damaged MPU6050 is kept aside.
+- Next action: battery path step 1 = measure the 4 cells; then BMS, fuse, switch, LM2596 set to 5.0 V. Then ESP32-CAM.
+
+## Session checkpoint - 2026-12-17 21:56 (Africa/Cairo), writer: Claude chat
+- Battery path, soldered by Ahmed (photos Q19-Q35): holder -> BMS (B+, B-, BM), P- -> LM2596 IN-, switch -> LM2596 IN+, DC jack red on the other switch pin (node N1), jack black still free. P+ to P- = 8.3 V MEASURED without load.
+- BLOCKED: fuse and holder broken. Needed: 3 A glass fuse + matching holder between P+ and the switch pin N1.
+- After that: switch ON, LM2596 output set to 5.0 V with nothing connected, then jack black -> P-, battery divider, 5 V rail with USB unplugged. Solder only with the cells out.
+- Next action that needs no battery: ESP32-CAM on the MB board (needs Ahmed's OK to flash).
+
+## Session checkpoint - 2026-12-17 22:22 (Africa/Cairo), writer: Claude chat
+- ESP32-CAM: test04 flashed, live stream works on the laptop (qualitative). test05 (tuning + fps on the page) written, not flashed.
+- Order from here: (1) test05 fps table, (2) stream into detect_stream.py with the current model, (3) hub firmware esp32_devkit_hub on the DevKit with the laptop link, (4) after the purchase (fuse + holder, 2S charger): LM2596 5.0 V, battery divider, breadboard and camera from the battery, (5) L298N + TF-Luna when the car / sensor come from the university.
+- Open: HC-SR04 tape check, IMU calibration and shake test, encoder disc count, pod prints from the university.
+
+## Checkpoint 2026-12-18 16:12 (Claude chat)
+- Battery path DONE with spare F2AL 2 A fuse soldered in line (no holder). LM2596 set 5.000 V no load. DevKit + all bench sensors run from battery (photo R6). Evidence: hardware/bench_tests/as_built_2026-12-18/ R1-R6, PROJECT_LOG 18/12.
+- Next: 5V rail under load, OLED close-up, then ESP32-CAM from battery (2x1000 uF), VBAT divider, DC jack black -> P-.
+- Disk cleanup: read-only bat/disk_report_2026-12-18.bat written, waiting for Ahmed to run it. Nothing deleted.
+
+## Checkpoint 2026-12-18 16:25 (Claude Code, desktop_app)
+- GP36 Station desktop program done (phases 1-8), SIMULATION only: desktop_app/README.md, desktop_app/REPORT.md, desktop_app/PROGRESS.md. Exe: desktop_app/dist/GP36 Station/GP36 Station.exe; shortcuts: Ahmed runs desktop_app/Create shortcut.bat.
+- Not done: anything on real hardware, GPU speed, 60 fps with six plots + live picture (measured 19.2 frames/s).
+- Next (each needs Ahmed's OK): (1) ESP32-CAM on the Camera page + delay wizard, (2) sensor board COM port + tape check 20/50/100 cm (A4), (3) bench STOP check with the hub, wheels off the ground (A5).
+
+## Checkpoint 2026-12-18 16:47 (Claude chat)
+- ALL bench electronics now run from the 2S battery: DevKit + OLED + 2x HC-SR04 + 2x encoder + 2x MPU6050 + ESP32-CAM streaming (photos R6, R7, R11). 5V rail under load (before camera) 4.963 V.
+- Open: fps table on battery (VGA q10/q20, HVGA q15, QVGA q15) + delay; 5V rail with camera streaming; DC jack black -> P-; VBAT divider; HC-SR04 tape check (A4 <= 6 cm); MPU calibration; buy fuse holder.
+
+## Checkpoint 2026-12-18 19:47 (Claude Code, hub Wi-Fi)
+- DevKit now runs esp32_devkit_hub (TEST_MODE 0), on the iPhone hotspot at 172.20.10.4, sends to laptop 172.20.10.3:5006. GP36 Station gets US L/R, encoders, RSSI over Wi-Fi; hub stays STOP, drive locked.
+- Open: both MPU6050 MISSING in the hub firmware (fine in test03) - proposed fix in mpuInit (print WHO_AM_I, accept clone IDs) waits for Ahmed's OK to edit + flash again; US R often timeout; battery value meaningless until the VBAT divider is fitted; Sensors page to be checked by Ahmed in the GUI (System > hub IP 172.20.10.4 > Connect).
+
+## Checkpoint 2026-12-18 20:56 (Claude chat)
+- DevKit runs esp32_devkit_hub over Wi-Fi (172.20.10.4 -> laptop 172.20.10.3:5006); GP36 Station shows camera (camera.py chunked fix, exe rebuilt) + sensors. OLED 8 lines incl. battery V + percent.
+- Battery reading: voltage sensor module (30k/7.5k) S -> VP, VBAT_DIVIDER 5.0, mean of 16 + filter, VBAT_CAL 1.118 (7.94 V meter vs 7.1 V raw) -> OLED 7.9 V 71 %% = meter.
+- Open: left MPU 0x68 sometimes MISSING (cause unknown, read Serial 115200 at boot if it repeats); US R often -1; HC-SR04 tape table (A4); MPU calibration; DC jack black -> P-; fuse holder; fps numbers; disk report bat not run yet; desktop_app soak recording 1.5 GB delete proposal not approved.
+
+## Checkpoint 2026-12-18 21:30 (Claude Code, GP36 Station update)
+- GP36 Station (exe rebuilt 21:16) now shows battery V + approx % (warning colours only), hub STOP reasons in words, IMU L/R MISSING with time + events, and System > Connect "Connect camera + hub" (remembered addresses, first time 172.20.10.2 / 172.20.10.4). Tested in unit tests + --demo only (desktop_app/REPORT.md, section "Update 2026-12-18 evening").
+- Next (Ahmed, bench): switch ON, hotspot, open GP36 Station, System > Connect camera + hub; check battery vs OLED and the IMU MISSING events if MPU 0x68 drops. Open: desktop_app/dist_before_2026-12-18b (355 MB) can be deleted with Ahmed's OK.
+
+## Checkpoint 2026-12-18 22:03 (Claude Code, GP36 Station IMU plot fix)
+- Hub IMU plots went empty after a hub restart / clock wrap while connected (hub_src took samples by hub time). Fixed in desktop_app (sample identity), test + live recheck with the real hub, exe rebuilt 22:00. PROJECT_LOG 22:03.
+- Next (Ahmed): open the new exe, Connect camera + hub, Sensors > Hub (UDP): IMU plots should stay live, also after pressing EN on the DevKit (look for the event 'hub clock restarted' in System > Log).

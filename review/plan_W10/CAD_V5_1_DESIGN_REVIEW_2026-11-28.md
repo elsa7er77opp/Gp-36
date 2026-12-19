@@ -1,0 +1,12 @@
+# Design review of pod CAD v5.1 (Claude chat, 2026-11-28) — problems and fixes for v5.2
+Source: hardware/cad_v5_1/POD_V5_1_NOTES.md, out/v5_1_report.json, previews. Ahmed: "the design has problems, review and fix".
+
+| # | Problem (evidence) | Severity | Fix in v5.2 |
+|---|---|---|---|
+| D1 | Tube guides B1/B2 only work if the vehicle has two parallel tubes exactly 60 +- 2 mm apart (rail spacing fixed by the pod, NOTES sec. 4). A real tube frame will almost never have that. B3 bridge was "option, not modelled". | HIGH - the steel car cannot be fitted | Universal tube bridge: one bridge plate carries the Type A guide pair on top; tube saddles (V + U-bolt, from B1) underneath slide in long slots so they fit ANY tube spacing (printed bridge up to the bed size; aluminium flat bars cut per car beyond that). Saddles can be bolted at 0 or 90 deg so tubes along OR across the driving direction both work. |
+| D2 | Thin PLA walls around clamp bolts: 2.15-2.25 mm (B2), 2.18-2.2 mm (B1), sleeve 1.5 mm (report min_walls_mm). Clamp loads crush/crack PLA there. | HIGH | min wall >= 3 mm around every bolt / insert / counterbore; vehicle-side parts in PETG. |
+| D3 | Battery is under the perfboard on 30 mm standoffs: changing or inspecting cells means removing the whole electronics board and its wiring. | MEDIUM - service and safety | Slide-out battery tray: tray runs on two printed guides and comes out through a door in the rear power panel (door held by 1 x M3); cells reachable without touching the perfboard. Vent slots in the tray. |
+| D4 | Perfboard on four 30 mm nylon standoffs (tall, thin): vibration and wobble on a moving vehicle. | MEDIUM | Replace with printed posts with a cross-brace (or shorter standoffs if D3 frees height); check the stack in the FEA. |
+| D5 | B1 guide pair 390.6 g at 100 % infill (report) next to a 602 g pod: payload close to 1 kg, unclear what R11 counts. | LOW-MEDIUM | Lighten vehicle-side parts (ribs/pockets, 40 % infill); report pod mass (R11) and vehicle-adapter mass separately. |
+| D6 | Previews are unlabelled envelopes; mounting not shown (owner could not see battery, switch, base). | MEDIUM for the meeting | Auto-labelled views + exploded mounting view (pod / guides / bridge / saddles / tubes) for both vehicle types. |
+Unchanged on purpose: tower 175 mm, sensor positions/angles, rails and groove (0.3 mm/flank), power panel parts, connector pinout.

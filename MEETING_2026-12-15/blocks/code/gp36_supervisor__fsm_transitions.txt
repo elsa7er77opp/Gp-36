@@ -1,0 +1,11 @@
+Stateflow chart gp36_supervisor/fsm - read with sfroot from matlab/control_v1/gp36_supervisor.slx (read only)
+
+state SAFE     : SAFE | entry: st = 0;
+state WARNING  : WARNING | entry: st = 1;
+state STOP     : STOP | entry: st = 2;
+
+transition WARNING   -> SAFE     label [r >= 2]   execution order 2
+transition SAFE      -> WARNING  label [r < 2]    execution order 2
+transition SAFE      -> STOP     label [r < 0.5]  execution order 1
+transition WARNING   -> STOP     label [r < 0.5]  execution order 1
+transition (default) -> SAFE     label ?          execution order 1

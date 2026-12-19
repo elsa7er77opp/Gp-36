@@ -1,0 +1,36 @@
+gui_shots 2026-12-11 21:13:55  MATLAB 24.2.0.3361896 (R2024b) Update 10
+code font size (temporary) = 16
+  PREP title='gp36_plant/plant - Simulink academic use' foreground=True
+04_editor_gp36_plant__plant.png: OK title='gp36_plant/plant - Simulink academic use' 2560x1528 foreground=True
+  PREP title='gp36_supervisor/plant - Simulink academic use' foreground=True
+05_editor_gp36_supervisor__plant.png: OK title='gp36_supervisor/plant - Simulink academic use' 2560x1528 foreground=True
+  PREP title='gp36_supervisor/hub - Simulink academic use' foreground=True
+06_editor_gp36_supervisor__hub.png: OK title='gp36_supervisor/hub - Simulink academic use' 2560x1528 foreground=True
+  PREP title='Stateflow (chart) gp36_supervisor/fsm - Simulink academic use' foreground=True
+  PREP title='Stateflow (chart) gp36_supervisor/fsm - Simulink academic use' foreground=True
+07_stateflow_gp36_supervisor__fsm.png: OK title='Stateflow (chart) gp36_supervisor/fsm - Simulink academic use' 2560x1528 foreground=True
+  PREP title='Editor - C:\Users\ahmed\Desktop\GP36_AI\matlab\control_v1\gp36_deriv.m' foreground=True
+08_editor_gp36_deriv_m.png: OK title='Editor - C:\Users\ahmed\Desktop\GP36_AI\matlab\control_v1\gp36_deriv.m' 2560x1528 foreground=True
+editor docking restored to 1
+  PREP title='Block Parameters: duty' foreground=True
+09_dialog_gp36_plant__duty_Step.png: OK title='Block Parameters: duty' 691x643 foreground=True
+  PREP title='Block Parameters: mode' foreground=True
+10_dialog_gp36_plant__mode_Step.png: OK title='Block Parameters: mode' 691x643 foreground=True
+  PREP title='Block Parameters: x' foreground=True
+11_dialog_gp36_plant__x_Integrator.png: OK title='Block Parameters: x' 633x818 foreground=True
+  PREP title='Block Parameters: encoder' foreground=True
+12_dialog_gp36_plant__encoder_Fcn.png: OK title='Block Parameters: encoder' 633x406 foreground=True
+  PREP title='Block Parameters: Vbat' foreground=True
+13_dialog_gp36_plant__Vbat_Constant.png: OK title='Block Parameters: Vbat' 694x514 foreground=True
+  PREP title='Block Parameters: grade' foreground=True
+14_dialog_gp36_plant__grade_Constant.png: OK title='Block Parameters: grade' 694x514 foreground=True
+  PREP title='Block Parameters: range' foreground=True
+15_dialog_gp36_supervisor__range_Fcn.png: OK title='Block Parameters: range' 633x406 foreground=True
+  PREP title='Block Parameters: latency' foreground=True
+16_dialog_gp36_supervisor__latency_TransportDelay.png: OK title='Block Parameters: latency' 633x678 foreground=True
+  PREP title='Block Parameters: x' foreground=True
+17_dialog_gp36_supervisor__x_Integrator.png: OK title='Block Parameters: x' 633x818 foreground=True
+  PREP title='Block Parameters: Vbat' foreground=True
+18_dialog_gp36_supervisor__Vbat_Constant.png: OK title='Block Parameters: Vbat' 694x514 foreground=True
+dirty flags before close: plant=off supervisor=off
+closed models without saving. DONE

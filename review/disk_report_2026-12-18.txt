@@ -1,0 +1,249 @@
+﻿GP36 disk report  12/18/2026 16:52:12
+C: used 730.0 GB  free 16.7 GB
+
+=== C:\ (GB, largest first) ===
+  337.02  C:\Users
+  246.81  C:\Program Files
+   48.99  C:\Windows
+   25.48  C:\AnsysStudent2027R1_setup
+   20.28  C:\Program Files (x86)
+   11.77  C:\ProgramData
+    0.57  C:\Riot Games
+    0.44  C:\SOLIDWORKS Data (2)
+    0.39  C:\SOLIDWORKS Data
+    0.15  C:\$SysReset
+    0.01  C:\$Recycle.Bin
+    0.01  C:\SolidWorks_Flexnet_Server
+       0  C:\XboxGames
+       0  C:\System Volume Information
+       0  C:\Recovery
+       0  C:\WCH.CN
+       0  C:\AX NF ZZ
+       0  C:\common_attachment
+       0  C:\3uTools9
+       0  C:\$WINDOWS.~BT
+       0  C:\$Windows.~WS
+       0  C:\OneDriveTemp
+       0  C:\PerfLogs
+       0  C:\inetpub
+       0  C:\ESD
+
+=== C:\Users\ahmed (GB, largest first) ===
+  167.11  C:\Users\ahmed\Desktop
+   75.91  C:\Users\ahmed\Downloads
+   72.05  C:\Users\ahmed\AppData
+    4.23  C:\Users\ahmed\.cache
+    2.37  C:\Users\ahmed\Documents
+    2.33  C:\Users\ahmed\.claude
+    2.17  C:\Users\ahmed\.nuget
+    1.36  C:\Users\ahmed\.venvs
+    1.22  C:\Users\ahmed\.codex
+    1.01  C:\Users\ahmed\.docker
+    0.67  C:\Users\ahmed\.vscode
+    0.52  C:\Users\ahmed\.manus-desktop
+    0.11  C:\Users\ahmed\.claude-mem
+    0.11  C:\Users\ahmed\Pictures
+    0.06  C:\Users\ahmed\Videos
+    0.05  C:\Users\ahmed\ggg_files
+    0.02  C:\Users\ahmed\source
+    0.02  C:\Users\ahmed\.manus
+    0.01  C:\Users\ahmed\.bun
+    0.01  C:\Users\ahmed\.kimi-webbridge
+    0.01  C:\Users\ahmed\.kimi-work
+       0  C:\Users\ahmed\Contacts
+       0  C:\Users\ahmed\ansel
+       0  C:\Users\ahmed\Apple
+       0  C:\Users\ahmed\Music
+
+=== C:\Users\ahmed\AppData\Local (GB, largest first) ===
+     9.5  C:\Users\ahmed\AppData\Local\Programs
+    8.62  C:\Users\ahmed\AppData\Local\Arduino15
+    6.99  C:\Users\ahmed\AppData\Local\Packages
+    4.46  C:\Users\ahmed\AppData\Local\Microsoft
+    3.44  C:\Users\ahmed\AppData\Local\CapCut
+    2.64  C:\Users\ahmed\AppData\Local\MathWorks
+    2.38  C:\Users\ahmed\AppData\Local\pip
+    2.32  C:\Users\ahmed\AppData\Local\Docker
+    1.35  C:\Users\ahmed\AppData\Local\BraveSoftware
+    1.04  C:\Users\ahmed\AppData\Local\NVIDIA
+    0.99  C:\Users\ahmed\AppData\Local\pnpm
+    0.97  C:\Users\ahmed\AppData\Local\npm-cache
+     0.9  C:\Users\ahmed\AppData\Local\AzureFunctionsTools
+    0.76  C:\Users\ahmed\AppData\Local\CrashDumps
+    0.74  C:\Users\ahmed\AppData\Local\OpenAI
+    0.71  C:\Users\ahmed\AppData\Local\AVAST Software
+    0.68  C:\Users\ahmed\AppData\Local\balena_etcher
+    0.64  C:\Users\ahmed\AppData\Local\CyberBankSmoke
+    0.64  C:\Users\ahmed\AppData\Local\arduino
+     0.5  C:\Users\ahmed\AppData\Local\NuGet
+    0.42  C:\Users\ahmed\AppData\Local\kimi-desktop-updater
+     0.4  C:\Users\ahmed\AppData\Local\Adobe
+     0.4  C:\Users\ahmed\AppData\Local\electron
+    0.39  C:\Users\ahmed\AppData\Local\SolidWorks
+    0.39  C:\Users\ahmed\AppData\Local\uv
+
+=== C:\Users\ahmed\AppData\Roaming (GB, largest first) ===
+   12.14  C:\Users\ahmed\AppData\Roaming\Claude
+    1.65  C:\Users\ahmed\AppData\Roaming\NVIDIA
+    1.26  C:\Users\ahmed\AppData\Roaming\Code
+    1.03  C:\Users\ahmed\AppData\Roaming\kimi-desktop
+    0.66  C:\Users\ahmed\AppData\Roaming\Zoom
+    0.29  C:\Users\ahmed\AppData\Roaming\MathWorks
+    0.07  C:\Users\ahmed\AppData\Roaming\Riot Client
+    0.07  C:\Users\ahmed\AppData\Roaming\iMobie
+    0.05  C:\Users\ahmed\AppData\Roaming\Microsoft
+    0.05  C:\Users\ahmed\AppData\Roaming\utorrent
+    0.02  C:\Users\ahmed\AppData\Roaming\npm
+    0.02  C:\Users\ahmed\AppData\Roaming\Prisma
+    0.01  C:\Users\ahmed\AppData\Roaming\SOLIDWORKS
+    0.01  C:\Users\ahmed\AppData\Roaming\Docker Desktop
+    0.01  C:\Users\ahmed\AppData\Roaming\4kdownload.com
+    0.01  C:\Users\ahmed\AppData\Roaming\Python
+    0.01  C:\Users\ahmed\AppData\Roaming\s7--plcsim
+    0.01  C:\Users\ahmed\AppData\Roaming\devsecops-command-center
+    0.01  C:\Users\ahmed\AppData\Roaming\arduino-ide
+    0.01  C:\Users\ahmed\AppData\Roaming\blacktel-app
+    0.01  C:\Users\ahmed\AppData\Roaming\Arduino IDE
+       0  C:\Users\ahmed\AppData\Roaming\riot-client-ux
+       0  C:\Users\ahmed\AppData\Roaming\rsappui
+       0  C:\Users\ahmed\AppData\Roaming\secure-code-shield-desktop
+       0  C:\Users\ahmed\AppData\Roaming\AsusProArt
+
+=== C:\Users\ahmed\Desktop (GB, largest first) ===
+   55.39  C:\Users\ahmed\Desktop\GP36_AI
+   30.41  C:\Users\ahmed\Desktop\Cyber sercurity
+   30.31  C:\Users\ahmed\Desktop\GP36_Dataset
+   16.45  C:\Users\ahmed\Desktop\cyberbank
+    8.82  C:\Users\ahmed\Desktop\green valley terminal
+    8.13  C:\Users\ahmed\Desktop\Tia portal
+    6.18  C:\Users\ahmed\Desktop\repos
+    6.16  C:\Users\ahmed\Desktop\portfolio-review
+    3.58  C:\Users\ahmed\Desktop\graduation project
+    0.51  C:\Users\ahmed\Desktop\FORGE 0077
+    0.15  C:\Users\ahmed\Desktop\mile 3
+    0.14  C:\Users\ahmed\Desktop\power labs
+     0.1  C:\Users\ahmed\Desktop\solidworks
+    0.05  C:\Users\ahmed\Desktop\New folder
+    0.04  C:\Users\ahmed\Desktop\industrail robotics project
+    0.03  C:\Users\ahmed\Desktop\ADAM_SAMI_ANSYS_WORK 2
+    0.02  C:\Users\ahmed\Desktop\GREEN_VALLEY_TRADE_ASSISTANT_DELIVERY
+    0.02  C:\Users\ahmed\Desktop\Power level 6
+    0.01  C:\Users\ahmed\Desktop\control lev 6
+    0.01  C:\Users\ahmed\Desktop\Control project
+       0  C:\Users\ahmed\Desktop\road_hazards_v3b_C
+       0  C:\Users\ahmed\Desktop\الصالحيه الجديده
+       0  C:\Users\ahmed\Desktop\Upwork Portfolio
+       0  C:\Users\ahmed\Desktop\CameraWebServer_copy_20261130012213
+       0  C:\Users\ahmed\Desktop\driver
+
+=== C:\Users\ahmed\Desktop\GP36_AI (GB, largest first) ===
+   43.13  C:\Users\ahmed\Desktop\GP36_AI\data
+    4.66  C:\Users\ahmed\Desktop\GP36_AI\venv
+    2.81  C:\Users\ahmed\Desktop\GP36_AI\desktop_app
+    1.73  C:\Users\ahmed\Desktop\GP36_AI\review
+    1.25  C:\Users\ahmed\Desktop\GP36_AI\hardware
+    1.25  C:\Users\ahmed\Desktop\GP36_AI\runs
+    0.19  C:\Users\ahmed\Desktop\GP36_AI\PROJECT_FILES
+    0.06  C:\Users\ahmed\Desktop\GP36_AI\.git
+    0.05  C:\Users\ahmed\Desktop\GP36_AI\docs
+    0.04  C:\Users\ahmed\Desktop\GP36_AI\MEETING_2026-12-03
+    0.03  C:\Users\ahmed\Desktop\GP36_AI\weights
+    0.03  C:\Users\ahmed\Desktop\GP36_AI\deliverables
+    0.02  C:\Users\ahmed\Desktop\GP36_AI\UPLOAD_DRIVE_2026-11-29
+    0.02  C:\Users\ahmed\Desktop\GP36_AI\MEETING_2026-12-08
+    0.01  C:\Users\ahmed\Desktop\GP36_AI\PRINT_2026-12-11
+    0.01  C:\Users\ahmed\Desktop\GP36_AI\manifests
+    0.01  C:\Users\ahmed\Desktop\GP36_AI\PRINT_2026-12-11_v5_4
+    0.01  C:\Users\ahmed\Desktop\GP36_AI\audit
+    0.01  C:\Users\ahmed\Desktop\GP36_AI\archive
+    0.01  C:\Users\ahmed\Desktop\GP36_AI\UPLOAD_DRIVE_2026-11-22
+    0.01  C:\Users\ahmed\Desktop\GP36_AI\external_tests
+       0  C:\Users\ahmed\Desktop\GP36_AI\.claude
+       0  C:\Users\ahmed\Desktop\GP36_AI\tools
+       0  C:\Users\ahmed\Desktop\GP36_AI\STUDY_2026-11-22
+       0  C:\Users\ahmed\Desktop\GP36_AI\tests
+
+=== C:\Users\ahmed\Downloads (GB, largest first) ===
+   15.65  C:\Users\ahmed\Downloads\SolidWorks_2025_SP1.2_Full_Premium
+   11.75  C:\Users\ahmed\Downloads\OneDrive_1_12-5-2026
+    4.06  C:\Users\ahmed\Downloads\Telegram Desktop
+    1.55  C:\Users\ahmed\Downloads\Compressed
+    0.96  C:\Users\ahmed\Downloads\NVIDIA
+    0.58  C:\Users\ahmed\Downloads\_temp_matlab_R2025b_Windows
+    0.53  C:\Users\ahmed\Downloads\_temp_matlab_R2024b_Windows
+    0.45  C:\Users\ahmed\Downloads\Programs
+    0.02  C:\Users\ahmed\Downloads\all_cybersecurity_skills_dot_skill
+    0.01  C:\Users\ahmed\Downloads\GP36_Datasets
+    0.01  C:\Users\ahmed\Downloads\win-x64
+       0  C:\Users\ahmed\Downloads\esp32cam_capture
+       0  C:\Users\ahmed\Downloads\WhatsApp Unknown 2026-12-03 at 2.05.02 PM
+       0  C:\Users\ahmed\Downloads\_old_partial_download
+       0  C:\Users\ahmed\Downloads\وحدات الصالحية الجديدة - 19 وحدة
+       0  C:\Users\ahmed\Downloads\CH340_driver
+       0  C:\Users\ahmed\Downloads\Documents
+       0  C:\Users\ahmed\Downloads\files
+       0  C:\Users\ahmed\Downloads\November_2026_Dates_Fixed
+       0  C:\Users\ahmed\Downloads\Music
+       0  C:\Users\ahmed\Downloads\espcam
+       0  C:\Users\ahmed\Downloads\ESP32_Robot
+       0  C:\Users\ahmed\Downloads\SOLIDWORKS Downloads
+       0  C:\Users\ahmed\Downloads\sketch
+
+=== C:\Users\ahmed\Documents (GB, largest first) ===
+    1.92  C:\Users\ahmed\Documents\Composite_Project_202301376
+    0.35  C:\Users\ahmed\Documents\ArduinoData
+    0.08  C:\Users\ahmed\Documents\Zoom
+    0.01  C:\Users\ahmed\Documents\ChatGPT
+       0  C:\Users\ahmed\Documents\Need for Speed Heat
+       0  C:\Users\ahmed\Documents\PLCSIM
+       0  C:\Users\ahmed\Documents\My Web Sites
+       0  C:\Users\ahmed\Documents\Siemens
+       0  C:\Users\ahmed\Documents\!!! SECURITY BACKUP - DO NOT DELETE !!!
+       0  C:\Users\ahmed\Documents\Visual Studio 18
+       0  C:\Users\ahmed\Documents\SOLIDWORKSComposer
+       0  C:\Users\ahmed\Documents\MATLAB
+       0  C:\Users\ahmed\Documents\Codex
+       0  C:\Users\ahmed\Documents\Automation
+       0  C:\Users\ahmed\Documents\Arduino
+       0  C:\Users\ahmed\Documents\Custom Office Templates
+       0  C:\Users\ahmed\Documents\kimi
+       0  C:\Users\ahmed\Documents\IISExpress
+       0  C:\Users\ahmed\Documents\Factory IO
+
+=== Files bigger than 1 GB on C: ===
+   25.40  C:\Users\ahmed\Downloads\ANSYSACADEMICSTUDENT_2027R1_WINX64.zip  2026-12-09
+   15.61  C:\pagefile.sys  2026-12-11
+   15.60  C:\Users\ahmed\Downloads\SolidWorks_2025_SP1.2_Full_Premium\SolidWorks.2025.SP1.2.Premium.DVD.iso  2025-02-16
+   10.57  C:\Users\ahmed\Downloads\OneDrive_1_12-5-2026.zip  2026-12-05
+    8.14  C:\Users\ahmed\Downloads\OneDrive_1_12-5-2026\TIA_Portal_STEP7_Safety_WinCC_V21.iso  2026-12-06
+    6.71  C:\Users\ahmed\AppData\Roaming\Claude\vm_bundles\claudevm.bundle\rootfs.vhdx  2026-12-18
+    6.24  C:\hiberfil.sys  2026-12-17
+    5.93  C:\Users\ahmed\Desktop\repos\cyberbank.rar  2026-11-14
+    2.88  C:\Users\ahmed\.cache\huggingface\hub\models--Systran--faster-whisper-large-v3\snapshots\edaa852ec7e145841d8ffdb056a99866b5f0a478\model.bin  2026-12-11
+    2.82  C:\Users\ahmed\AppData\Local\Packages\AppleInc.iTunes_nzyj5cx40ttqa\LocalCache\Roaming\Apple Computer\iTunes\iPhone Software Updates\iPhone_4.7_12.5.8_16H88_Restore.ipsw  2026-05-02
+    2.68  C:\ProgramData\Apple Computer\iTunes\iPhone Temporary Files\038-87263-058.dmg  2007-01-09
+    2.47  C:\Users\ahmed\AppData\Roaming\Claude\vm_bundles\claudevm.bundle\sessiondata.vhdx  2026-12-18
+    2.38  C:\AnsysStudent2027R1_setup\pyansys\lpfm-inference\WINX64.7z  2026-11-23
+    2.20  C:\Users\ahmed\AppData\Local\Docker\wsl\disk\docker_data.vhdx  2026-08-11
+    2.17  C:\Program Files\ANSYS Inc\ANSYS Student\v271\commonfiles\CPython\3_13\winx64\Release\Ansys\LpfmInference\torch\lib\dnnl.lib  2026-10-30
+    1.76  C:\Users\ahmed\Desktop\Tia portal\InstData\Step7_All\Media\Data1.cab  2025-10-29
+    1.69  C:\AnsysStudent2027R1_setup\tp\libtorch\WINX64.7z  2026-11-23
+    1.62  C:\Users\ahmed\AppData\Roaming\Claude\vm_bundles\claudevm.bundle\rootfs.vhdx.zst  2026-12-17
+    1.59  C:\AnsysStudent2027R1_setup\fluidsone\WINX64.7z  2026-11-23
+    1.47  C:\Users\ahmed\Downloads\Compressed\Catia V5 R21.rar  2026-03-01
+    1.40  C:\AnsysStudent2027R1_setup\fluentc\WINX64.7z  2026-11-23
+    1.34  C:\Users\ahmed\Desktop\cyberbank\CYBER L77\release\win-unpacked\resources\app.asar  2026-08-25
+    1.34  C:\Users\ahmed\Desktop\GP36_AI\desktop_app\station_data\sessions\20261218-151230_soak_recording\video.mjpg  2026-12-18
+    1.34  C:\Program Files\ANSYS Inc\ANSYS Student\v271\ansys\custom\lib\winx64\ansyslib1.lib  2026-11-09
+    1.30  C:\Users\ahmed\Desktop\GP36_Dataset\_downloads\kaggle_speedregulator\speedregulator-road-hazards-and-speed-bumps.zip  2026-11-04
+    1.23  C:\AnsysStudent2027R1_setup\solver\WINX64.7z  2026-11-23
+    1.19  C:\Users\ahmed\Downloads\OneDrive_1_12-5-2026\S7-PLCSIM_V18_Downloadly.ir.iso  2022-11-27
+    1.16  C:\Users\ahmed\Downloads\Telegram Desktop\video (5).mp4  2026-08-04
+    1.16  C:\Program Files\ANSYS Inc\ANSYS Student\v252\ansys\custom\lib\winx64\ansyslib1.lib  2025-05-19
+    1.15  C:\Users\ahmed\Desktop\Tia portal\InstData\Step7_All\Media\Data2.cab  2025-10-29
+    1.10  C:\Program Files\ANSYS Inc\ANSYS Student\v271\tp\libtorch\2.11\winx64\lib\dnnl.lib  1970-01-01
+    1.07  C:\Users\ahmed\Downloads\OneDrive_1_12-5-2026\S7-PLCSIM_V18.rar  2026-12-06
+    1.03  C:\AnsysStudent2027R1_setup\corewb\WINX64.7z  2026-11-23
+    1.02  C:\Program Files\ANSYS Inc\ANSYS Student\v252\ansys\custom\lib\winx64\ansyslib2.lib  2025-05-19
+
+DONE 12/18/2026 17:09:58

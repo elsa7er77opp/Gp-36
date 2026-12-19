@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "bump-review",
+      "runtimeExecutable": "venv/Scripts/python.exe",
+      "runtimeArgs": ["-I", "-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "review/stage62/vilnius_bump_review"],
+      "port": 8765
+    },
+    {
+      "name": "valfix1-review",
+      "runtimeExecutable": "venv/Scripts/python.exe",
+      "runtimeArgs": ["-I", "-m", "http.server", "8766", "--bind", "127.0.0.1", "--directory", "review/stage65/valfix1/human_review"],
+      "port": 8766
+    }
+  ]
+}

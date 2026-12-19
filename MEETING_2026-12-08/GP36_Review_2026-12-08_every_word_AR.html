@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شرح كل كلمة في الريفيو</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm study notes for one student, read on a phone on the way to a meeting.
+   IDEA: a printed revision booklet - each section = one page of the review, with "say this" cards.
+   PICTURE: the real screenshots from the project, one per idea.
+   COLOUR and TYPE: white paper, deep blue ink, one orange accent for "say this"; IBM Plex Sans Arabic + Plex Sans for English.
+   LAYOUT: single column 760px, sticky section links on top, big readable text. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#11151c);--ink:light-dark(#1b2230,#e7ebf2);--soft:light-dark(#5b6576,#a4adbd);
+--line:light-dark(#e3e7ee,#2a313d);--card:light-dark(#f5f7fb,#19202b);--blue:light-dark(#1d4ed8,#7ea6ff);--say:light-dark(#fff4e8,#2b2116);--sayb:light-dark(#e8892b,#e8892b);--warn:light-dark(#fdecec,#2d1a1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 60px}
+header{padding:28px 0 10px}
+h1{font-size:30px;line-height:1.25;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--soft);font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+nav a{flex:none;text-decoration:none;color:var(--blue);font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:20px;white-space:nowrap}
+section{padding-top:22px;border-bottom:1px solid var(--line);padding-bottom:18px}
+h2{font-size:23px;line-height:1.3;margin:6px 0 8px}
+h3{font-size:18px;margin:16px 0 4px}
+p{margin:6px 0}
+.pg{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:6px;padding:0 8px;margin-inline-start:6px;vertical-align:middle}
+figure{margin:12px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{font-size:14px;color:var(--soft);margin-top:4px}
+.say{background:var(--say);border-inline-start:4px solid var(--sayb);border-radius:8px;padding:10px 14px;margin:12px 0}
+.say b{display:block;font-size:14px;color:var(--sayb)}
+.en{direction:ltr;text-align:left;font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:16px;line-height:1.6;display:block}
+.q{background:var(--card);border-radius:8px;padding:10px 14px;margin:10px 0}
+.q .en{font-weight:600}
+.warn{background:var(--warn);border-radius:8px;padding:10px 14px;margin:12px 0}
+.num{direction:ltr;unicode-bidi:isolate;font-weight:700;white-space:nowrap}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:var(--card)}
+.scroll{overflow-x:auto}
+ul{padding-inline-start:20px;margin:6px 0}
+li{margin:3px 0}
+.term{background:var(--card);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:16px}
+.term b{color:var(--blue)}
+</style>
+</head>
+<body><div class="wrap">
+<header><h1>شرح كل كلمة في الـ Week Review (16 صفحة)</h1>
+<div class="sub">افتح الـ PDF جنب الصفحة دي. كل جزء هنا مكتوب جنبه رقم الـ section والـ Fig اللي بيشرحها.</div>
+<div class="warn"><b>لو الدكتور سأل عن رقم:</b> قوله الرقم ده جه منين: من SolidWorks، أو من MATLAB، أو من حساب. وقوله هو <span class="en" style="display:inline">simulated</span> ولا <span class="en" style="display:inline">calculated</span>. ولو مش عارف حاجة قول: <span class="en" style="display:inline">I will check it and add it to the next report</span>.</div></header>
+<nav><a href="#p1">ص 1</a><a href="#p2">FEA</a><a href="#p3">Mesh</a><a href="#p4">Frequency</a><a href="#p5">Simulink</a><a href="#p6">الكود</a><a href="#p7">Controllers</a><a href="#p8">الباقي</a><a href="#q">أسئلة</a></nav>
+
+<section id="p1"><h2>ص 1: البداية</h2>
+<ul>
+<li><b>How to read this review:</b> الصور كلها حقيقية من البرامج، والأرقام الحمرا على الصور متشرحة في الجدول اللي تحتها.</li>
+<li><b>Status words:</b>
+<ul>
+<li><b>implemented:</b> الكود أو الموديل موجود.</li>
+<li><b>simulated:</b> نتيجة من موديل على الكمبيوتر.</li>
+<li><b>calculated:</b> حساب باليد أو بسكريبت.</li>
+<li><b>tested:</b> اتقاس على هاردوير حقيقي، ودي لسه مفيش منها.</li>
+</ul></li>
+<li><b>جدول المهام:</b> الـ 6 حاجات اللي الدكتور كتبهم في الـ logbook، وقصاد كل واحدة الـ section اللي فيها إجابتها.</li>
+</ul></section>
+
+<section id="p2"><h2>Section 2: الـ FEA في SolidWorks (Fig. 1-3)</h2>
+<p><b>FEA (Finite Element Analysis):</b> البرنامج بيقسّم القطعة لآلاف الحتت الصغيرة (elements)، ويحسب كل حتة اتشدّت أو اتضغطت قد إيه.</p>
+<p><b>linear static:</b> الحمل ثابت مش بيتغير مع الوقت، والخامة بتتصرف زي الياي: كل ما تشد أكتر تتمط أكتر بنفس النسبة.</p>
+<h3>جدول المدخلات</h3>
+<ul>
+<li><b>E 2150 MPa:</b> الـ Young's modulus، يعني جساءة الخامة: صعب تتمط قد إيه.</li>
+<li><b>strength 32.4 MPa:</b> أقصى stress الـ PLA يستحمله في أضعف اتجاه، وهو بين طبقات الطباعة. استخدمناه للقطعة كلها عشان نبقى في الأمان.</li>
+<li><b>density 1240:</b> الكثافة، ومنها البرنامج بيحسب الوزن.</li>
+<li><b>Poisson 0.36:</b> لما تشد القطعة بتتخن ولا بترفع قد إيه. الرقم ده assumed.</li>
+<li><b>3 g, 5 g, 1 g:</b> g هي عجلة الجاذبية 9.81. يعني 3 g معناها كل حاجة بتضغط بـ 3 أضعاف وزنها، زي ما بيحصل في المطب. والأرقام دي assumed، لحد ما نقيسها بالـ IMU على العربية.</li>
+<li><b>FOS:</b> المقاومة على أعلى stress. لو FOS = 20، يبقى القطعة تستحمل حوالي 20 ضعف الحمل.</li>
+</ul>
+<h3>Fig. 1: الـ boundary conditions للبرج</h3>
+<ul>
+<li><b>1 BC_VIEW:</b> نسخة من الـ study فيها نفس التثبيت والأحمال، معمولة عشان الصورة بس، ومتحلتش.</li>
+<li><b>2 و3 Fixed-1 والأسهم الخضرا:</b> قاعدة البرج متثبتة مش بتتحرك. ده بيمثّل المسامير اللي بتربطه في الـ plate. المسامير نفسها مش موجودة في الموديل، فالموديل أجسأ شوية من الحقيقة.</li>
+<li><b>4 و5 Gravity-1 والرمز الأحمر:</b> وزن البرج نفسه مضروب في العجلة. في LC2 ده 1 g لقدام و1 g لتحت.</li>
+<li><b>6 و7 Force-1 وForce-2 والأسهم البنفسجي:</b> وزن الكاميرا (22.2 g) والـ TF-Luna (20.3 g) مضروب في العجلة، ومتقسم على الخرمين بتوعهم. ده معنى <span class="en" style="display:inline">per item</span>.</li>
+<li><b>8 و9 RemoteLoads والخطوط البنفسجي:</b> غطا البرج (16.1 g). حطيناه كقوة عند مركز ثقله، والقوة دي بتتوزع على السطح اللي فوق وعلى خرمين المسامير.</li>
+<li><b>10 المحاور:</b> Z لفوق، وX لقدام ناحية الكاميرا. والإطار البرتقاني هو الـ Front Plane، ودي المرجع اللي بنحدد منه اتجاه الأحمال.</li>
+</ul>
+<h3>Fig. 2: الـ stress</h3>
+<ul>
+<li><b>1 Static nodal stress:</b> قيمة الـ stress محسوبة عند الـ nodes.</li>
+<li><b>Deformation scale 221.6:</b> الشكل مرسوم أكبر من الحقيقة 222 مرة، عشان الانحناء يبان.</li>
+<li><b>2 von Mises:</b> رقم واحد بيجمع كل أنواع الـ stress في النقطة، وبنقارنه بمقاومة الخامة. الأحمر أعلى قيمة (0.792 MPa)، والأزرق تقريبًا صفر.</li>
+<li><b>N/m^2:</b> هي نفسها Pa. يعني 7.919e5 N/m² = 0.792 MPa.</li>
+<li><b>3 Yield strength 3.240e7:</b> دي الـ 32.4 MPa اللي دخلناها. أعلى stress أقل منها بـ 41 مرة.</li>
+<li><b>4 النقطة عند القاعدة:</b> الزاوية الحادة اللي بين الـ gusset (الضلع المايل اللي بيقوّي) والقاعدة.</li>
+</ul>
+<h3>Fig. 3: الـ displacement</h3>
+<p><b>URES</b> هي الإزاحة الكلية. أعلاها 0.075 mm فوق البرج، وده أقل من سُمك شعرة.</p>
+</section>
+
+<section id="p3"><h2>Section 3: الـ Mesh (Fig. 4-6)</h2>
+<ul>
+<li><b>mesh:</b> شبكة الحتت الصغيرة. <b>element</b> هو الحتة الصغيرة، و<b>node</b> هي النقطة اللي في ركنها.</li>
+<li><b>max element size:</b> أكبر حجم للحتة. كل ما يصغر، النتيجة تبقى أدق والحساب ياخد وقت أكتر.</li>
+<li><b>converged:</b> لما نصغّر الحتت والنتيجة متتغيرش تاني، يبقى الرقم صح.</li>
+<li><b>الـ plate:</b> الرقم اتغير 3.3% بس، يعني converged.</li>
+<li><b>البرج:</b> الإزاحة ثابتة، بس الـ stress بيطلع من 0.584 لـ 0.792.</li>
+<li><b>stress singularity:</b> عند زاوية حادة بالظبط (من غير تدويرة)، الـ stress في الموديل الخطي بيكبر كل ما الـ mesh يصغر، ومش بيقف أبدًا. القطعة الحقيقية فيها تدويرة صغيرة، فالرقم الحقيقي قريب من الحساب اليدوي (0.478 MPa).</li>
+<li><b>fillet:</b> تدويرة في الزاوية. هنضيفها في الـ CAD بنص قطر 1-2 mm ونعيد التحليل.</li>
+<li><b>Hand calculation (beam theory):</b> حسبنا البرج كأنه كمرة (beam) طالعة من القاعدة: الـ moment على الـ section عند الوصلة.</li>
+</ul>
+<p><b>Fig. 5 (الـ plate):</b></p>
+<ul>
+<li>الأسهم الخضرا تحت الـ rails: الـ rails قاعدة في الـ guides ولازقة في الـ stop اللي قدام.</li>
+<li>Gravity -49.05: يعني 5 g لتحت.</li>
+<li>الـ remote load: باقي الـ pod (503 g) عند مركز ثقله: 0.503 × 5 × 9.81 = 24.7 N.</li>
+</ul>
+<p><b>Fig. 6:</b> أعلى stress (1.52 MPa) عند الـ slots اللي ورا نهاية الـ rails، لأن الـ plate طالعة 45 mm لورا من غير سند، فبتتني.</p>
+</section>
+
+<section id="p4"><h2>Section 4: الـ Frequency (Fig. 7)</h2>
+<ul>
+<li><b>natural frequency:</b> التردد اللي القطعة بتتهز عنده لوحدها، زي الوتر لما تشدّه.</li>
+<li><b>mode shape:</b> شكل الاهتزاز.</li>
+<li><b>resonance:</b> لو العربية بتهز على تردد قريب من ده، الاهتزاز بيكبر جامد.</li>
+<li><b>1 Mode Shape 1 = 104.99 Hz:</b> أول تردد للبرج.</li>
+<li><b>2 AMPRES:</b> مقياس نسبي بيورّي الشكل بس، مش إزاحة حقيقية بالـ mm.</li>
+<li><b>4 الأحمر فوق:</b> قمة البرج بتتهز أكتر حاجة، زي المسطرة لما تمسكها من طرف.</li>
+<li><b>5 الأزرق تحت:</b> القاعدة الثابتة.</li>
+<li><b>الـ 5 modes:</b> 105 و159 و256 و448 و541 Hz.</li>
+<li><b>Limitation:</b> ده على البرج لوحده من غير الكاميرا والغطا (58.6 g)، فالتردد الحقيقي أقل.</li>
+</ul></section>
+
+<section id="p5"><h2>Section 5: Simulink (Fig. 8-12)</h2>
+<p><b>Simulink:</b> برنامج بترسم فيه النظام بلوكات، وكل بلوك بيعمل عملية واحدة، والخطوط بتنقل الإشارات بينهم.</p>
+<h3>Fig. 8: موديل العربية (gp36_plant)</h3>
+<ul>
+<li><b>Step (duty, mode):</b> إشارة بتنط من قيمة لقيمة في لحظة معينة. الـ duty بيبدأ يشغّل الموتور، والـ mode عند 1.5 ثانية بيعمل STOP.</li>
+<li><b>duty:</b> نسبة الـ PWM من 0 لـ 1، يعني قد إيه من جهد البطارية واصل للموتور.</li>
+<li><b>mode:</b> 0 يعني بيمشي، 1 coast (الموتور متساب لوحده)، 2 short brake (أطراف الموتور متوصلة ببعض، فبيفرمل).</li>
+<li><b>Constant (Vbat, grade):</b> قيمة ثابتة. Vbat جهد البطارية 7.4 V، وgrade الميل (0 يعني أرض مستوية).</li>
+<li><b>plant (MATLAB Function):</b> بلوك جواه كود MATLAB. بيحسب معادلات العربية، وبيطلّع <b>dx</b> يعني الـ state بيتغير بسرعة قد إيه.</li>
+<li><b>x (Integrator 1/s):</b> بيجمع التغيير على الوقت فيطلّع القيمة نفسها. مثلًا من السرعة بيطلّع المسافة. x = [التيار، السرعة، المسافة]. وx راجع تاني للـ plant عشان كده فيه loop، وده الطبيعي في حل المعادلات التفاضلية.</li>
+<li><b>To Workspace (log_x, log_cnt):</b> بيحفظ الإشارة في MATLAB عشان نرسمها.</li>
+<li><b>Demux (dmx):</b> بيفصل x لـ 3 إشارات لوحدها.</li>
+<li><b>Terminator (t1, t2):</b> بيقفل إشارة مش مستخدمة، عشان Simulink ميطلعش warning.</li>
+<li><b>encoder (Fcn):</b> بيحوّل المسافة لعدد pulses: المسافة على (محيط العجلة ÷ 20 slot).</li>
+<li><b>solver ode4 fixed step:</b> طريقة الحل العددي، بتحسب كل 0.1 ms.</li>
+</ul>
+<h3>Fig. 9: الفرملة</h3>
+<p>فوق السرعة وتحت المسافة. عند الـ STOP، الـ short brake (الأحمر، الـ firmware الجديد) بيقف في حوالي 0.1 s و2 cm. الـ coast (الأزرق، القديم) بياخد حوالي 0.2 s و4 cm.</p>
+<h3>Fig. 10: السلسلة كاملة (gp36_supervisor)</h3>
+<ul>
+<li><b>range (Fcn):</b> المسافة للعائق = المسافة الأولانية ناقص اللي العربية مشيته.</li>
+<li><b>fsm (Stateflow):</b> بيقرر SAFE أو WARNING أو STOP.</li>
+<li><b>latency (Transport Delay):</b> بيأخّر القرار بوقت ثابت (0.3 أو 0.8 s)، وده بيمثّل وقت الكاميرا والـ Wi-Fi واللاب.</li>
+<li><b>hub (MATLAB Function):</b> بيقلّد الـ ESP32. بيختار السرعة المطلوبة، وبيحوّلها لـ PWM من معادلة الموتور (<b>feed-forward</b>، يعني من غير feedback)، وفي الـ STOP بيعمل short brake.</li>
+</ul>
+<div class="warn">الـ hub في Simulink <b>مش فيه PI</b>. الـ PI متجرب لوحده في Fig. 13، وهو اللي في الـ firmware.</div>
+<h3>Fig. 11 و11b: الـ Stateflow</h3>
+<ul>
+<li><b>state:</b> حالة، والمربع هو الحالة.</li>
+<li><b>entry: st = 1:</b> أول ما ندخل الحالة دي، الخرج يبقى 1.</li>
+<li><b>transition:</b> السهم بين حالتين، والشرط اللي بين القوسين لازم يتحقق عشان ننتقل.</li>
+<li>SAFE → WARNING لو المسافة أقل من 2 m، ← SAFE تاني لو بقت 2 أو أكتر، → STOP لو أقل من 0.5. ومن SAFE لـ STOP على طول لو المسافة نزلت فجأة.</li>
+<li>الـ STOP مفيش منه خروج، يعني العربية بتفضل واقفة.</li>
+<li><b>0.05 s:</b> الـ chart بيتحدّث 20 مرة في الثانية.</li>
+</ul>
+<h3>Fig. 12: تجربة العائق</h3>
+<ul>
+<li><b>فوق:</b> السرعة: 0.45، وبعدها 0.25، وبعدها 0.</li>
+<li><b>في النص:</b> المسافة للعائق، والخطوط المتقطعة هي 2.0 و0.5.</li>
+<li><b>تحت:</b> الحالة.</li>
+</ul>
+<p>العربية وقفت قبل العائق بحوالي 0.4 m.</p>
+</section>
+
+<section id="p6"><h2>5.1: الكود اللي جوه البلوكات</h2>
+<ul>
+<li><b>plant:</b> سطر واحد بينادي على <span class="en" style="display:inline">gp36_deriv.m</span>. نفس المعادلات بتتستخدم في Simulink وفي الحساب اليدوي وفي الـ sweep.</li>
+<li><b>gp36_deriv:</b>
+<ul>
+<li><b>Vm = duty × (Vterm − Vdrop):</b> الجهد اللي واصل للموتور = الـ duty × (جهد البطارية − الـ drop اللي في الـ L298N).</li>
+<li><b>di = (Vm − R·i − k·w)/L:</b> معادلة الموتور الكهربية. <b>k·w</b> هو الـ back-EMF، يعني الجهد اللي الموتور بيولّده وهو بيلف. R المقاومة وL الملف.</li>
+<li><b>Fm = n·k·i/rw:</b> القوة اللي الموتورات بتديها عند العجل (n موتورات، rw نص قطر العجلة).</li>
+<li><b>Fdrv:</b> احتكاك الجيربوكس. <b>Frr:</b> مقاومة الدحرجة. <b>Flim = μmg:</b> أقصى grip للكاوتش. <b>Fg:</b> قوة الميل.</li>
+<li><b>dv = (Ftrac − Fg − Frr)/m:</b> نيوتن التاني: التسارع = محصلة القوة ÷ الكتلة.</li>
+</ul></li>
+<li><b>hub:</b> بيحسب القوة اللازمة عشان يغلب الاحتكاك، ومنها التيار، ومنه الجهد، ومنه الـ duty.</li>
+<li><b>pi_step:</b>
+<ul>
+<li><b>e = r − y:</b> الخطأ = المطلوب − الفعلي.</li>
+<li><b>Ic = I + Ki·Ts·e:</b> بيجمع الخطأ على الوقت، ودي الـ I.</li>
+<li><b>u = Kp·e + Ic:</b> الخرج.</li>
+<li><b>anti-windup:</b> لو الـ PWM وصل لأقصاه، نوقف الجمع، عشان الـ I ميكبرش ويعمل overshoot بعدين.</li>
+</ul></li>
+</ul></section>
+
+<section id="p7"><h2>5.2: الـ Controllers (Fig. 13-14)</h2>
+<ul>
+<li><b>timer 20 ms:</b> الـ ESP32 بيحسب الـ PI 50 مرة في الثانية.</li>
+<li><b>interrupt:</b> المعالج بيسيب اللي بيعمله فورًا عشان يعد pulse الـ encoder.</li>
+<li><b>watchdog:</b> لو مفيش أوامر وصلت 300 ms، العربية بتقف.</li>
+</ul>
+<h3>Fig. 13 (MATLAB، الموديل الكامل)</h3>
+<ul>
+<li><b>pi ideal:</b> لو الحساس مثالي.</li>
+<li><b>pi period:</b> السرعة من الوقت بين كل slot والتاني، ودي اللي هنستخدمها.</li>
+<li><b>pi count:</b> بنعد الـ slots كل 20 ms، وده خشن ومرعوش.</li>
+<li><b>slope5:</b> طلعة 5% عند ثانية 2.</li>
+<li><b>vbat:</b> البطارية بتقل.</li>
+<li><b>open:</b> من غير controller، فالسرعة بتقع ومش بترجع. أما مع الـ PI السرعة بترجع 0.30.</li>
+<li><b>Kp وKi:</b> مكسب الـ P ومكسب الـ I.</li>
+<li><b>GM 13.4 dB وPM 62 deg:</b> هوامش الاستقرار، gain margin وphase margin. كل ما يكبروا يبقى النظام أبعد عن إنه يتهز.</li>
+</ul>
+<h3>Fig. 14 (model مبسّط في Python)</h3>
+<ul>
+<li><b>on/off:</b> يا كله يا مفيش، فبيرعش.</li>
+<li><b>P:</b> القوة على قد الخطأ، فبيفضل فيه <b>steady-state error</b> (خطأ دايم): وقف عند 0.176 بدل 0.30.</li>
+<li><b>PI:</b> الـ I بيجمع الخطأ لحد ما يشيله، فبيوصل 0.300 بالظبط. <b>اخترناه.</b></li>
+<li><b>PID:</b> الـ D بيشوف سرعة تغيّر الخطأ، والـ encoder فيه 20 slot بس فالسرعة فيها noise، والـ D بيكبّر الـ noise دي.</li>
+</ul>
+<p><b>جدول الـ boards:</b> الـ ESP32 dual-core 240 MHz وفيه Wi-Fi، فكل حاجة على chip واحدة. الـ Arduino وSTM32 من غير Wi-Fi. والـ Pico W بديل ممكن.</p>
+</section>
+
+<section id="p8"><h2>Sections 6-10: الباقي</h2>
+<ul>
+<li><b>6: جدول صفحة 2:</b> 672.6 g = 457.5 g مطبوع + 215.1 g مشتري. اتحسب من حجم الـ CAD × كثافة الـ PLA على 100% infill، وده أسوأ حالة. على العربية: 0.8 kg للصغيرة، و1.3-1.5 kg لعربية الـ tubes.</li>
+<li><b>infill:</b> نسبة ملو القطعة جوه وهي بتتطبع.</li>
+<li><b>7: الـ seed</b> بيبدأ العشوائية في التدريب: ترتيب الصور، والـ augmentation (قلب الصورة، القص، الألوان)، والأوزان الأولانية. غيّرنا الـ seed بس والنتيجة اتحركت 2-3 نقط، فأي فرق أقل من كده مش حقيقي.</li>
+<li><b>mAP50:</b> دقة الـ detection لما الـ box المتوقع يغطي الحقيقي بـ 50% على الأقل.</li>
+<li><b>8: الـ test rig:</b> بنشتري كل حاجة ما عدا الـ LiDAR، وسلكه جاهز على header. والتجميع: الكهربا الأول وتتقاس، بعدها الـ ESP32، بعدها الحساسات واحد واحد.</li>
+<li><b>header:</b> صف pins تركّب فيه السلك.</li>
+<li><b>9: الـ subsystems:</b> 8 أجزاء، وكل واحد مكتوب جنبه هو فيه إيه وحالته.</li>
+<li><b>10: القاموس</b> بالإنجليزي، ودي نفس الكلمات اللي في الصفحة دي.</li>
+</ul></section>
+
+<section id="q"><h2>أسئلة متوقعة</h2>
+<div class="q"><span class="en">Why does the tower stress keep increasing with the mesh?</span>Singularity عند زاوية حادة. الإزاحة ثابتة، فالمرجع هو الحساب اليدوي 0.478 MPa، والحل fillet.</div>
+<div class="q"><span class="en">Why 3 g and 5 g?</span>Assumed design factors. هنقيسها بالـ IMU على العربية ونعيد التحليل.</div>
+<div class="q"><span class="en">Why is the material strength 32.4 MPa?</span>أضعف اتجاه في طباعة الـ PLA، وهو بين الطبقات. حطيناه على القطعة كلها عشان نبقى في الأمان.</div>
+<div class="q"><span class="en">What is a remote load?</span>قوة عند نقطة في الفراغ، زي مركز ثقل الغطا، وبتتوزع على الأسطح اللي شايلاها.</div>
+<div class="q"><span class="en">Why integrator feedback in Simulink?</span>الـ plant بيحسب معدل التغيير، والـ integrator بيحوّله لقيمة، والقيمة لازم ترجع للـ plant عشان يحسب الخطوة الجاية.</div>
+<div class="q"><span class="en">Where is the PI in the full model?</span>الـ full chain فيها feed-forward. الـ PI اتصمم واتجرب لوحده على نفس الـ plant (Fig. 13)، وهو اللي في الـ firmware.</div>
+<div class="q"><span class="en">Why not PID?</span>الـ D بيكبّر الـ noise بتاعة الـ encoder اللي فيه 20 slot، ومن غير أي تحسين.</div>
+<div class="q"><span class="en">What does 105 Hz mean for the car?</span>ده أول تردد للبرج لوحده، ومع الأوزان هيقل. هنقارنه باهتزاز العربية اللي الـ IMU هيقيسه.</div>
+<div class="q"><span class="en">Difference between seed 0 and 1?</span>نفس التدريب بعشوائية مختلفة. الفرق بينهم 2-3 نقط، فأي مقارنة لازم تبقى على seed-ين.</div>
+</section></div></body></html>

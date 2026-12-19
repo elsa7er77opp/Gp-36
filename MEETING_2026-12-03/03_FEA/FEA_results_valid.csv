@@ -1,0 +1,9 @@
+part,case,status,vonMises_max_MPa,FOS_vs_32.4MPa,URES_max_mm,mesh,source
+tower+cap,LC1 bump 3g down,simulated,0.253,128.2,0.033,default 29159 nodes,results_summary.csv after --- step13
+tower+cap,LC2 braking 1g fwd+1g down (governing),simulated,0.584,55.5,0.075,default 29159 nodes,results_summary.csv after --- step13
+tower+cap,LC3 severe 5g down,simulated,0.421,76.9,0.055,default 29159 nodes,results_summary.csv after --- step13
+tower+cap,LC2 braking (mesh check),simulated,0.603,53.7,0.079,4 mm 46413 nodes,mesh_convergence.csv
+tower without cap (v1),LC2 braking,simulated,0.497,65.2,0.064,default 29159 nodes,results_summary.csv step7 rows
+adapter plate,LC1 bump 3g down,simulated,0.914,35.5,0.067,default 34185 nodes,plate_results.csv after --- step10 v2
+adapter plate,LC2 braking (model-dependent),simulated,0.079,408.1,0.003,default 34185 nodes,plate_results.csv after --- step10 v2
+adapter plate,LC3 severe 5g down (governing),simulated,1.523,21.3,0.112,default 34185 nodes,plate_results.csv after --- step10 v2

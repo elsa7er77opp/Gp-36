@@ -1,0 +1,14 @@
+# PROMPT — Claude Code: CAD v5.2 = fixes D1-D6 from the design review
+Read review/plan_W10/CAD_V5_1_DESIGN_REVIEW_2026-11-28.md first, then hardware/cad_v5_1/{pod_v5_1.py,POD_V5_1_NOTES.md,out/v5_1_report.json}, hardware/cad_v5/ICD_POD_TO_VEHICLE_v2.md. Skills: ahmed-core-rules, usage-saver, systematic-debugging, verification-before-completion.
+Owner approval (Ahmed, chat 2026-11-28 19:27: "review the design and fix it"): implement D1-D6 as a NEW version in hardware/cad_v5_2/ (import v5.1/v5/v4 code, never edit those folders). No printing, no hardware, no deletes.
+
+Tasks
+1. D1 universal tube bridge: bridge plate (printed PETG, max size inside the assumed 220x220 bed; state the max tube spacing it covers) with the Type A guide pair bolted on top at the pod rail spacing (y = +-30); underneath, two (or four) tube saddles derived from B1 (90 deg V, rubber pad, 2 x M6 U-bolts) that slide in long slots (spacing adjustable continuously); saddle bolt pattern allows 0 and 90 deg mounting (tubes along or across X). Also give the aluminium flat-bar variant (2 x 30x5 mm bars, length per car, hole pattern drawing) for spacing beyond the printed bridge. Check with dummy tubes: D20 and D35, spacing min, mid, max, both orientations: no interference, saddles seated, pod slides in.
+2. D2: every bolt/insert/counterbore wall >= 3.0 mm in all vehicle-side parts (report the min wall table again). Drop B2 sleeve clamp if it cannot meet 3 mm inside the space; say so.
+3. D3: slide-out battery tray (2S 18650 holder) through a door in the rear power panel; tray retained by guides + the door (1 x M3); vent slots; finger access >= 15 mm kept for switch/jack; no change to sensor parts.
+4. D4: perfboard support: printed posts with cross-brace or lower standoffs as the new stack allows; no new interference.
+5. D5: lighten vehicle-side parts (pockets/ribs) keeping D2 walls; report mass separately: pod (R11) vs vehicle adapter (bridge + guides + saddles); CoM of the pod.
+6. D6: renders with labels drawn on the images (part names, arrows), plus an exploded mounting view for (a) flat deck with Type A guides and (b) steel tubes with bridge + saddles, and a side view with main dimensions (tower 175, plate 200x120, rail spacing 60, overall height).
+7. Re-run all v5.1 checks (valid solids, interference tol 0.001 cm3, bed fit, sensor FOV, access) and export STEP/STL; v5_2_report.json; POD_V5_2_NOTES.md (what changed vs v5.1 and why, table of D1-D6 with status); ICD v3 (I3b: tubes 20-35 mm at any spacing via bridge, orientation along/across).
+8. Copy the labelled renders + exploded views into UPLOAD_DRIVE_2026-11-29/2_CAD_pod_v5_2/ (new subfolder) for the meeting.
+Deliver review/stage62/MORNING_CAD_V5_2.md; append PROJECT_LOG / PROJECT_STATE. Final reply to Ahmed in short Egyptian Arabic. Label everything preliminary/software-verified; envelopes assumed.
