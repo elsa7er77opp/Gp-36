@@ -1,0 +1,16 @@
+# 2026-12-18 hub IMU restart fix. BEFORE the fix (tests/test_hub_imu_restart.py on the old hub_src.py):
+        assert n1 == 10                              # every 4th of 40
+>       assert len(h) == n1 + 20, len(h)             # the 80 new samples arrive (1 in 4 kept for the screen)
+E       AssertionError: 10
+E       assert 10 == (10 + 20)
+tests\test_hub_imu_restart.py:43: AssertionError
+>       assert snap["L"]["missing"] is False and snap["L"]["last"] == 1.0
+E       KeyError: 'last'
+tests\test_hub_imu_restart.py:72: KeyError
+2 failed, 1 passed in 0.24s
+
+# AFTER the fix, pytest tests (desktop_app/.venv):
+........................................................                 [100%]
+56 passed in 73.63s (0:01:13)
+
+# LIVE real hub 172.20.10.4 (STOP heartbeat only), 8 s, after the fix: HubLink 1400 IMU samples, HubSource took 1400; imu.L.ax 350 points on the bus (1 in 4)

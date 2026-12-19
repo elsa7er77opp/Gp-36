@@ -1,0 +1,234 @@
+{
+  "pages": {
+    "live": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "worker",
+          "connecting"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "sensors": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "worker",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "camera": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "worker",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "tests": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "worker",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "sessions": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "worker",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "evidence": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "worker",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "system": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "worker",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    }
+  },
+  "started": "2026-12-18 16:18:44",
+  "errors": [],
+  "start_ms": 2073.2576999580488,
+  "start_ms_process": 3312.835693359375,
+  "worker": {
+    "state": "ready",
+    "detail": "cpu",
+    "hello": {
+      "pid": 33008,
+      "python": "3.12.10",
+      "torch": "2.11.0+cu128",
+      "cuda": false,
+      "device": "cpu",
+      "config": "C:\\Users\\ahmed\\Desktop\\GP36_AI\\perception\\config_card_candidate_laptop.yaml",
+      "load_ms": 6303.7,
+      "warm_hazard_ms": 5194.3,
+      "warm_coco_ms": 191.2,
+      "weights": {
+        "hazard": [
+          "runs/detect/card_C_11n_tgt_s0/weights/best.pt",
+          "1b4e4082b543bf85"
+        ],
+        "coco": [
+          "yolo11n.pt",
+          "0ebbc80d4a7680d1"
+        ]
+      },
+      "fsm": {
+        "corridor_x": [
+          0.25,
+          0.75
+        ],
+        "obstacle_labels": [
+          "coco:person",
+          "coco:bicycle",
+          "coco:car",
+          "coco:motorcycle",
+          "coco:bus",
+          "coco:truck",
+          "coco:dog"
+        ],
+        "obstacle_min_conf": 0.4,
+        "obstacle_warn_bottom": 0.55,
+        "obstacle_stop_bottom": 0.85,
+        "obstacle_stop_height": 0.45,
+        "hazard_labels": [
+          "hazard:pothole",
+          "hazard:speed_bump"
+        ],
+        "hazard_min_conf": 0.35,
+        "hazard_warn_bottom": 0.5,
+        "range_warn_m": 2.0,
+        "range_stop_m": 0.5,
+        "escalate_frames": 2,
+        "release_frames": 10,
+        "stale_timeout_s": 1.0
+      }
+    },
+    "restarts": 0,
+    "results": 323
+  },
+  "perf": {
+    "a2_p50_ms": 183.66,
+    "a2_p95_ms": 217.04,
+    "a3_fps": 6.7,
+    "n": 67,
+    "window_s": 10.0
+  },
+  "all_pages_ok": true
+}

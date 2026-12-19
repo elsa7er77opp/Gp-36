@@ -1,0 +1,22 @@
+{
+  "saved": [
+    "screens\\dev\\live_d7.png",
+    "screens\\dev\\sensors_d7.png",
+    "screens\\dev\\camera_d7.png",
+    "screens\\dev\\tests_d7.png",
+    "screens\\dev\\sessions_d7.png",
+    "screens\\dev\\evidence_d7.png",
+    "screens\\dev\\system_d7.png",
+    "screens\\dev\\live_resumed_d7.png",
+    "screens\\dev\\live_resumed_later_d7.png",
+    "screens\\dev\\live_worker_killed_d7.png",
+    "screens\\dev\\system_worker_fault_d7.png",
+    "screens\\dev\\resume_dialog_d7.png",
+    "screens\\dev\\command_palette_d7.png",
+    "screens\\dev\\presentation_d7.png",
+    "screens\\dev\\tests_running_d7.png",
+    "screens\\dev\\sessions_replay_d7.png",
+    "screens\\dev\\system_selftest_done_d7.png"
+  ],
+  "errors": []
+}

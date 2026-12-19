@@ -1,0 +1,6 @@
+start_ms main 719 since process 999
+start_ms main 588 since process 852
+start_ms main 563 since process 834
+(above: exe, --no-worker, 3 runs after the first --demo run; first --demo run right after the build: window 2073 ms after main, 3313 ms after process start, evidence/phase7_exe_smoke.json)
+exe --demo with worker: start_ms main 590 since process 831
+exe --demo with worker: start_ms main 619 since process 877

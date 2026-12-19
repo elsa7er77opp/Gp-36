@@ -1,0 +1,102 @@
+"""--demo sources, all marked SIMULATED: HubSim (existing hardware/laptop/hub_sim.py) on localhost UDP, a fake serial
+feed in the exact test03_all_sensors text format, and the fake MJPEG camera process."""
+from __future__ import annotations
+
+import math
+import random
+import subprocess
+import sys
+import threading
+import time
+from pathlib import Path
+
+
+class FakeTest03Port:
+    """Object with readline() that produces test03 lines about every 0.2 s (like the sketch's two 60 ms pings +
+    I2C reads). Values: left/right distance waves, encoders counting, IMU 0x68 present, 0x69 sometimes missing,
+    one bad line now and then (to exercise the parsers)."""
+
+    def __init__(self, period_s: float = 0.2, seed: int = 36, fail_after_s: float | None = None):
+        self.period = period_s
+        self.rng = random.Random(seed)
+        self.t0 = time.monotonic()
+        self.next_t = self.t0
+        self.enc_l = self.enc_r = 0
+        self.n = 0
+        self.fail_after_s = fail_after_s
+        self.closed = False
+
+    def readline(self) -> bytes:
+        if self.closed:
+            raise OSError("port closed")
+        now = time.monotonic()
+        if self.fail_after_s is not None and now - self.t0 > self.fail_after_s:
+            raise OSError("simulated cable pulled")
+        wait = self.next_t - now
+        if wait > 0:
+            time.sleep(wait)
+        self.next_t += self.period
+        self.n += 1
+        t = time.monotonic() - self.t0
+        ms = int(t * 1000)
+        r = self.rng
+        if self.n % 97 == 0:
+            return b"Guru Meditation Error: Core 1 panic'ed (garbled\r\n"     # bad line
+        if self.n % 53 == 0:
+            return f"[{ms} ms] US L 12".encode() + b"\r\n"                     # partial line
+        us_l = 60 + 40 * math.sin(t * 0.4) + r.gauss(0, 0.4)
+        us_r = -1.0 if self.n % 41 == 0 else 75 + 30 * math.sin(t * 0.3 + 1) + r.gauss(0, 0.4)
+        self.enc_l += r.choice((0, 1, 1, 2))
+        self.enc_r += r.choice((0, 1, 1, 2))
+        tilt = math.radians(4 * math.sin(t * 0.25))
+        line = (f"[{ms} ms] US L {us_l:.1f} R {us_r:.1f} cm | ENC L {self.enc_l} ({self.n % 2}) "
+                f"R {self.enc_r} ({(self.n + 1) % 2})")
+        ax, az = math.sin(tilt), math.cos(tilt)
+        line += (f" | 0x68 who 0x68 a {ax + r.gauss(0, .01):.2f} {r.gauss(0, .01):.2f} {az + r.gauss(0, .01):.2f} g,"
+                 f" w {r.gauss(0, .3):.1f} {r.gauss(0, .3):.1f} {r.gauss(0, .3):.1f} deg/s")
+        if (self.n // 25) % 4 == 3:
+            line += " | 0x69 --"
+        else:
+            line += (f" | 0x69 who 0x68 a {-ax + r.gauss(0, .01):.2f} {r.gauss(0, .01):.2f} "
+                     f"{az + r.gauss(0, .01):.2f} g, w {r.gauss(0, .3):.1f} {r.gauss(0, .3):.1f} "
+                     f"{r.gauss(0, .3):.1f} deg/s")
+        return (line + "\r\n").encode()
+
+    def close(self):
+        self.closed = True
+
+
+def start_hub_sim(project_root: Path, data_port: int = 5006, cmd_port: int = 5005):
+    from hub_sim import HubSim       # hardware/laptop is on sys.path (paths.add_project_to_path)
+    return HubSim(laptop_addr=("127.0.0.1", data_port), cmd_port=cmd_port).start()
+
+
+def obstacle_picture(project_root: Path) -> str | None:
+    p = project_root / "venv" / "Lib" / "site-packages" / "ultralytics" / "assets" / "bus.jpg"
+    return str(p) if p.is_file() else None
+
+
+def start_fake_camera_process(port: int, project_root: Path | None, fps: float = 15.0) -> subprocess.Popen:
+    """Separate process. In the frozen exe the exe itself is started with --fake-camera."""
+    if getattr(sys, "frozen", False):
+        cmd = [sys.executable, "--fake-camera", "--port", str(port), "--fps", str(fps)]
+    else:
+        cmd = [sys.executable, "-m", "gp36station.sources.fake_camera", "--port", str(port), "--fps", str(fps)]
+    obs = obstacle_picture(project_root) if project_root else None
+    if obs:
+        cmd += ["--obstacle", obs]
+    flags = subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0
+    cwd = str(Path(__file__).resolve().parents[2]) if not getattr(sys, "frozen", False) else None
+    return subprocess.Popen(cmd, cwd=cwd, creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def wait_port(port: int, timeout_s: float = 10.0) -> bool:
+    import socket
+    end = time.monotonic() + timeout_s
+    while time.monotonic() < end:
+        try:
+            with socket.create_connection(("127.0.0.1", port), timeout=0.3):
+                return True
+        except OSError:
+            time.sleep(0.1)
+    return False

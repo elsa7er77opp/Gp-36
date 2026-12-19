@@ -1,0 +1,16 @@
+{
+  "saved": [
+    "screens\\dev\\live_d1.png",
+    "screens\\dev\\sensors_d1.png",
+    "screens\\dev\\camera_d1.png",
+    "screens\\dev\\tests_d1.png",
+    "screens\\dev\\sessions_d1.png",
+    "screens\\dev\\evidence_d1.png",
+    "screens\\dev\\system_d1.png",
+    "screens\\dev\\live_resumed_d1.png",
+    "screens\\dev\\live_resumed_later_d1.png",
+    "screens\\dev\\live_worker_killed_d1.png",
+    "screens\\dev\\system_worker_fault_d1.png"
+  ],
+  "errors": []
+}

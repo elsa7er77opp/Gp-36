@@ -1,0 +1,7 @@
+# pytest tests, desktop_app/.venv, 2026-12-18 after the station update (old 44 + new 9 in tests/test_station_update.py)
+.....................................................                    [100%]
+53 passed in 92.11s (0:01:32)
+
+[exited with code 0]
+
+# baseline before the edits: 44 passed in 78.04s

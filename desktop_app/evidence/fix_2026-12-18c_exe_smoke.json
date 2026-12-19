@@ -1,0 +1,156 @@
+{
+  "pages": {
+    "live": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "sensors": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "camera": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "tests": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "sessions": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "evidence": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    },
+    "system": {
+      "page_index_shown": true,
+      "screenshot_ok": true,
+      "state": "STOP",
+      "sources": [
+        [
+          "hub",
+          "live"
+        ],
+        [
+          "serial",
+          "live"
+        ],
+        [
+          "camera",
+          "live"
+        ]
+      ]
+    }
+  },
+  "started": "2026-12-18 22:01:13",
+  "errors": [],
+  "start_ms": 2648.6541000194848,
+  "start_ms_process": 3647.027015686035,
+  "worker": {
+    "state": "off",
+    "detail": "not started",
+    "hello": {},
+    "restarts": 0,
+    "results": 0
+  },
+  "perf": {
+    "a2_p50_ms": null,
+    "a2_p95_ms": null,
+    "a3_fps": null,
+    "n": 0,
+    "window_s": 10.0
+  },
+  "all_pages_ok": true
+}

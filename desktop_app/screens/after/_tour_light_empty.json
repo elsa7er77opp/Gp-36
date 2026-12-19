@@ -1,0 +1,12 @@
+{
+  "saved": [
+    "screens\\after\\live_light_empty.png",
+    "screens\\after\\sensors_light_empty.png",
+    "screens\\after\\camera_light_empty.png",
+    "screens\\after\\tests_light_empty.png",
+    "screens\\after\\sessions_light_empty.png",
+    "screens\\after\\evidence_light_empty.png",
+    "screens\\after\\system_light_empty.png"
+  ],
+  "errors": []
+}

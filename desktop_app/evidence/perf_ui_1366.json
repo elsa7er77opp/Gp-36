@@ -1,0 +1,48 @@
+{
+  "A_live_page": {
+    "main_live": {
+      "fps": 44.0,
+      "frames": 1321,
+      "cost_p50_ms": 2.34,
+      "cost_p95_ms": 10.27,
+      "cost_max_ms": 28.26
+    },
+    "picture_on_screen_ms": {
+      "n": 450,
+      "p50": 11.0,
+      "p95": 24.2
+    },
+    "seconds": 30.0
+  },
+  "B_six_plots_plus_detached_picture": {
+    "main_sensors_6_plots": {
+      "fps": 8.4,
+      "frames": 254,
+      "cost_p50_ms": 76.98,
+      "cost_p95_ms": 134.67,
+      "cost_max_ms": 162.31
+    },
+    "detached_0": {
+      "fps": 7.6,
+      "frames": 229,
+      "cost_p50_ms": 8.47,
+      "cost_p95_ms": 17.02,
+      "cost_max_ms": 26.55
+    },
+    "picture_on_screen_ms": {
+      "n": 464,
+      "p50": 124.2,
+      "p95": 245.9
+    },
+    "seconds": 30.2
+  },
+  "start_ms_window_shown": 2153.2927999505773,
+  "perf": {
+    "a2_p50_ms": 543.99,
+    "a2_p95_ms": 653.95,
+    "a3_fps": 2.32,
+    "n": 23,
+    "window_s": 10.0
+  },
+  "camera_fps_note": "the SIMULATED camera sends 15 fps; picture repaints follow it"
+}

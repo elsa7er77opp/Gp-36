@@ -1,0 +1,22 @@
+{
+  "saved": [
+    "screens\\after\\live_light_1366x768.png",
+    "screens\\after\\sensors_light_1366x768.png",
+    "screens\\after\\camera_light_1366x768.png",
+    "screens\\after\\tests_light_1366x768.png",
+    "screens\\after\\sessions_light_1366x768.png",
+    "screens\\after\\evidence_light_1366x768.png",
+    "screens\\after\\system_light_1366x768.png",
+    "screens\\after\\live_resumed_light_1366x768.png",
+    "screens\\after\\live_resumed_later_light_1366x768.png",
+    "screens\\after\\live_worker_killed_light_1366x768.png",
+    "screens\\after\\system_worker_fault_light_1366x768.png",
+    "screens\\after\\resume_dialog_light_1366x768.png",
+    "screens\\after\\command_palette_light_1366x768.png",
+    "screens\\after\\presentation_light_1366x768.png",
+    "screens\\after\\tests_running_light_1366x768.png",
+    "screens\\after\\sessions_replay_light_1366x768.png",
+    "screens\\after\\system_selftest_done_light_1366x768.png"
+  ],
+  "errors": []
+}

@@ -1,0 +1,4 @@
+Baseline before GP36 Station work, run Thu Dec 17 22:33:25 EST 2026
+Command: venv/Scripts/python.exe -m pytest hardware/tests tests/test_control_panel.py -q -p no:cacheprovider 2>&1 | tail -25
+Output:
+C:\Users\ahmed\Desktop\GP36_AI\venv\Scripts\python.exe: No module named pytest

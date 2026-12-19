@@ -1,0 +1,3 @@
+test_worker_matches_direct_predict 2026-12-18 21:58:02
+frames 6, detections compared 17, all equal (label, class, conf 4 dp, box 2 dp)
+device: cpu (SIMULATED drawn frames from the fake camera scene)

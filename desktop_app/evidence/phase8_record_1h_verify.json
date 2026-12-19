@@ -1,0 +1,46 @@
+{
+ "session": "20261218-151230_soak_recording",
+ "status": "complete",
+ "simulated": true,
+ "duration_s": 3620.331,
+ "frames_indexed": 54305,
+ "first_frame": 210,
+ "last_frame": 54514,
+ "frame_number_gaps": 0,
+ "gap_examples": [],
+ "index_inside_video": true,
+ "index_contiguous": true,
+ "video_bytes": 1439091237,
+ "index_end_bytes": 1439091237,
+ "frames_not_decoding": 0,
+ "telemetry": {
+  "rows": 2451962,
+  "columns": [
+   "t_rx",
+   "source",
+   "channel"
+  ],
+  "rows_wrong_length": 0,
+  "time_steps_back": 11503
+ },
+ "decisions": {
+  "rows": 25449,
+  "columns": [
+   "frame",
+   "t_rx",
+   "t_result"
+  ],
+  "rows_wrong_length": 0,
+  "time_steps_back": 0
+ },
+ "detections": {
+  "rows": 42257,
+  "columns": [
+   "frame",
+   "t_rx",
+   "label"
+  ],
+  "rows_wrong_length": 0,
+  "time_steps_back": 0
+ }
+}

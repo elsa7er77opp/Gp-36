@@ -1,0 +1,97 @@
+301 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+301 INFO: Python: 3.12.10
+333 INFO: Platform: Windows-11-10.0.26300-SP0
+333 INFO: Python environment: C:\Users\ahmed\Desktop\GP36_AI\desktop_app\.venv
+361 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Scripts\\pyinstaller.exe',
+ 'C:\\Users\\ahmed\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\ahmed\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\ahmed\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\ahmed\\AppData\\Local\\Programs\\Python\\Python312',
+ 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv',
+ 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\build_tools',
+ 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app']
+1041 INFO: Appending 'datas' from .spec
+1041 INFO: checking Analysis
+1108 INFO: Building because excludes changed
+1108 INFO: Looking for Python shared library...
+1108 INFO: Using Python shared library: C:\Users\ahmed\AppData\Local\Programs\Python\Python312\python312.dll
+1108 INFO: Running Analysis Analysis-00.toc
+1108 INFO: Target bytecode optimization level: 0
+1108 INFO: Initializing module dependency graph...
+1108 INFO: Initializing module graph hook caches...
+1143 INFO: Analyzing modules for base_library.zip ...
+3275 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5023 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5243 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6737 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7305 INFO: Caching module dependency graph...
+7353 INFO: Analyzing C:\Users\ahmed\Desktop\GP36_AI\desktop_app\build_tools\launch.py
+7406 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7650 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7994 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8266 INFO: Processing standard module hook 'hook-cv2.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+9060 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9463 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9466 INFO: SetuptoolsInfo: initializing cached setuptools info...
+11566 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11694 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11732 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13201 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13856 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+14519 INFO: Processing standard module hook 'hook-PySide6.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14943 INFO: Processing standard module hook 'hook-shiboken6.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15085 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+19066 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+23978 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+48794 INFO: Processing standard module hook 'hook-PySide6.QtQml.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+52728 WARNING: QtLibraryInfo(PySide6): QML plugin binary 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PySide6\\qml\\Qt\\labs\\assetdownloader\\qmlassetdownloaderprivateplugin.dll' does not exist!
+75992 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+80858 INFO: Processing standard module hook 'hook-PySide6.QtQuick.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+84120 INFO: Processing standard module hook 'hook-PySide6.QtOpenGL.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+88995 INFO: Analyzing hidden import 'PySide6.QtQuickControls2'
+89013 INFO: Processing standard module hook 'hook-PySide6.QtQuickControls2.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+89691 INFO: Processing module hooks (post-graph stage)...
+89820 INFO: Performing binary vs. data reclassification (2827 entries)
+90909 INFO: Looking for ctypes DLLs
+90937 WARNING: Ignoring /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation imported from C:\Users\ahmed\Desktop\GP36_AI\desktop_app\.venv\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+90937 WARNING: Ignoring /System/Library/Frameworks/IOKit.framework/IOKit imported from C:\Users\ahmed\Desktop\GP36_AI\desktop_app\.venv\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+90948 INFO: Analyzing run-time hooks ...
+90948 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+90957 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+90961 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+90963 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+90964 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+90969 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+91038 INFO: Creating base_library.zip...
+91067 INFO: Looking for dynamic libraries
+92553 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\shiboken6', 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\cv2\\../../x64/vc17/bin']
+92554 INFO: Extra DLL search directories (PATH): ['C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\cv2\\../../x64/vc17/bin', 'C:\\Users\\ahmed\\Desktop\\GP36_AI\\desktop_app\\.venv\\Lib\\site-packages\\PySide6']
+99057 INFO: Warnings written to C:\Users\ahmed\Desktop\GP36_AI\desktop_app\build\gp36_station\warn-gp36_station.txt
+99099 INFO: Graph cross-reference written to C:\Users\ahmed\Desktop\GP36_AI\desktop_app\build\gp36_station\xref-gp36_station.html
+99197 INFO: checking PYZ
+99224 INFO: Building because C:\Users\ahmed\Desktop\GP36_AI\desktop_app\gp36station\app.py changed
+99224 INFO: Building PYZ (ZlibArchive) C:\Users\ahmed\Desktop\GP36_AI\desktop_app\build\gp36_station\PYZ-00.pyz
+99796 INFO: Building PYZ (ZlibArchive) C:\Users\ahmed\Desktop\GP36_AI\desktop_app\build\gp36_station\PYZ-00.pyz completed successfully.
+99815 INFO: checking PKG
+99826 INFO: Building because C:\Users\ahmed\Desktop\GP36_AI\desktop_app\build\gp36_station\PYZ-00.pyz changed
+99826 INFO: Building PKG (CArchive) GP36 Station.pkg
+99857 INFO: Building PKG (CArchive) GP36 Station.pkg completed successfully.
+99859 INFO: Bootloader C:\Users\ahmed\Desktop\GP36_AI\desktop_app\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+99859 INFO: checking EXE
+99863 INFO: Rebuilding EXE-00.toc because pkg is more recent
+99863 INFO: Building EXE from EXE-00.toc
+99863 INFO: Copying bootloader EXE to C:\Users\ahmed\Desktop\GP36_AI\desktop_app\build\gp36_station\GP36 Station.exe
+99985 INFO: Copying icon to EXE
+100094 INFO: Copying version information to EXE
+100197 INFO: Copying 0 resources to EXE
+100197 INFO: Embedding manifest in EXE
+100297 INFO: Appending PKG archive to EXE
+100491 INFO: Fixing EXE headers
+101065 INFO: Building EXE from EXE-00.toc completed successfully.
+101088 INFO: checking COLLECT
+101112 INFO: Removing dir C:\Users\ahmed\Desktop\GP36_AI\desktop_app\dist\GP36 Station
+101625 INFO: Building COLLECT COLLECT-00.toc
+105699 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+105744 INFO: Build complete! The results are available in: C:\Users\ahmed\Desktop\GP36_AI\desktop_app\dist

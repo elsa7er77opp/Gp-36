@@ -1,0 +1,16 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(0, 1, 0, 0), prodvers=(0, 1, 0, 0), mask=0x3f, flags=0x0, OS=0x40004,
+                    fileType=0x1, subtype=0x0, date=(0, 0)),
+  kids=[
+    StringFileInfo([StringTable('040904B0', [
+      StringStruct('CompanyName', 'Ahmed Elreefy - GP36 graduation project'),
+      StringStruct('FileDescription', 'GP36 Station - ground station for the GP36 pod'),
+      StringStruct('FileVersion', '0.1.0'),
+      StringStruct('InternalName', 'GP36 Station'),
+      StringStruct('LegalCopyright', 'Ahmed Elreefy, University of Hertfordshire (GAF)'),
+      StringStruct('OriginalFilename', 'GP36 Station.exe'),
+      StringStruct('ProductName', 'GP36 Station'),
+      StringStruct('ProductVersion', '0.1.0')])]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
