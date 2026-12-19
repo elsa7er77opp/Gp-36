@@ -1,0 +1,99 @@
+{
+  "Ts": 0.02,
+  "Kp": 0.06976125544111049,
+  "Ki": 6.9761255441110519,
+  "target_wc_rad_s": 6,
+  "gain_margin_dB": 13.411623851485112,
+  "phase_margin_deg": 62.103778826427067,
+  "wcg_rad_s": 21.114733709398006,
+  "wcp_rad_s": 6.0003448147782361,
+  "linear_step": {
+    "RiseTime": 0.2,
+    "TransientTime": 0.56,
+    "SettlingTime": 0.56,
+    "SettlingMin": 0.94321783700038242,
+    "SettlingMax": 1.0477525793053972,
+    "Overshoot": 4.7752579305398557,
+    "Undershoot": -0,
+    "Peak": 1.0477525793053972,
+    "PeakTime": 0.42
+  },
+  "plant_tau_m_s": 0.042386368225906454,
+  "plant_dc_gain_mps_per_duty": 0.88894568245233574,
+  "pi_ideal": {
+    "mean_v_1p2_2s": 0.29998224087376896,
+    "ripple_pp_1p2_2s": 0.0001287224018736155,
+    "mean_v_4_5s": 0.29999999999999932,
+    "err_after_disturbance": -6.6613381477509392E-16,
+    "rise_s": 0.29794950880311605,
+    "overshoot_pct": 0,
+    "settling_s": 0.57529135660859843,
+    "duty_max": 0.48993141965427944
+  },
+  "pi_period": {
+    "mean_v_1p2_2s": 0.29995487130311554,
+    "ripple_pp_1p2_2s": 0.00053085863085189366,
+    "mean_v_4_5s": 0.29998044377228716,
+    "err_after_disturbance": -1.9556227712824725E-5,
+    "rise_s": 0.14922879995726063,
+    "overshoot_pct": 8.9827691585038,
+    "settling_s": 0.57070331526915619,
+    "duty_max": 0.53058713919141154
+  },
+  "pi_count": {
+    "mean_v_1p2_2s": 0.30054950979486472,
+    "ripple_pp_1p2_2s": 0.032420872256004152,
+    "mean_v_4_5s": 0.30080066786517679,
+    "err_after_disturbance": 0.00080066786517679622,
+    "rise_s": 0.20301052769511418,
+    "overshoot_pct": 5.2643807399371578,
+    "settling_s": 1.7955603672907454,
+    "duty_max": 0.54775008853278773
+  },
+  "pi_slope5": {
+    "mean_v_1p2_2s": 0.29995487130311554,
+    "ripple_pp_1p2_2s": 0.00053085863085189366,
+    "mean_v_4_5s": 0.30001314488143532,
+    "err_after_disturbance": 1.31448814353341E-5,
+    "rise_s": 0.14922879995726063,
+    "overshoot_pct": 8.9827691585038,
+    "settling_s": 0.57070331526915619,
+    "duty_max": 0.53058713919141154
+  },
+  "pi_vbat": {
+    "mean_v_1p2_2s": 0.30000292885949909,
+    "ripple_pp_1p2_2s": 0.00041881766815476951,
+    "mean_v_4_5s": 0.29997328028521442,
+    "err_after_disturbance": -2.6719714785572446E-5,
+    "rise_s": 0.12711006374789663,
+    "overshoot_pct": 16.960513522299216,
+    "settling_s": 0.52160540236644992,
+    "duty_max": 0.57516226835531759
+  },
+  "open_slope5": {
+    "mean_v_1p2_2s": 0.29396777181528988,
+    "ripple_pp_1p2_2s": 3.9409253638211794E-11,
+    "mean_v_4_5s": 0.27326949127909395,
+    "err_after_disturbance": -0.026730508720906043,
+    "rise_s": 0.10617080487197639,
+    "overshoot_pct": 0,
+    "settling_s": null,
+    "duty_max": 0.48294792986187779
+  },
+  "open_vbat": {
+    "mean_v_1p2_2s": 0.29565723884584555,
+    "ripple_pp_1p2_2s": 2.9721169969576522E-11,
+    "mean_v_4_5s": 0.2917894671960532,
+    "err_after_disturbance": -0.00821053280394679,
+    "rise_s": 0.10233193317526441,
+    "overshoot_pct": 0,
+    "settling_s": 0.22732801726090626,
+    "duty_max": 0.5634392515055241
+  },
+  "encoder": {
+    "mm_per_edge": 10.210176124166827,
+    "count_estimator_resolution_mps_at_Ts": 0.51050880620834138,
+    "period_estimator_note": "edge-period estimate: resolution set by the timer (micros), but update rate = edge rate (0.3 m/s -> 29 edges/s)"
+  },
+  "max_speed_at_MAX_PWM_7p4V": 0.552
+}

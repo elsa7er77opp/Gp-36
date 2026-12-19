@@ -1,0 +1,42 @@
+{
+  "steady": {
+    "v_simulink": 0.55198831395369818,
+    "v_analytic": 0.55198831395372416,
+    "v_engine": 0.55198831395371117,
+    "i_simulink": 0.2036572892064788,
+    "i_analytic": 0.20365728920644244,
+    "rel_err_sl_vs_an": 4.7064798510221045E-14,
+    "rel_err_eng_vs_an": 2.3532399255110522E-14,
+    "power_in_W": 3.496334054352559,
+    "power_cu_plus_fric_W": 3.4963340543520389,
+    "power_rel_err": 1.4873534869674251E-13
+  },
+  "stop_coast": {
+    "v_at_switch": 0.48703855447361472,
+    "d_simulink": 0.039354202193341792,
+    "d_analytic": 0.038875478405745907,
+    "d_engine": 0.039362355225287776,
+    "diff_sl_an_mm": 0.47872378759588469,
+    "diff_eng_an_mm": 0.48687681954186907
+  },
+  "energy_coast": {
+    "KE_J": 0.19950257185796938,
+    "friction_work_J": 0.20195930372987486,
+    "rel_err": 0.01231428672335356
+  },
+  "stop_short": {
+    "v_at_switch": 0.48703855447361472,
+    "d_simulink": 0.019421339101099167,
+    "d_analytic": 0.01938753404260431,
+    "d_engine": 0.019428384915566171,
+    "diff_sl_an_mm": 0.033805058494856127,
+    "diff_eng_an_mm": 0.040850872961861046
+  },
+  "encoder": {
+    "last_count": 25,
+    "expected": 25,
+    "mm_per_count": 10.210176124166827
+  },
+  "tolerance_rule": "PASS if steady speed within 2 % and stopping distance within 5 mm of the analytic model",
+  "pass": true
+}

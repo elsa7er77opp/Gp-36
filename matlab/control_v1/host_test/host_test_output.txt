@@ -1,0 +1,4 @@
+steps 200, saturated steps in MATLAB vector 99
+max |u_port - u_matlab| = 1.774e-07, max |I_port - I_matlab| = 1.772e-07 (tolerance 1e-5, float32 vs double)
+C body statements missing from speed_pi.h: none
+PASS

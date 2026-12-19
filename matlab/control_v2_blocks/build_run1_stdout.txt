@@ -1,0 +1,22 @@
+[Warning: Automated layout might not improve upon original layout.] 
+[> In Simulink.BlockDiagram.arrangeSystem
+In build_gp36_v2>arrange (line 384)
+In build_gp36_v2>plant_subsystem (line 192)
+In build_gp36_v2 (line 32)] 
+[Warning: Automated layout might not improve upon original layout.] 
+[> In Simulink.BlockDiagram.arrangeSystem
+In build_gp36_v2>arrange (line 384)
+In build_gp36_v2>vehicle (line 327)
+In build_gp36_v2>plant_subsystem (line 178)
+In build_gp36_v2 (line 64)] 
+[Warning: Automated layout might not improve upon original layout.] 
+[> In Simulink.BlockDiagram.arrangeSystem
+In build_gp36_v2>arrange (line 384)
+In build_gp36_v2>plant_subsystem (line 192)
+In build_gp36_v2 (line 64)] 
+[Warning: The specified buffer for 'gp36_supervisor/latency' was too small. During simulation, the buffer size was temporarily increased to 2048. In order to generate
+code, you need to update the buffer size parameter] 
+[> In build_gp36_v2 (line 113)] 
+
+DONE. pass = 1, max difference v1 vs v2 = 4.44e-16
+See results\v2_validation.json and screens\

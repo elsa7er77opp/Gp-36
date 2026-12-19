@@ -1,0 +1,13 @@
+HAND CHECK (short brake, v0 = 0.5 m/s, t_lat = 0.3 s), all inputs from params('small'):
+  m_eq = m*(1+J) = 1.602*(1+0.05) = 1.6821 kg
+  tau = m_eq*(R_m+R_sw)*r_w^2/(n*k^2) = 1.6821*(4.00+0.50)*0.0325^2/(4*0.2047^2) = 0.0477 s
+  drivetrain friction a_drv = n*T_f/(r_w*m_eq) = 4*0.03276/(0.0325*1.6821) = 2.3969 m/s^2 (acts through the tyres)
+  rolling resistance a_rr = Crr*m*g/m_eq = 0.07*1.602*9.81/1.6821 = 0.6540 m/s^2
+  tyre limit a_lim = mu*m*g/m_eq = 0.60*1.602*9.81/1.6821 = 5.6057 m/s^2
+  wheel decel demanded at v0: v0/tau + a_drv = 12.882 > a_lim -> phase 1 traction-limited, decel a_lim + a_rr = 6.2597
+  phase 1 ends at v1 = (a_lim - a_drv)*tau = (5.6057 - 2.3969)*0.0477 = 0.1530 m/s
+    d1 = (v0^2 - v1^2)/(2*(a_lim + a_rr)) = (0.25 - 0.02341)/12.5194 = 0.01810 m
+  phase 2 (dv/dt = -v/tau - a, a = a_drv + a_rr = 3.0509): t2 = tau*ln(1 + v1/(a*tau)) = 0.0477*ln(1 + 0.1530/0.14548) = 0.03427 s
+    d2 = tau*(v1 - a*t2) = 0.0477*(0.1530 - 3.0509*0.03427) = 0.00231 m
+  d_brake = d1 + d2 = 0.02041 m ; d_latency = v0*t_lat = 0.150 m ; total = 0.1704 m
+  brake_model() gives 0.02041 m (must match d_brake)

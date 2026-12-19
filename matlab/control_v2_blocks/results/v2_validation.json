@@ -1,0 +1,64 @@
+{
+  "status": "SIMULATED - v1 (MATLAB Function + gp36_deriv.m) vs v2 (blocks), same inputs, same solver",
+  "plant": {
+    "full_duty_from_rest": {
+      "max_abs_diff_i_A": 2.2204460492503131E-16,
+      "max_abs_diff_v_mps": 1.1102230246251565E-16,
+      "max_abs_diff_s_m": 2.1175823681357508E-22,
+      "v_end_v1": 0.55198831395369818,
+      "v_end_v2": 0.55198831395369818,
+      "s_end_v1": 1.6195753545207139,
+      "s_end_v2": 1.6195753545207139,
+      "encoder_end_v1": 158,
+      "encoder_end_v2": 158,
+      "n_steps_v1": 30001,
+      "n_steps_v2": 30001
+    },
+    "coast_from_0p5": {
+      "max_abs_diff_i_A": 1.1102230246251565E-16,
+      "max_abs_diff_v_mps": 5.5511151231257827E-17,
+      "max_abs_diff_s_m": 5.5511151231257827E-17,
+      "v_end_v1": 2.47032822920623E-323,
+      "v_end_v2": 2.47032822920623E-323,
+      "s_end_v1": 0.28347780573295805,
+      "s_end_v2": 0.28347780573295811,
+      "encoder_end_v1": 27,
+      "encoder_end_v2": 27,
+      "n_steps_v1": 20001,
+      "n_steps_v2": 20001
+    },
+    "short_brake_from_0p5": {
+      "max_abs_diff_i_A": 1.1102230246251565E-16,
+      "max_abs_diff_v_mps": 5.5511151231257827E-17,
+      "max_abs_diff_s_m": 2.7755575615628914E-17,
+      "v_end_v1": 2.47032822920623E-323,
+      "v_end_v2": 2.47032822920623E-323,
+      "s_end_v1": 0.26354494264071543,
+      "s_end_v2": 0.26354494264071543,
+      "encoder_end_v1": 25,
+      "encoder_end_v2": 25,
+      "n_steps_v1": 20001,
+      "n_steps_v2": 20001
+    }
+  },
+  "supervisor": {
+    "D_obs_m": 2.6,
+    "t_lat_s": 0.3,
+    "v_safe": 0.4,
+    "v_warn": 0.2,
+    "gap_v1_m": 0.43046756990248936,
+    "gap_v2_m": 0.43046756990248891,
+    "gap_p5_json_m": 0.43046756990248936,
+    "max_abs_diff_i_A": 1.3877787807814457E-16,
+    "max_abs_diff_v_mps": 5.5511151231257827E-17,
+    "max_abs_diff_s_m": 4.4408920985006262E-16,
+    "t_warn_v1": 1.85,
+    "t_warn_v2": 1.85,
+    "t_stop_v1": 9.15,
+    "t_stop_v2": 9.15
+  },
+  "max_abs_diff_all": 4.4408920985006262E-16,
+  "tolerance": 1E-6,
+  "pass": true,
+  "rule": "PASS if every max abs difference (i in A, v in m/s, s in m) between v1 and v2 is below 1e-6 (same equations, same solver)"
+}

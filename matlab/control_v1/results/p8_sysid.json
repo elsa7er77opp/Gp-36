@@ -1,0 +1,26 @@
+{
+  "label": "SIMULATED DATA ONLY - procedure check, not a vehicle result",
+  "steady_speeds": [
+    0.13505523973765643,
+    0.26547670271035018,
+    0.39501265768392568,
+    0.52296809960622859
+  ],
+  "k_m_identified": 0.21109207109595501,
+  "k_m_true": 0.20473691879341419,
+  "k_m_err_pct": 3.1040578025663126,
+  "F_f_identified_from_coast_distance_N": 5.0726630447192669,
+  "F_f_true_N": 5.1318358008549261,
+  "F_f_err_pct": -1.1530524052582012,
+  "coast_decel_from_speed_estimate_mps2": 2.9319762518723347,
+  "coast_decel_true_mps2": 3.0508506039206504,
+  "R_m_identified": 4.092318700922732,
+  "R_m_true": 4,
+  "R_m_err_pct": 2.3079675230682994,
+  "tfest_tau_s": 0.078776508451742416,
+  "tau_true_s": 0.042386368225906454,
+  "tfest_gain_mps_per_duty": 0.86605759166207108,
+  "gain_true": 0.88894568245233574,
+  "tfest_fit_pct": 90.318945436821778,
+  "notes": "20-slot encoder: the edge-period estimate is fine at speed but times out within ~0.1 s of a coast-down, so friction is identified from the coast DISTANCE (edge count) rather than the speed slope."
+}

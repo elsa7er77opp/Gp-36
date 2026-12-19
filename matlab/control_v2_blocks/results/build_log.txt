@@ -1,0 +1,16 @@
+build_gp36_v2 2026-12-11 21:12:07  MATLAB 24.2.0.3361896 (R2024b) Update 10
+built gp36_plant_v2
+built gp36_supervisor_v2
+plant full_duty_from_rest: max diff i 2.22e-16 v 1.11e-16 s 2.12e-22
+plant coast_from_0p5: max diff i 1.11e-16 v 5.55e-17 s 5.55e-17
+plant short_brake_from_0p5: max diff i 1.11e-16 v 5.55e-17 s 2.78e-17
+validation pass 1 (max diff 4.44e-16)
+screen 01_plant_v2_top ok
+screen 02_plant_inside ok
+screen 03_battery ok
+screen 04_l298n ok
+screen 05_motor_electrical ok
+screen 06_vehicle_dynamics ok
+screen 07_supervisor_v2_top ok
+screen 08_hub_feedforward ok
+screen 09 ok

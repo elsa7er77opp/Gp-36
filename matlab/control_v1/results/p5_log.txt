@@ -1,0 +1,116 @@
+[Warning: The specified buffer for 'gp36_supervisor/latency' was too small. During simulation, the buffer size was temporarily increased to 2048. In order to generate
+code, you need to update the buffer size parameter] 
+[> In p5_scenarios>run_stateflow (line 151)
+In p5_scenarios (line 38)] 
+{
+  "lat": [
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    1
+  ],
+  "modes": [
+    "coast",
+    "short",
+    "reverse"
+  ],
+  "v_reach": 0.552,
+  "max_v_warn": [
+    [
+      0.552,
+      0.552,
+      0.552,
+      0.552,
+      0.47095312500000003,
+      0.36912500000000004
+    ],
+    [
+      0.552,
+      0.552,
+      0.552,
+      0.552,
+      0.48134375000000007,
+      0.37847656250000006
+    ],
+    [
+      0.552,
+      0.552,
+      0.552,
+      0.552,
+      0.48134375000000007,
+      0.37847656250000006
+    ]
+  ],
+  "max_v_safe": [
+    [
+      0.552,
+      0.552,
+      0.552,
+      0.552,
+      0.46887500000000004,
+      0.552
+    ],
+    [
+      0.552,
+      0.552,
+      0.552,
+      0.552,
+      0.552,
+      0.552
+    ],
+    [
+      0.552,
+      0.552,
+      0.552,
+      0.552,
+      0.552,
+      0.552
+    ]
+  ],
+  "dt_check_gap_mm": [
+    433.2509509397031,
+    433.33541735588722
+  ],
+  "stateflow": {
+    "gap_m": 0.43046756990248936,
+    "final_speed": 9.88131291682493E-324,
+    "model": "gp36_supervisor.slx",
+    "case": "v_safe 0.40 v_warn 0.20 D 2.6 t_lat 0.3 short brake, feed-forward speed",
+    "engine_gap_m": 0.42654619484801781,
+    "diff_mm": 3.9213750544715431
+  },
+  "link_loss": {
+    "v30_coast": {
+      "t_loss_to_zero_s": 0.39949999999999997,
+      "hub_stop_after_s": 0.30000000000000004,
+      "distance_after_loss_m": 0.10498829522173925
+    },
+    "v30_short": {
+      "t_loss_to_zero_s": 0.3580000000000001,
+      "hub_stop_after_s": 0.30000000000000004,
+      "distance_after_loss_m": 0.097624777023167464
+    },
+    "v50_coast": {
+      "t_loss_to_zero_s": 0.4655,
+      "hub_stop_after_s": 0.30000000000000004,
+      "distance_after_loss_m": 0.19153848492007913
+    },
+    "v50_short": {
+      "t_loss_to_zero_s": 0.39000000000000012,
+      "hub_stop_after_s": 0.30000000000000004,
+      "distance_after_loss_m": 0.17050108068445741
+    }
+  },
+  "local_reflex": {
+    "gap_m": 0.45096769789437641,
+    "hit": false,
+    "note": "firmware LOCAL_STOP_CM 50 sets motors 0 = coast (IN1=IN2=LOW, PWM 0)"
+  },
+  "no_local_reflex_same_case": {
+    "gap_m": -3.3927162916391751E-5,
+    "hit": true
+  }
+}
+EXIT 0
